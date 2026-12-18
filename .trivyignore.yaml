@@ -1,26 +1,24 @@
-# Findings that make audit accepts. Each entry names the version it applies to, so that
-# it no longer matches once uv.lock holds another version.
+# These exceptions apply to the Intel macOS MCP extra in the current lockfile.
 vulnerabilities:
   - id: CVE-2026-69247
     purls:
       - "pkg:pypi/cryptography@48.0.1"
     statement: >-
-      GHSA-g6cj-pr64-35w5 affects decrypting PKCS#7 EnvelopedData. Neither understander nor its
-      dependencies call it. uv.lock uses 48.0.1 only on macOS x86_64, because cryptography 49
-      and later has no wheels for it.
+      GHSA-g6cj-pr64-35w5 affects the pkcs7_decrypt_der, pkcs7_decrypt_pem and
+      pkcs7_decrypt_smime APIs. No caller was found in understander or its locked MCP
+      runtime dependencies. The stdio server does not process encrypted PKCS#7 messages.
   - id: CVE-2026-69248
     purls:
       - "pkg:pypi/cryptography@48.0.1"
     statement: >-
-      GHSA-m2h6-j472-rp4c affects checking wildcard DNS names against name constraints when
-      verifying X.509 certificates. Neither understander nor its dependencies verify X.509
-      certificates. uv.lock uses 48.0.1 only on macOS x86_64, because cryptography 49 and later
-      has no wheels for it.
+      GHSA-m2h6-j472-rp4c affects DNS name constraints in cryptography's X.509 verifier.
+      No caller of that verifier was found in understander or its locked MCP runtime
+      dependencies. PyJWT parses certificates for public keys. HTTP client TLS uses
+      ssl.SSLContext or the platform trust store.
   - id: CVE-2026-69249
     purls:
       - "pkg:pypi/cryptography@48.0.1"
     statement: >-
-      GHSA-jwv3-5hgf-82ww affects building certificate chains when verifying X.509
-      certificates. Neither understander nor its dependencies verify X.509 certificates.
-      uv.lock uses 48.0.1 only on macOS x86_64, because cryptography 49 and later has no wheels
-      for it.
+      GHSA-jwv3-5hgf-82ww affects certificate path building in cryptography's X.509
+      verifier. No caller of that verifier was found in understander or its locked MCP
+      runtime dependencies. The macOS truststore backend validates chains with Security.framework.
