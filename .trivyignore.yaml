@@ -13,8 +13,8 @@ vulnerabilities:
     statement: >-
       GHSA-m2h6-j472-rp4c affects DNS name constraints in cryptography's X.509 verifier.
       No caller of that verifier was found in understander or its locked MCP runtime
-      dependencies. PyJWT parses certificates for public keys. HTTP client TLS uses
-      ssl.SSLContext or the platform trust store.
+      dependencies. PyJWT recognizes DER certificates to reject them as HMAC keys. HTTP
+      client TLS uses ssl.SSLContext or the platform trust store.
   - id: CVE-2026-69249
     purls:
       - "pkg:pypi/cryptography@48.0.1"
