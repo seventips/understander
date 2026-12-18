@@ -88,7 +88,7 @@ jobs:
           "$cli" --config "$config" ask --json 'ASK { ?s ?p ?o }' | .venv-package/Scripts/python -c 'import json, sys; sys.exit(json.load(sys.stdin)["boolean"] is not True)'
       - name: Query the installed MCP server over stdio
         if: matrix.package == 'sdist'
-        run: .venv-package/Scripts/python -I tools/check_installed_mcp.py testsuite/examples/household/documentation
+        run: .venv-package/Scripts/python -I tools/check_installed_mcp.py
 
   publish:
     name: Upload to PyPI

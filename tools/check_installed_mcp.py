@@ -1,4 +1,4 @@
-"""Check the installed MCP entry point against a project that has already run read."""
+"""Query the installed MCP server from the repository root after reading the household example."""
 
 import json
 import sys
@@ -10,10 +10,11 @@ from mcp import ClientSession, StdioServerParameters, stdio_client
 from mcp.types import TextContent
 
 
-async def check(project: Path) -> None:
+async def check() -> None:
     executable = "understander-mcp.exe" if sys.platform == "win32" else "understander-mcp"
     server = StdioServerParameters(
-        command=str(Path(sysconfig.get_path("scripts")) / executable), cwd=project
+        command=str(Path(sysconfig.get_path("scripts")) / executable),
+        cwd="testsuite/examples/household/documentation",
     )
     with anyio.fail_after(60):
         async with (
@@ -30,4 +31,4 @@ async def check(project: Path) -> None:
 
 
 if __name__ == "__main__":
-    anyio.run(check, Path(sys.argv[1]).resolve())
+    anyio.run(check)
