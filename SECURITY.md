@@ -2,11 +2,11 @@
 
 ## Supported versions
 
-Security fixes go into the latest version of understander on PyPI.
+Security fixes go into the latest version of understander on PyPI. Where possible, confirm the issue with that version. Backports to older releases are not guaranteed.
 
 ## Report a vulnerability
 
-Report a vulnerability privately on GitHub: open [Security](https://github.com/seventips/understander/security) in the repository and choose **Report a vulnerability**. Only you and the maintainers see the report until a fix is published. Please name the version of understander, the operating system, the steps that show the problem and what an attacker gains with it.
+Use [GitHub private vulnerability reporting](https://github.com/seventips/understander/security/advisories/new) to contact the maintainers. Only you and the maintainers see the report until a fix is published. Please name the version of understander, the operating system, the steps that show the problem and what an attacker gains with it. Include a minimal example with credentials and confidential project data removed. Keep vulnerability details private while the maintainers investigate and coordinate a fix.
 
 ## What understander protects
 

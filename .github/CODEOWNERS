@@ -1,0 +1,4 @@
+# Security-sensitive changes are routed to the maintainer.
+/.github/ @dwolinski
+/pyproject.toml @dwolinski
+/uv.lock @dwolinski
