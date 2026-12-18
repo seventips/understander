@@ -33,7 +33,7 @@ Issues = "https://github.com/seventips/understander/issues"
 [project.optional-dependencies]
 mcp = [
     # cryptography has wheels for Intel Macs only up to 48
-    "cryptography<49; sys_platform == 'darwin' and platform_machine == 'x86_64'",
+    "cryptography<52; sys_platform == 'darwin' and platform_machine == 'x86_64'",
     # Splits the resolution in uv.lock, so that other platforms keep the current version
     "cryptography>=49; sys_platform != 'darwin' or platform_machine != 'x86_64'",
     "mcp>=2.3.0,<3",
