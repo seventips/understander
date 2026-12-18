@@ -63,6 +63,8 @@ uv run --locked ty check src
 uv run --locked pytest
 ```
 
+Pull requests and pushes to `main` skip the tests and audit when all changes are to root Markdown files, the user or architecture documentation, or the testsuite and example READMEs. Markdown documents in the example projects are test inputs, so changing one runs the checks.
+
 Pull requests run the suite with coverage on Windows x64 and Python 3.15. Ubuntu jobs run lint, type checking and the dependency audit. A new commit cancels an older run of the same pull request.
 
 On `main`, the tests also run on macOS with Apple silicon and Intel and on Windows with x64 and ARM, covering the oldest and newest supported Python on each platform. These additional jobs run the suite without coverage. You can also run the Tests workflow manually on `main`.
