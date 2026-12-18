@@ -2,8 +2,15 @@ name: Tests
 
 on:
   pull_request:
+    paths-ignore: &documentation
+      - '*.md'
+      - 'docs/**'
+      - 'spec/architecture/**'
+      - 'testsuite/README.md'
+      - 'testsuite/examples/*/README.md'
   push:
     branches: [main]
+    paths-ignore: *documentation
   workflow_dispatch:
 
 permissions:
