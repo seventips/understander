@@ -7,7 +7,7 @@ permissions:
 
 jobs:
   audit:
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -15,6 +15,12 @@ jobs:
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           python-version: "3.15"
-      - run: brew install trivy
+      - name: Install Trivy
+        working-directory: ${{ runner.temp }}
+        run: |
+          file=trivy_0.76.2_Linux-64bit.deb
+          curl --fail --silent --show-error --location --retry 3 -o "$file" "https://github.com/aquasecurity/trivy/releases/download/v0.76.2/$file"
+          echo "7edaf64c8a2a0ae02137f776c6e56adf285fc36ec76b045274afdc462f20f092  $file" | sha256sum --check
+          sudo dpkg -i "$file"
       - run: uv sync --locked --all-groups
       - run: make audit
