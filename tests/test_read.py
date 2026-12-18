@@ -79,8 +79,8 @@ def test_read_demo_project_matches_reference_graph(project, run):
 
 def test_read_with_crlf_and_bom_gives_same_triples(project, run):
     for path in project.rglob("*.md"):
-        data = path.read_bytes().replace(b"\n", b"\r\n")
-        path.write_bytes(b"\xef\xbb\xbf" + data)
+        text = path.read_text(encoding="utf-8-sig")
+        path.write_text(text, encoding="utf-8-sig", newline="\r\n")
     assert run(project, "read").code == 0
     assert triples(project / LOCAL / "graph.ttl") == triples(EXPECTED / "graph.ttl")
 
