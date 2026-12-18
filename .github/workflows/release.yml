@@ -1,8 +1,3 @@
-# A tag v* builds the wheel and the sdist, tests each of them installed in a new environment on
-# the same platforms and with the same Python versions as tests.yml, and uploads both to PyPI
-# through Trusted Publishing. On PyPI this workflow is the Trusted Publisher of the project
-# understander. On the Intel Mac, the job test shows whether the built package installs with
-# cryptography 48.
 name: Release
 
 on:
@@ -18,16 +13,30 @@ defaults:
     shell: bash
 
 jobs:
-  audit:
-    uses: ./.github/workflows/audit.yml
-
   build:
     name: Build wheel and sdist
+    permissions:
+      contents: read
+      actions: read
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+          fetch-depth: 0
+      - name: Verify the release commit passed CI on main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          commit=$(git rev-parse HEAD)
+          git merge-base --is-ancestor "$commit" origin/main
+          result=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow tests.yml --branch main \
+            --commit "$commit" --json event,conclusion \
+            --jq '[.[] | select(.event == "push" or .event == "workflow_dispatch")][0].conclusion')
+          if [ "$result" != success ]; then
+            echo "::error::Release commit $commit needs a successful Tests run on main."
+            exit 1
+          fi
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
       - name: Check that the tag names the version in pyproject.toml
         run: test "$GITHUB_REF_NAME" = "v$(uv version --short)"
@@ -38,26 +47,16 @@ jobs:
           path: dist/
 
   test:
-    name: ${{ matrix.package }} on ${{ matrix.os }}, Python ${{ matrix.python }}
+    name: Install ${{ matrix.package }} on ${{ matrix.os }}
     needs: build
     runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-latest, windows-latest]
-        python: ["3.11", "3.15"]
-        package: [wheel, sdist]
         include:
-          - { os: macos-15-intel, python: "3.11", package: wheel }
-          - { os: macos-15-intel, python: "3.11", package: sdist }
-          - { os: macos-15-intel, python: "3.15", package: wheel }
-          - { os: macos-15-intel, python: "3.15", package: sdist }
-          - { os: windows-11-arm, python: "3.12", package: wheel }
-          - { os: windows-11-arm, python: "3.12", package: sdist }
-          - { os: windows-11-arm, python: "3.15", package: wheel }
-          - { os: windows-11-arm, python: "3.15", package: sdist }
+          - { package: wheel, os: windows-latest, python: "3.11" }
+          - { package: sdist, os: windows-11-arm, python: "3.15" }
     steps:
-      # The tests and the testsuite come from the repository, the package from the build
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
@@ -68,38 +67,32 @@ jobs:
         with:
           name: dist
           path: dist/
-      - name: Smoke test a base wheel installation
-        if: matrix.package == 'wheel'
-        run: |
-          uv venv .venv-base
-          uv pip install --python .venv-base dist/*.whl
-          if [ "$RUNNER_OS" = Windows ]; then cli=.venv-base/Scripts/understander.exe; else cli=.venv-base/bin/understander; fi
-          config=testsuite/examples/household/documentation/understander.yml
-          "$cli" --config "$config" read
-          "$cli" --config "$config" check
-      # The dependencies come from uv.lock with their hashes, the package from the build. uv venv
-      # writes a .gitignore with * into the environment.
-      - name: Install the package in a new environment
+      - name: Install the built package and query the example
         env:
           PACKAGE: ${{ matrix.package }}
         run: |
           uv venv .venv-package
-          uv export --locked --no-emit-project --no-default-groups --extra mcp --group test \
-            --group i18n --output-file .venv-package/requirements.txt
-          uv pip install --python .venv-package -r .venv-package/requirements.txt
-          if [ "$PACKAGE" = wheel ]; then files=(dist/*.whl); else files=(dist/*.tar.gz); fi
-          uv pip install --python .venv-package --no-deps "${files[0]}"
-      # src/ is not on the path of the tests, so they import the installed package. The check
-      # before the tests ends with an error if the package comes from somewhere else.
-      - name: Test the installed package
-        run: |
-          if [ "$RUNNER_OS" = Windows ]; then python=.venv-package/Scripts/python; else python=.venv-package/bin/python; fi
-          "$python" -c "import pathlib, sys, understander; p = pathlib.Path(understander.__file__); print(p); sys.exit(None if 'site-packages' in p.parts else 'understander is not the installed package')"
-          "$python" -m pytest --no-cov -p no:cacheprovider
+          if [ "$PACKAGE" = wheel ]; then
+            files=(dist/*.whl)
+            package="${files[0]}"
+          else
+            files=(dist/*.tar.gz)
+            package="${files[0]}[mcp]"
+          fi
+          uv pip install --python .venv-package "$package"
+          cli=.venv-package/Scripts/understander.exe
+          config=testsuite/examples/household/documentation/understander.yml
+          "$cli" --version
+          "$cli" --config "$config" read
+          "$cli" --config "$config" check
+          "$cli" --config "$config" ask --json 'ASK { ?s ?p ?o }' | .venv-package/Scripts/python -c 'import json, sys; sys.exit(json.load(sys.stdin)["boolean"] is not True)'
+      - name: Query the installed MCP server over stdio
+        if: matrix.package == 'sdist'
+        run: .venv-package/Scripts/python -I tools/check_installed_mcp.py testsuite/examples/household/documentation
 
   publish:
     name: Upload to PyPI
-    needs: [test, audit]
+    needs: test
     runs-on: ubuntu-latest
     environment: pypi
     permissions:

@@ -63,7 +63,13 @@ uv run --locked ty check src
 uv run --locked pytest
 ```
 
-For each pull request, the workflow `.github/workflows/tests.yml` runs these four commands on macOS with Apple silicon and with an Intel processor and on Windows with an x64 and with an ARM processor, each with the oldest and the newest Python version that understander supports there. Pull requests and releases also run `make audit` on macOS. The release workflow checks a base wheel installation by running `read` and `check` on the household example. If you change a dependency, commit the `uv.lock` that `uv lock` writes. The other commands are in the `Makefile`.
+Pull requests run the suite with coverage on Windows x64 and Python 3.15. Ubuntu jobs run lint, type checking and the dependency audit. A new commit cancels an older run of the same pull request.
+
+On `main`, the tests also run on macOS with Apple silicon and Intel and on Windows with x64 and ARM, covering the oldest and newest supported Python on each platform. These additional jobs run the suite without coverage. You can also run the Tests workflow manually on `main`.
+
+A release tag must point to a commit on `main` that passed the Tests workflow. The release builds both distributions and checks fresh installations using the dependencies declared by the artifacts. Windows x64 runs the base wheel and Windows ARM runs the source distribution with the MCP extra. Both run `read`, `check` and `ask` on the household example. The MCP installation also answers a query over stdio. PyPI publication follows these checks.
+
+If you change a dependency, commit the `uv.lock` that `uv lock` writes. The other commands are in the `Makefile`.
 
 ## Rules that the tests check
 
