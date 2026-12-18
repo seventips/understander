@@ -9,7 +9,7 @@ copy gets the entry of the demo namespace under namespaces in understander.yml.
 
 import argparse
 import math
-import shutil
+import os
 import tempfile
 from pathlib import Path
 
@@ -26,10 +26,34 @@ def main() -> None:
     parser.add_argument("--documents", type=int, default=8000, help="documents at least")
     parser.add_argument("--output", type=Path, help="empty or new folder")
     args = parser.parse_args()
-    output = args.output or Path(tempfile.mkdtemp(prefix="understander-bench-"))
-    output.mkdir(parents=True, exist_ok=True)
-    generate(output, args.documents)
+    try:
+        if args.output is None:
+            output = Path(tempfile.mkdtemp(prefix="understander-bench-"))
+        else:
+            output = prepare_output(args.output)
+        generate(output, args.documents)
+    except (OSError, ValueError) as exc:
+        parser.exit(1, f"{parser.prog}: {exc}\n")
     print(output)  # noqa: T201 - the folder for the next command
+
+
+def prepare_output(requested: Path) -> Path:
+    """Accept an empty or new directory, without following a redirected final component."""
+    parent = requested.absolute().parent.resolve()
+    resolved = os.path.realpath(requested)
+    if (
+        requested.is_symlink()
+        or not resolved.startswith(str(parent).rstrip(os.sep) + os.sep)
+        or Path(resolved) != parent / requested.absolute().name
+    ):
+        msg = f"Output must be a directory in the selected parent: {requested}"
+        raise ValueError(msg)
+    candidate = Path(resolved)
+    candidate.mkdir(mode=0o700, parents=True, exist_ok=True)
+    if any(candidate.iterdir()):
+        msg = f"Output directory must be empty: {candidate}"
+        raise ValueError(msg)
+    return candidate
 
 
 def generate(output: Path, documents: int) -> None:
@@ -49,19 +73,20 @@ def generate(output: Path, documents: int) -> None:
             for stem in shared:
                 text = text.replace(f"[[{stem}", f"[[{stem}-{namespace}")
             (output / target).parent.mkdir(parents=True, exist_ok=True)
-            (output / target).write_text(text, encoding="utf-8", newline="\n")
+            with (output / target).open("x", encoding="utf-8", newline="\n") as file:
+                file.write(text)
 
 
 def write_config(path: Path, namespaces: list[str]) -> None:
     """understander.yml of the demo project, with the namespaces of the copies."""
     text = (DEMO / "understander.yml").read_text(encoding="utf-8")
     data = yaml.safe_load(text)
-    if NAMESPACE not in (data.get("namespaces") or {}):
-        shutil.copy(DEMO / "understander.yml", path)
-        return
-    entry = data["namespaces"].pop(NAMESPACE)
-    data["namespaces"] |= {namespace: dict(entry or {}) for namespace in namespaces}
-    path.write_text(yaml.safe_dump(data, allow_unicode=True, sort_keys=False), encoding="utf-8")
+    if NAMESPACE in (data.get("namespaces") or {}):
+        entry = data["namespaces"].pop(NAMESPACE)
+        data["namespaces"] |= {namespace: dict(entry or {}) for namespace in namespaces}
+        text = yaml.safe_dump(data, allow_unicode=True, sort_keys=False)
+    with path.open("x", encoding="utf-8", newline="\n") as file:
+        file.write(text)
 
 
 if __name__ == "__main__":
