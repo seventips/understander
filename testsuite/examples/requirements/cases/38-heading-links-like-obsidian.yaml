@@ -1,0 +1,49 @@
+name: 'Links to headings like Obsidian: BR-01 exists because of three sections of the accessibility concept'
+changes:
+- file: wiki/concepts/raw/accessibility-concept.md
+  replace: |
+    (WCAG) 2.2 at level AA.
+  with: |
+    (WCAG) 2.2 at level AA.
+
+    ## Goal: accessibility
+
+    The products can be used by all people.
+
+    ### Subchapter
+
+    The subchapter comes before the chapter.
+
+    ## Chapter
+
+    The chapter has no subchapter.
+
+    ## A-B
+
+    This heading forms the section a-b.
+
+    ## A B
+
+    This heading has the same fragment and forms no section.
+- file: discovery/goals/A11Y/BR-01.md
+  replace: |2
+      - "[[accessibility-concept#Target group|Accessibility concept, chapter Target group]]"
+  with: |2
+      - "[[accessibility-concept#Target group|Accessibility concept, chapter Target group]]"
+      - "[[accessibility-concept#Goal accessibility]]"
+      - "[[accessibility-concept#Chapter#Subchapter]]"
+      - "[[accessibility-concept#A B]]"
+expect:
+  codes:
+  - E-LINK-TARGET
+  - E-FRAGMENT-DUPLICATE
+  findings:
+  - code: E-LINK-TARGET
+    file: discovery/goals/A11Y/BR-01.md
+    line: 11
+  - code: E-LINK-TARGET
+    file: discovery/goals/A11Y/BR-01.md
+    line: 12
+  - code: E-FRAGMENT-DUPLICATE
+    file: wiki/concepts/raw/accessibility-concept.md
+    line: 41

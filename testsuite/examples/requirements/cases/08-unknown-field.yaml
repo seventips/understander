@@ -1,0 +1,16 @@
+name: 'Typo in the field name: ''exists becuse of'' in SR-02'
+changes:
+- file: discovery/needs/A11Y/SR-02.md
+  replace: |
+    exclusively with the keyboard.
+  with: |
+    exclusively with the keyboard.
+
+    exists becuse of:: [[A11Y/BR-01]]
+expect:
+  codes:
+  - E-FIELD-UNKNOWN
+  findings:
+  - code: E-FIELD-UNKNOWN
+    file: discovery/needs/A11Y/SR-02.md
+    line: 14

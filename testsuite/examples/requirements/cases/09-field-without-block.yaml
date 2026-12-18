@@ -1,0 +1,14 @@
+name: 'Inline field without block ID: a paragraph in SR-02 exists because of the chapter Target group'
+changes:
+- file: discovery/needs/A11Y/SR-02.md
+  replace: |
+    exclusively with the keyboard.
+  with: |
+    exclusively with the keyboard. (exists because of:: [[accessibility-concept#Target group]])
+expect:
+  codes:
+  - E-FIELD-NO-BLOCK
+  findings:
+  - code: E-FIELD-NO-BLOCK
+    file: discovery/needs/A11Y/SR-02.md
+    line: 12

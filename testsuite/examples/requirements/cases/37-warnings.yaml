@@ -1,0 +1,19 @@
+name: 'Warnings: functional requirement and concept without description'
+changes:
+- file: understander.yml
+  replace: "document_types:\n  business-requirement:"
+  with: "warnings: [description]\ndocument_types:\n  business-requirement:"
+- file: understander.yml
+  replace: "id_required: true,\n      description: \"Behaviour that the system should show.\" }"
+  with: "id_required: true }"
+expect:
+  codes:
+  - W-DESCRIPTION-MISSING
+  findings: []
+  warnings:
+  - code: W-DESCRIPTION-MISSING
+    file: understander.yml
+    line: 34
+  - code: W-DESCRIPTION-MISSING
+    file: understander.yml
+    line: 45

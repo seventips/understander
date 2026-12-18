@@ -1,0 +1,3506 @@
+[
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/ADR-01",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/ADR-01",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/ADR-01",
+          "relation": "derives-from",
+          "target": "A11Y/FR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": true,
+          "steps": []
+        },
+        {
+          "source": "A11Y/ADR-01",
+          "relation": "derives-from",
+          "target": "A11Y/FR-02",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": true,
+          "steps": []
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/ADR-01",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/ADR-01",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/SPEC-01",
+          "relation": "constrained-by",
+          "target": "A11Y/ADR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": false,
+          "steps": []
+        },
+        {
+          "source": "A11Y/SPEC-02",
+          "relation": "constrained-by",
+          "target": "A11Y/ADR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": false,
+          "steps": []
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/ADR-01",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/ADR-01",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/ADR-01",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/ADR-01",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/BR-01",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/BR-01",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/BR-01",
+          "relation": "derives-from",
+          "target": "doc/wiki/concepts/raw/accessibility-concept#target-group",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": false,
+          "steps": []
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/BR-01",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/BR-01",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/SR-01",
+          "relation": "derives-from",
+          "target": "A11Y/BR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": true,
+          "steps": []
+        },
+        {
+          "source": "A11Y/SR-02",
+          "relation": "derives-from",
+          "target": "A11Y/BR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": true,
+          "steps": []
+        },
+        {
+          "source": "A11Y/SR-03",
+          "relation": "derives-from",
+          "target": "A11Y/BR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": false,
+          "steps": []
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/BR-01",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/BR-01",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/BR-01",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/BR-01",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/SR-01",
+          "relation": "derives-from",
+          "target": "A11Y/BR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": false,
+          "steps": [
+            {
+              "source": "A11Y/FR-01",
+              "relation": "derives-from",
+              "target": "A11Y/SR-01",
+              "replaced_by": [],
+              "see_above": false,
+              "cut_off": false,
+              "steps": [
+                {
+                  "source": "A11Y/SPEC-01",
+                  "relation": "resolves",
+                  "target": "A11Y/FR-01",
+                  "replaced_by": [],
+                  "see_above": false,
+                  "cut_off": false,
+                  "steps": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/BR-02",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/BR-02",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/BR-02",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/BR-02",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/SR-04",
+          "relation": "derives-from",
+          "target": "A11Y/BR-02",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": true,
+          "steps": []
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/BR-02",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/BR-02",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/BR-02",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/BR-02",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/FR-01",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/FR-01",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/FR-01",
+          "relation": "derives-from",
+          "target": "A11Y/SR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": true,
+          "steps": []
+        }
+      ],
+      "parts": [
+        {
+          "id": "A11Y/FR-01#quo-1",
+          "replaced_by": [],
+          "steps": [
+            {
+              "source": "A11Y/FR-01#quo-1",
+              "relation": "quotes",
+              "target": "doc/wiki/concepts/raw/accessibility-concept#def-screen-reader",
+              "replaced_by": [],
+              "see_above": false,
+              "cut_off": false,
+              "steps": []
+            }
+          ]
+        }
+      ],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/FR-01",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/FR-01",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/SPEC-01",
+          "relation": "resolves",
+          "target": "A11Y/FR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": false,
+          "steps": []
+        },
+        {
+          "source": "A11Y/SPEC-02",
+          "relation": "resolves",
+          "target": "A11Y/FR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": false,
+          "steps": []
+        },
+        {
+          "source": "A11Y/ADR-01",
+          "relation": "derives-from",
+          "target": "A11Y/FR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": true,
+          "steps": []
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/FR-01",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/FR-01",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/FR-01",
+          "relation": "derives-from",
+          "target": "A11Y/SR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": false,
+          "steps": [
+            {
+              "source": "A11Y/SR-01",
+              "relation": "derives-from",
+              "target": "A11Y/BR-01",
+              "replaced_by": [],
+              "see_above": false,
+              "cut_off": false,
+              "steps": []
+            }
+          ]
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/FR-01",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/FR-01",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/SPEC-01",
+          "relation": "resolves",
+          "target": "A11Y/FR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": false,
+          "steps": []
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/FR-02",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/FR-02",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/FR-02",
+          "relation": "derives-from",
+          "target": "A11Y/SR-02",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": true,
+          "steps": []
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/FR-02",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/FR-02",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/SPEC-01",
+          "relation": "resolves",
+          "target": "A11Y/FR-02",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": false,
+          "steps": []
+        },
+        {
+          "source": "A11Y/ADR-01",
+          "relation": "derives-from",
+          "target": "A11Y/FR-02",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": true,
+          "steps": []
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/FR-02",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/FR-02",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/FR-02",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/FR-02",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/SPEC-01",
+          "relation": "resolves",
+          "target": "A11Y/FR-02",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": false,
+          "steps": []
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/FR-03",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/FR-03",
+      "replaced_by": [
+        "A11Y/FR-04"
+      ],
+      "steps": [
+        {
+          "source": "A11Y/FR-03",
+          "relation": "derives-from",
+          "target": "A11Y/SR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": true,
+          "steps": []
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/FR-03",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/FR-03",
+      "replaced_by": [
+        "A11Y/FR-04"
+      ],
+      "steps": [
+        {
+          "source": "A11Y/SPEC-04",
+          "relation": "resolves",
+          "target": "A11Y/FR-03",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": false,
+          "steps": []
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/FR-03",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/FR-03",
+      "replaced_by": [
+        "A11Y/FR-04"
+      ],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/FR-03",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/FR-03",
+      "replaced_by": [
+        "A11Y/FR-04"
+      ],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/FR-04",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/FR-04",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/FR-04",
+          "relation": "derives-from",
+          "target": "A11Y/SR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": true,
+          "steps": []
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/FR-04",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/FR-04",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/SPEC-03",
+          "relation": "resolves",
+          "target": "A11Y/FR-04",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": false,
+          "steps": []
+        }
+      ],
+      "parts": [
+        {
+          "id": "A11Y/FR-04#dec-1",
+          "replaced_by": [],
+          "steps": [
+            {
+              "source": "A11Y/SPEC-03#dec-1",
+              "relation": "derives-from",
+              "target": "A11Y/FR-04#dec-1",
+              "replaced_by": [],
+              "see_above": false,
+              "cut_off": false,
+              "steps": []
+            },
+            {
+              "source": "A11Y/FR-04#rat-1",
+              "relation": "supports",
+              "target": "A11Y/FR-04#dec-1",
+              "replaced_by": [],
+              "see_above": false,
+              "cut_off": false,
+              "steps": []
+            }
+          ]
+        }
+      ],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/FR-04",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/FR-04",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/FR-04",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/FR-04",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/NFR-01",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/NFR-01",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/NFR-01",
+          "relation": "derives-from",
+          "target": "A11Y/SR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": true,
+          "steps": []
+        },
+        {
+          "source": "A11Y/NFR-01",
+          "relation": "derives-from",
+          "target": "A11Y/SR-02",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": true,
+          "steps": []
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/NFR-01",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/NFR-01",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/SPEC-01",
+          "relation": "constrained-by",
+          "target": "A11Y/NFR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": false,
+          "steps": []
+        },
+        {
+          "source": "A11Y/NFR-02",
+          "relation": "conflicts-with",
+          "target": "A11Y/NFR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": false,
+          "steps": []
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/NFR-01",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/NFR-01",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/NFR-01",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/NFR-01",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/NFR-02",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/NFR-02",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/NFR-02",
+          "relation": "derives-from",
+          "target": "A11Y/SR-04",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": true,
+          "steps": []
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/NFR-02",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/NFR-02",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/NFR-01",
+          "relation": "conflicts-with",
+          "target": "A11Y/NFR-02",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": true,
+          "steps": []
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/NFR-02",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/NFR-02",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/NFR-02",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/NFR-02",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/SPEC-01",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/SPEC-01",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/SPEC-01",
+          "relation": "resolves",
+          "target": "A11Y/FR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": true,
+          "steps": []
+        },
+        {
+          "source": "A11Y/SPEC-01",
+          "relation": "resolves",
+          "target": "A11Y/FR-02",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": true,
+          "steps": []
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/SPEC-01",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/SPEC-01",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/SPEC-01",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/SPEC-01",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/SPEC-01",
+          "relation": "resolves",
+          "target": "A11Y/FR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": false,
+          "steps": [
+            {
+              "source": "A11Y/FR-01",
+              "relation": "derives-from",
+              "target": "A11Y/SR-01",
+              "replaced_by": [],
+              "see_above": false,
+              "cut_off": false,
+              "steps": [
+                {
+                  "source": "A11Y/SR-01",
+                  "relation": "derives-from",
+                  "target": "A11Y/BR-01",
+                  "replaced_by": [],
+                  "see_above": false,
+                  "cut_off": false,
+                  "steps": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "source": "A11Y/SPEC-01",
+          "relation": "resolves",
+          "target": "A11Y/FR-02",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": false,
+          "steps": []
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/SPEC-01",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/SPEC-01",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/SPEC-02",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/SPEC-02",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/SPEC-02",
+          "relation": "resolves",
+          "target": "A11Y/FR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": true,
+          "steps": []
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/SPEC-02",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/SPEC-02",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/SPEC-02",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/SPEC-02",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/SPEC-02",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/SPEC-02",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/SPEC-03",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/SPEC-03",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/SPEC-03",
+          "relation": "resolves",
+          "target": "A11Y/FR-04",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": true,
+          "steps": []
+        }
+      ],
+      "parts": [
+        {
+          "id": "A11Y/SPEC-03#dec-1",
+          "replaced_by": [],
+          "steps": [
+            {
+              "source": "A11Y/SPEC-03#dec-1",
+              "relation": "derives-from",
+              "target": "A11Y/FR-04#dec-1",
+              "replaced_by": [],
+              "see_above": false,
+              "cut_off": false,
+              "steps": []
+            }
+          ]
+        }
+      ],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/SPEC-03",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/SPEC-03",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/SPEC-03",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/SPEC-03",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/SPEC-03",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/SPEC-03",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/SPEC-04",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/SPEC-04",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/SPEC-04",
+          "relation": "resolves",
+          "target": "A11Y/FR-03",
+          "replaced_by": [
+            "A11Y/FR-04"
+          ],
+          "see_above": false,
+          "cut_off": true,
+          "steps": []
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/SPEC-04",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/SPEC-04",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/SPEC-04",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/SPEC-04",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/SPEC-04",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/SPEC-04",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/SR-01",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/SR-01",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/SR-01",
+          "relation": "derives-from",
+          "target": "A11Y/BR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": true,
+          "steps": []
+        }
+      ],
+      "parts": [
+        {
+          "id": "A11Y/SR-01#clm-1",
+          "replaced_by": [],
+          "steps": [
+            {
+              "source": "A11Y/SR-01#clm-1",
+              "relation": "derives-from",
+              "target": "doc/wiki/concepts/raw/accessibility-concept#clm-1",
+              "replaced_by": [],
+              "see_above": false,
+              "cut_off": false,
+              "steps": []
+            }
+          ]
+        }
+      ],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/SR-01",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/SR-01",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/FR-01",
+          "relation": "derives-from",
+          "target": "A11Y/SR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": true,
+          "steps": []
+        },
+        {
+          "source": "A11Y/FR-03",
+          "relation": "derives-from",
+          "target": "A11Y/SR-01",
+          "replaced_by": [
+            "A11Y/FR-04"
+          ],
+          "see_above": false,
+          "cut_off": true,
+          "steps": []
+        },
+        {
+          "source": "A11Y/FR-04",
+          "relation": "derives-from",
+          "target": "A11Y/SR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": true,
+          "steps": []
+        },
+        {
+          "source": "A11Y/NFR-01",
+          "relation": "derives-from",
+          "target": "A11Y/SR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": true,
+          "steps": []
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/SR-01",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/SR-01",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/SR-01",
+          "relation": "derives-from",
+          "target": "A11Y/BR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": false,
+          "steps": []
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/SR-01",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/SR-01",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/FR-01",
+          "relation": "derives-from",
+          "target": "A11Y/SR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": false,
+          "steps": [
+            {
+              "source": "A11Y/SPEC-01",
+              "relation": "resolves",
+              "target": "A11Y/FR-01",
+              "replaced_by": [],
+              "see_above": false,
+              "cut_off": false,
+              "steps": []
+            }
+          ]
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/SR-02",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/SR-02",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/SR-02",
+          "relation": "derives-from",
+          "target": "A11Y/BR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": true,
+          "steps": []
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/SR-02",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/SR-02",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/FR-02",
+          "relation": "derives-from",
+          "target": "A11Y/SR-02",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": true,
+          "steps": []
+        },
+        {
+          "source": "A11Y/NFR-01",
+          "relation": "derives-from",
+          "target": "A11Y/SR-02",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": true,
+          "steps": []
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/SR-02",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/SR-02",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/SR-02",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/SR-02",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/SR-03",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/SR-03",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/SR-03",
+          "relation": "derives-from",
+          "target": "A11Y/BR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": true,
+          "steps": []
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/SR-03",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/SR-03",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/SR-03",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/SR-03",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/SR-03",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/SR-03",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/SR-04",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/SR-04",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/SR-04",
+          "relation": "derives-from",
+          "target": "A11Y/BR-02",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": false,
+          "steps": []
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/SR-04",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/SR-04",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/NFR-02",
+          "relation": "derives-from",
+          "target": "A11Y/SR-04",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": true,
+          "steps": []
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/SR-04",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/SR-04",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/SR-04",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "id": "A11Y/SR-04",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/SR-01",
+      "depth": 2
+    },
+    "result": {
+      "id": "A11Y/SR-01",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/SR-01",
+          "relation": "derives-from",
+          "target": "A11Y/BR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": false,
+          "steps": [
+            {
+              "source": "A11Y/BR-01",
+              "relation": "derives-from",
+              "target": "doc/wiki/concepts/raw/accessibility-concept#target-group",
+              "replaced_by": [],
+              "see_above": false,
+              "cut_off": false,
+              "steps": []
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "A11Y/SR-01#clm-1",
+          "replaced_by": [],
+          "steps": [
+            {
+              "source": "A11Y/SR-01#clm-1",
+              "relation": "derives-from",
+              "target": "doc/wiki/concepts/raw/accessibility-concept#clm-1",
+              "replaced_by": [],
+              "see_above": false,
+              "cut_off": false,
+              "steps": []
+            }
+          ]
+        }
+      ],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/SR-01",
+      "depth": 2
+    },
+    "result": {
+      "id": "A11Y/SR-01",
+      "replaced_by": [],
+      "steps": [
+        {
+          "source": "A11Y/FR-01",
+          "relation": "derives-from",
+          "target": "A11Y/SR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": false,
+          "steps": [
+            {
+              "source": "A11Y/SPEC-01",
+              "relation": "resolves",
+              "target": "A11Y/FR-01",
+              "replaced_by": [],
+              "see_above": false,
+              "cut_off": false,
+              "steps": []
+            },
+            {
+              "source": "A11Y/SPEC-02",
+              "relation": "resolves",
+              "target": "A11Y/FR-01",
+              "replaced_by": [],
+              "see_above": false,
+              "cut_off": false,
+              "steps": []
+            },
+            {
+              "source": "A11Y/ADR-01",
+              "relation": "derives-from",
+              "target": "A11Y/FR-01",
+              "replaced_by": [],
+              "see_above": false,
+              "cut_off": true,
+              "steps": []
+            }
+          ]
+        },
+        {
+          "source": "A11Y/FR-03",
+          "relation": "derives-from",
+          "target": "A11Y/SR-01",
+          "replaced_by": [
+            "A11Y/FR-04"
+          ],
+          "see_above": false,
+          "cut_off": false,
+          "steps": [
+            {
+              "source": "A11Y/SPEC-04",
+              "relation": "resolves",
+              "target": "A11Y/FR-03",
+              "replaced_by": [],
+              "see_above": false,
+              "cut_off": false,
+              "steps": []
+            }
+          ]
+        },
+        {
+          "source": "A11Y/FR-04",
+          "relation": "derives-from",
+          "target": "A11Y/SR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": false,
+          "steps": [
+            {
+              "source": "A11Y/SPEC-03",
+              "relation": "resolves",
+              "target": "A11Y/FR-04",
+              "replaced_by": [],
+              "see_above": false,
+              "cut_off": false,
+              "steps": []
+            }
+          ]
+        },
+        {
+          "source": "A11Y/NFR-01",
+          "relation": "derives-from",
+          "target": "A11Y/SR-01",
+          "replaced_by": [],
+          "see_above": false,
+          "cut_off": false,
+          "steps": [
+            {
+              "source": "A11Y/SPEC-01",
+              "relation": "constrained-by",
+              "target": "A11Y/NFR-01",
+              "replaced_by": [],
+              "see_above": false,
+              "cut_off": false,
+              "steps": []
+            },
+            {
+              "source": "A11Y/NFR-02",
+              "relation": "conflicts-with",
+              "target": "A11Y/NFR-01",
+              "replaced_by": [],
+              "see_above": false,
+              "cut_off": false,
+              "steps": []
+            }
+          ]
+        }
+      ],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  },
+  {
+    "command": "why",
+    "request": {
+      "id": "A11Y/SR-01#ac-1",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/SR-01#ac-1",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        }
+      ]
+    }
+  },
+  {
+    "command": "what-if",
+    "request": {
+      "id": "A11Y/SR-01#ac-1",
+      "depth": 1
+    },
+    "result": {
+      "id": "A11Y/SR-01#ac-1",
+      "replaced_by": [],
+      "steps": [],
+      "parts": [],
+      "followed": [
+        {
+          "relation": "derives-from",
+          "field": "exists because of"
+        },
+        {
+          "relation": "resolves",
+          "field": "describes solution for"
+        },
+        {
+          "relation": "constrained-by",
+          "field": "constrained by"
+        },
+        {
+          "relation": "informed-by",
+          "field": "informed by"
+        },
+        {
+          "relation": "conflicts-with",
+          "field": "in conflict with"
+        },
+        {
+          "relation": "quotes",
+          "field": "cites"
+        },
+        {
+          "relation": "supports",
+          "field": "speaks for"
+        },
+        {
+          "relation": "opposes",
+          "field": "speaks against"
+        }
+      ]
+    }
+  }
+]

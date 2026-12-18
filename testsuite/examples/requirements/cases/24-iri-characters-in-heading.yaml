@@ -1,0 +1,20 @@
+name: 'Characters that are not allowed in IRIs: BR-01 exists because of a section with backticks and quotes in its heading'
+changes:
+- file: wiki/concepts/raw/accessibility-concept.md
+  replace: |
+    (WCAG) 2.2 at level AA.
+  with: |
+    (WCAG) 2.2 at level AA.
+
+    ## Command `read` and "check"
+
+    The commands read and check the documents.
+- file: discovery/goals/A11Y/BR-01.md
+  replace: |2
+      - "[[accessibility-concept#Target group|Accessibility concept, chapter Target group]]"
+  with: |2
+      - "[[accessibility-concept#Target group|Accessibility concept, chapter Target group]]"
+      - '[[accessibility-concept#Command `read` and "check"]]'
+expect:
+  codes: []
+  findings: []

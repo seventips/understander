@@ -1,0 +1,12 @@
+name: 'Prefix: SPEC-01 has the id A11Y/SP-01, the type Specification has the prefix SPEC'
+changes:
+- file: solution/specifications/A11Y/SPEC-01.md
+  replace: 'id: A11Y/SPEC-01'
+  with: 'id: A11Y/SP-01'
+expect:
+  codes:
+  - E-ID-PREFIX
+  findings:
+  - code: E-ID-PREFIX
+    file: solution/specifications/A11Y/SPEC-01.md
+    line: 2

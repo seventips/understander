@@ -1,0 +1,1072 @@
+{
+  "A11Y/ADR-01": {
+    "id": "A11Y/ADR-01",
+    "document": "A11Y/ADR-01",
+    "title": "Native HTML form elements in the registration",
+    "type": "architecture-decision-record",
+    "type_label": "Architecture decision",
+    "owner": "engineering",
+    "tags": [],
+    "file": "solution/decisions/A11Y/ADR-01.md",
+    "replaced_by": [],
+    "heading": null,
+    "block_type": null,
+    "block_type_label": null,
+    "text": null,
+    "outgoing": [
+      {
+        "source": "A11Y/ADR-01",
+        "relation": "derives-from",
+        "target": "A11Y/FR-01",
+        "target_title": "Registration form for screen readers",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/ADR-01",
+        "relation": "derives-from",
+        "target": "A11Y/FR-02",
+        "target_title": "Operate the registration fully with the keyboard",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "incoming": [
+      {
+        "source": "A11Y/SPEC-01",
+        "source_title": "Registration form",
+        "source_replaced_by": [],
+        "relation": "constrained-by",
+        "target": "A11Y/ADR-01",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/SPEC-02",
+        "source_title": "Error messages in the registration form",
+        "source_replaced_by": [],
+        "relation": "constrained-by",
+        "target": "A11Y/ADR-01",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "mentions": [],
+    "mentioned_in": []
+  },
+  "A11Y/BR-01": {
+    "id": "A11Y/BR-01",
+    "document": "A11Y/BR-01",
+    "title": "Make products accessible to people with disabilities",
+    "type": "business-requirement",
+    "type_label": "Business goal",
+    "owner": "business",
+    "tags": [
+      "release-1"
+    ],
+    "file": "discovery/goals/A11Y/BR-01.md",
+    "replaced_by": [],
+    "heading": null,
+    "block_type": null,
+    "block_type_label": null,
+    "text": null,
+    "outgoing": [
+      {
+        "source": "A11Y/BR-01",
+        "relation": "derives-from",
+        "target": "doc/wiki/concepts/raw/accessibility-concept#target-group",
+        "target_title": "Accessibility concept",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "incoming": [
+      {
+        "source": "A11Y/SR-01",
+        "source_title": "Complete the registration with a screen reader",
+        "source_replaced_by": [],
+        "relation": "derives-from",
+        "target": "A11Y/BR-01",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/SR-02",
+        "source_title": "Operate the registration with the keyboard only",
+        "source_replaced_by": [],
+        "relation": "derives-from",
+        "target": "A11Y/BR-01",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/SR-03",
+        "source_title": "Understand explainer videos without sound",
+        "source_replaced_by": [],
+        "relation": "derives-from",
+        "target": "A11Y/BR-01",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "mentions": [],
+    "mentioned_in": []
+  },
+  "A11Y/BR-02": {
+    "id": "A11Y/BR-02",
+    "document": "A11Y/BR-02",
+    "title": "Protect personal data on shared devices",
+    "type": "business-requirement",
+    "type_label": "Business goal",
+    "owner": "business",
+    "tags": [],
+    "file": "discovery/goals/A11Y/BR-02.md",
+    "replaced_by": [],
+    "heading": null,
+    "block_type": null,
+    "block_type_label": null,
+    "text": null,
+    "outgoing": [],
+    "incoming": [
+      {
+        "source": "A11Y/SR-04",
+        "source_title": "A cancelled registration leaves no data behind",
+        "source_replaced_by": [],
+        "relation": "derives-from",
+        "target": "A11Y/BR-02",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "mentions": [],
+    "mentioned_in": []
+  },
+  "A11Y/FR-01": {
+    "id": "A11Y/FR-01",
+    "document": "A11Y/FR-01",
+    "title": "Registration form for screen readers",
+    "type": "functional-requirement",
+    "type_label": "Functional requirement",
+    "owner": "business",
+    "tags": [
+      "release-1"
+    ],
+    "file": "discovery/features/A11Y/FR-01.md",
+    "replaced_by": [],
+    "heading": null,
+    "block_type": null,
+    "block_type_label": null,
+    "text": null,
+    "outgoing": [
+      {
+        "source": "A11Y/FR-01",
+        "relation": "derives-from",
+        "target": "A11Y/SR-01",
+        "target_title": "Complete the registration with a screen reader",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/FR-01",
+        "relation": "fulfills",
+        "target": "A11Y/SR-01#ac-1",
+        "target_title": "Complete the registration with a screen reader",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/FR-01",
+        "relation": "fulfills",
+        "target": "A11Y/SR-01#ac-2",
+        "target_title": "Complete the registration with a screen reader",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/FR-01",
+        "relation": "fulfills",
+        "target": "A11Y/SR-01#ac-3",
+        "target_title": "Complete the registration with a screen reader",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/FR-01#quo-1",
+        "relation": "quotes",
+        "target": "doc/wiki/concepts/raw/accessibility-concept#def-screen-reader",
+        "target_title": "Accessibility concept",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "incoming": [
+      {
+        "source": "A11Y/ADR-01",
+        "source_title": "Native HTML form elements in the registration",
+        "source_replaced_by": [],
+        "relation": "derives-from",
+        "target": "A11Y/FR-01",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/SPEC-01",
+        "source_title": "Registration form",
+        "source_replaced_by": [],
+        "relation": "resolves",
+        "target": "A11Y/FR-01",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/SPEC-02",
+        "source_title": "Error messages in the registration form",
+        "source_replaced_by": [],
+        "relation": "resolves",
+        "target": "A11Y/FR-01",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "mentions": [],
+    "mentioned_in": []
+  },
+  "A11Y/FR-02": {
+    "id": "A11Y/FR-02",
+    "document": "A11Y/FR-02",
+    "title": "Operate the registration fully with the keyboard",
+    "type": "functional-requirement",
+    "type_label": "Functional requirement",
+    "owner": "business",
+    "tags": [
+      "release-1"
+    ],
+    "file": "discovery/features/A11Y/FR-02.md",
+    "replaced_by": [],
+    "heading": null,
+    "block_type": null,
+    "block_type_label": null,
+    "text": null,
+    "outgoing": [
+      {
+        "source": "A11Y/FR-02",
+        "relation": "derives-from",
+        "target": "A11Y/SR-02",
+        "target_title": "Operate the registration with the keyboard only",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/FR-02",
+        "relation": "fulfills",
+        "target": "A11Y/SR-02#ac-1",
+        "target_title": "Operate the registration with the keyboard only",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/FR-02",
+        "relation": "fulfills",
+        "target": "A11Y/SR-02#ac-2",
+        "target_title": "Operate the registration with the keyboard only",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "incoming": [
+      {
+        "source": "A11Y/ADR-01",
+        "source_title": "Native HTML form elements in the registration",
+        "source_replaced_by": [],
+        "relation": "derives-from",
+        "target": "A11Y/FR-02",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/SPEC-01",
+        "source_title": "Registration form",
+        "source_replaced_by": [],
+        "relation": "resolves",
+        "target": "A11Y/FR-02",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "mentions": [],
+    "mentioned_in": []
+  },
+  "A11Y/FR-03": {
+    "id": "A11Y/FR-03",
+    "document": "A11Y/FR-03",
+    "title": "Picture puzzle with audio alternative",
+    "type": "functional-requirement",
+    "type_label": "Functional requirement",
+    "owner": "business",
+    "tags": [],
+    "file": "discovery/features/A11Y/FR-03.md",
+    "replaced_by": [
+      "A11Y/FR-04"
+    ],
+    "heading": null,
+    "block_type": null,
+    "block_type_label": null,
+    "text": null,
+    "outgoing": [
+      {
+        "source": "A11Y/FR-03",
+        "relation": "derives-from",
+        "target": "A11Y/SR-01",
+        "target_title": "Complete the registration with a screen reader",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/FR-03",
+        "relation": "fulfills",
+        "target": "A11Y/SR-01#ac-4",
+        "target_title": "Complete the registration with a screen reader",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "incoming": [
+      {
+        "source": "A11Y/SPEC-04",
+        "source_title": "Picture puzzle with a sequence of numbers read aloud",
+        "source_replaced_by": [],
+        "relation": "resolves",
+        "target": "A11Y/FR-03",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/FR-04",
+        "source_title": "Protection against automated sign-ups without a puzzle",
+        "source_replaced_by": [],
+        "relation": "supersedes",
+        "target": "A11Y/FR-03",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "mentions": [],
+    "mentioned_in": []
+  },
+  "A11Y/FR-04": {
+    "id": "A11Y/FR-04",
+    "document": "A11Y/FR-04",
+    "title": "Protection against automated sign-ups without a puzzle",
+    "type": "functional-requirement",
+    "type_label": "Functional requirement",
+    "owner": "business",
+    "tags": [],
+    "file": "discovery/features/A11Y/FR-04.md",
+    "replaced_by": [],
+    "heading": null,
+    "block_type": null,
+    "block_type_label": null,
+    "text": null,
+    "outgoing": [
+      {
+        "source": "A11Y/FR-04",
+        "relation": "derives-from",
+        "target": "A11Y/SR-01",
+        "target_title": "Complete the registration with a screen reader",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/FR-04",
+        "relation": "fulfills",
+        "target": "A11Y/SR-01#ac-4",
+        "target_title": "Complete the registration with a screen reader",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/FR-04",
+        "relation": "supersedes",
+        "target": "A11Y/FR-03",
+        "target_title": "Picture puzzle with audio alternative",
+        "target_replaced_by": [
+          "A11Y/FR-04"
+        ],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/FR-04#rat-1",
+        "relation": "supports",
+        "target": "A11Y/FR-04#dec-1",
+        "target_title": "Protection against automated sign-ups without a puzzle",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "incoming": [
+      {
+        "source": "A11Y/SPEC-03#dec-1",
+        "source_title": "Time check on submit",
+        "source_replaced_by": [],
+        "relation": "derives-from",
+        "target": "A11Y/FR-04#dec-1",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/SPEC-03",
+        "source_title": "Time check on submit",
+        "source_replaced_by": [],
+        "relation": "resolves",
+        "target": "A11Y/FR-04",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "mentions": [],
+    "mentioned_in": []
+  },
+  "A11Y/NFR-01": {
+    "id": "A11Y/NFR-01",
+    "document": "A11Y/NFR-01",
+    "title": "Conformance with WCAG 2.2 at level AA",
+    "type": "non-functional-requirement",
+    "type_label": "Non-functional requirement",
+    "owner": "governance",
+    "tags": [],
+    "file": "discovery/constraints/A11Y/NFR-01.md",
+    "replaced_by": [],
+    "heading": null,
+    "block_type": null,
+    "block_type_label": null,
+    "text": null,
+    "outgoing": [
+      {
+        "source": "A11Y/NFR-01",
+        "relation": "derives-from",
+        "target": "A11Y/SR-01",
+        "target_title": "Complete the registration with a screen reader",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/NFR-01",
+        "relation": "derives-from",
+        "target": "A11Y/SR-02",
+        "target_title": "Operate the registration with the keyboard only",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/NFR-01",
+        "relation": "informed-by",
+        "target": "doc/wiki/concepts/raw/accessibility-concept#standard",
+        "target_title": "Accessibility concept",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "incoming": [
+      {
+        "source": "A11Y/NFR-02",
+        "source_title": "Cancel the registration after ten minutes without input",
+        "source_replaced_by": [],
+        "relation": "conflicts-with",
+        "target": "A11Y/NFR-01",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/SPEC-01",
+        "source_title": "Registration form",
+        "source_replaced_by": [],
+        "relation": "constrained-by",
+        "target": "A11Y/NFR-01",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "mentions": [],
+    "mentioned_in": []
+  },
+  "A11Y/NFR-02": {
+    "id": "A11Y/NFR-02",
+    "document": "A11Y/NFR-02",
+    "title": "Cancel the registration after ten minutes without input",
+    "type": "non-functional-requirement",
+    "type_label": "Non-functional requirement",
+    "owner": "governance",
+    "tags": [],
+    "file": "discovery/constraints/A11Y/NFR-02.md",
+    "replaced_by": [],
+    "heading": null,
+    "block_type": null,
+    "block_type_label": null,
+    "text": null,
+    "outgoing": [
+      {
+        "source": "A11Y/NFR-02",
+        "relation": "conflicts-with",
+        "target": "A11Y/NFR-01",
+        "target_title": "Conformance with WCAG 2.2 at level AA",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/NFR-02",
+        "relation": "derives-from",
+        "target": "A11Y/SR-04",
+        "target_title": "A cancelled registration leaves no data behind",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/NFR-02",
+        "relation": "fulfills",
+        "target": "A11Y/SR-04#ac-1",
+        "target_title": "A cancelled registration leaves no data behind",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "incoming": [],
+    "mentions": [],
+    "mentioned_in": []
+  },
+  "A11Y/SPEC-01": {
+    "id": "A11Y/SPEC-01",
+    "document": "A11Y/SPEC-01",
+    "title": "Registration form",
+    "type": "specification",
+    "type_label": "Specification",
+    "owner": "engineering",
+    "tags": [
+      "release-1"
+    ],
+    "file": "solution/specifications/A11Y/SPEC-01.md",
+    "replaced_by": [],
+    "heading": null,
+    "block_type": null,
+    "block_type_label": null,
+    "text": null,
+    "outgoing": [
+      {
+        "source": "A11Y/SPEC-01",
+        "relation": "constrained-by",
+        "target": "A11Y/ADR-01",
+        "target_title": "Native HTML form elements in the registration",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/SPEC-01",
+        "relation": "constrained-by",
+        "target": "A11Y/NFR-01",
+        "target_title": "Conformance with WCAG 2.2 at level AA",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/SPEC-01",
+        "relation": "resolves",
+        "target": "A11Y/FR-01",
+        "target_title": "Registration form for screen readers",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/SPEC-01",
+        "relation": "resolves",
+        "target": "A11Y/FR-02",
+        "target_title": "Operate the registration fully with the keyboard",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "incoming": [],
+    "mentions": [],
+    "mentioned_in": []
+  },
+  "A11Y/SPEC-02": {
+    "id": "A11Y/SPEC-02",
+    "document": "A11Y/SPEC-02",
+    "title": "Error messages in the registration form",
+    "type": "specification",
+    "type_label": "Specification",
+    "owner": "engineering",
+    "tags": [],
+    "file": "solution/specifications/A11Y/SPEC-02.md",
+    "replaced_by": [],
+    "heading": null,
+    "block_type": null,
+    "block_type_label": null,
+    "text": null,
+    "outgoing": [
+      {
+        "source": "A11Y/SPEC-02",
+        "relation": "constrained-by",
+        "target": "A11Y/ADR-01",
+        "target_title": "Native HTML form elements in the registration",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/SPEC-02",
+        "relation": "resolves",
+        "target": "A11Y/FR-01",
+        "target_title": "Registration form for screen readers",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "incoming": [],
+    "mentions": [],
+    "mentioned_in": []
+  },
+  "A11Y/SPEC-03": {
+    "id": "A11Y/SPEC-03",
+    "document": "A11Y/SPEC-03",
+    "title": "Time check on submit",
+    "type": "specification",
+    "type_label": "Specification",
+    "owner": "engineering",
+    "tags": [],
+    "file": "solution/specifications/A11Y/SPEC-03.md",
+    "replaced_by": [],
+    "heading": null,
+    "block_type": null,
+    "block_type_label": null,
+    "text": null,
+    "outgoing": [
+      {
+        "source": "A11Y/SPEC-03#dec-1",
+        "relation": "derives-from",
+        "target": "A11Y/FR-04#dec-1",
+        "target_title": "Protection against automated sign-ups without a puzzle",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/SPEC-03",
+        "relation": "resolves",
+        "target": "A11Y/FR-04",
+        "target_title": "Protection against automated sign-ups without a puzzle",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "incoming": [],
+    "mentions": [],
+    "mentioned_in": []
+  },
+  "A11Y/SPEC-04": {
+    "id": "A11Y/SPEC-04",
+    "document": "A11Y/SPEC-04",
+    "title": "Picture puzzle with a sequence of numbers read aloud",
+    "type": "specification",
+    "type_label": "Specification",
+    "owner": "engineering",
+    "tags": [],
+    "file": "solution/specifications/A11Y/SPEC-04.md",
+    "replaced_by": [],
+    "heading": null,
+    "block_type": null,
+    "block_type_label": null,
+    "text": null,
+    "outgoing": [
+      {
+        "source": "A11Y/SPEC-04",
+        "relation": "resolves",
+        "target": "A11Y/FR-03",
+        "target_title": "Picture puzzle with audio alternative",
+        "target_replaced_by": [
+          "A11Y/FR-04"
+        ],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "incoming": [],
+    "mentions": [],
+    "mentioned_in": []
+  },
+  "A11Y/SR-01": {
+    "id": "A11Y/SR-01",
+    "document": "A11Y/SR-01",
+    "title": "Complete the registration with a screen reader",
+    "type": "stakeholder-requirement",
+    "type_label": "Stakeholder requirement",
+    "owner": "business",
+    "tags": [
+      "release-1"
+    ],
+    "file": "discovery/needs/A11Y/SR-01.md",
+    "replaced_by": [],
+    "heading": null,
+    "block_type": null,
+    "block_type_label": null,
+    "text": null,
+    "outgoing": [
+      {
+        "source": "A11Y/SR-01#ac-3",
+        "relation": "applies-if",
+        "target": "A11Y/SR-01#ac-2",
+        "target_title": "Complete the registration with a screen reader",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/SR-01",
+        "relation": "derives-from",
+        "target": "A11Y/BR-01",
+        "target_title": "Make products accessible to people with disabilities",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/SR-01#clm-1",
+        "relation": "derives-from",
+        "target": "doc/wiki/concepts/raw/accessibility-concept#clm-1",
+        "target_title": "Accessibility concept",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "incoming": [
+      {
+        "source": "A11Y/FR-01",
+        "source_title": "Registration form for screen readers",
+        "source_replaced_by": [],
+        "relation": "derives-from",
+        "target": "A11Y/SR-01",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/FR-03",
+        "source_title": "Picture puzzle with audio alternative",
+        "source_replaced_by": [
+          "A11Y/FR-04"
+        ],
+        "relation": "derives-from",
+        "target": "A11Y/SR-01",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/FR-04",
+        "source_title": "Protection against automated sign-ups without a puzzle",
+        "source_replaced_by": [],
+        "relation": "derives-from",
+        "target": "A11Y/SR-01",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/NFR-01",
+        "source_title": "Conformance with WCAG 2.2 at level AA",
+        "source_replaced_by": [],
+        "relation": "derives-from",
+        "target": "A11Y/SR-01",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/FR-01",
+        "source_title": "Registration form for screen readers",
+        "source_replaced_by": [],
+        "relation": "fulfills",
+        "target": "A11Y/SR-01#ac-1",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/FR-01",
+        "source_title": "Registration form for screen readers",
+        "source_replaced_by": [],
+        "relation": "fulfills",
+        "target": "A11Y/SR-01#ac-2",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/FR-01",
+        "source_title": "Registration form for screen readers",
+        "source_replaced_by": [],
+        "relation": "fulfills",
+        "target": "A11Y/SR-01#ac-3",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/FR-03",
+        "source_title": "Picture puzzle with audio alternative",
+        "source_replaced_by": [
+          "A11Y/FR-04"
+        ],
+        "relation": "fulfills",
+        "target": "A11Y/SR-01#ac-4",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/FR-04",
+        "source_title": "Protection against automated sign-ups without a puzzle",
+        "source_replaced_by": [],
+        "relation": "fulfills",
+        "target": "A11Y/SR-01#ac-4",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "mentions": [],
+    "mentioned_in": []
+  },
+  "A11Y/SR-02": {
+    "id": "A11Y/SR-02",
+    "document": "A11Y/SR-02",
+    "title": "Operate the registration with the keyboard only",
+    "type": "stakeholder-requirement",
+    "type_label": "Stakeholder requirement",
+    "owner": "business",
+    "tags": [],
+    "file": "discovery/needs/A11Y/SR-02.md",
+    "replaced_by": [],
+    "heading": null,
+    "block_type": null,
+    "block_type_label": null,
+    "text": null,
+    "outgoing": [
+      {
+        "source": "A11Y/SR-02",
+        "relation": "derives-from",
+        "target": "A11Y/BR-01",
+        "target_title": "Make products accessible to people with disabilities",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "incoming": [
+      {
+        "source": "A11Y/FR-02",
+        "source_title": "Operate the registration fully with the keyboard",
+        "source_replaced_by": [],
+        "relation": "derives-from",
+        "target": "A11Y/SR-02",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/NFR-01",
+        "source_title": "Conformance with WCAG 2.2 at level AA",
+        "source_replaced_by": [],
+        "relation": "derives-from",
+        "target": "A11Y/SR-02",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/FR-02",
+        "source_title": "Operate the registration fully with the keyboard",
+        "source_replaced_by": [],
+        "relation": "fulfills",
+        "target": "A11Y/SR-02#ac-1",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/FR-02",
+        "source_title": "Operate the registration fully with the keyboard",
+        "source_replaced_by": [],
+        "relation": "fulfills",
+        "target": "A11Y/SR-02#ac-2",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "mentions": [],
+    "mentioned_in": []
+  },
+  "A11Y/SR-03": {
+    "id": "A11Y/SR-03",
+    "document": "A11Y/SR-03",
+    "title": "Understand explainer videos without sound",
+    "type": "stakeholder-requirement",
+    "type_label": "Stakeholder requirement",
+    "owner": "business",
+    "tags": [],
+    "file": "discovery/needs/A11Y/SR-03.md",
+    "replaced_by": [],
+    "heading": null,
+    "block_type": null,
+    "block_type_label": null,
+    "text": null,
+    "outgoing": [
+      {
+        "source": "A11Y/SR-03",
+        "relation": "derives-from",
+        "target": "A11Y/BR-01",
+        "target_title": "Make products accessible to people with disabilities",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "incoming": [],
+    "mentions": [],
+    "mentioned_in": []
+  },
+  "A11Y/SR-04": {
+    "id": "A11Y/SR-04",
+    "document": "A11Y/SR-04",
+    "title": "A cancelled registration leaves no data behind",
+    "type": "stakeholder-requirement",
+    "type_label": "Stakeholder requirement",
+    "owner": "business",
+    "tags": [],
+    "file": "discovery/needs/A11Y/SR-04.md",
+    "replaced_by": [],
+    "heading": null,
+    "block_type": null,
+    "block_type_label": null,
+    "text": null,
+    "outgoing": [
+      {
+        "source": "A11Y/SR-04",
+        "relation": "derives-from",
+        "target": "A11Y/BR-02",
+        "target_title": "Protect personal data on shared devices",
+        "target_replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "incoming": [
+      {
+        "source": "A11Y/NFR-02",
+        "source_title": "Cancel the registration after ten minutes without input",
+        "source_replaced_by": [],
+        "relation": "derives-from",
+        "target": "A11Y/SR-04",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      },
+      {
+        "source": "A11Y/NFR-02",
+        "source_title": "Cancel the registration after ten minutes without input",
+        "source_replaced_by": [],
+        "relation": "fulfills",
+        "target": "A11Y/SR-04#ac-1",
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "mentions": [],
+    "mentioned_in": []
+  }
+}

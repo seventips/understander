@@ -1,0 +1,589 @@
+[
+  {
+    "request": {
+      "term": "error"
+    },
+    "result": [
+      {
+        "id": "A11Y/FR-01",
+        "title": "Registration form for screen readers",
+        "type": "functional-requirement",
+        "file": "discovery/features/A11Y/FR-01.md",
+        "matches": [
+          {
+            "line": 23,
+            "text": "- AC2: When the validation of a field fails, the system announces the error message without moving the focus. ^ac-2"
+          },
+          {
+            "line": 24,
+            "text": "- AC3: When the person selects an error message, the system sets the focus on the affected field. ^ac-3"
+          }
+        ]
+      },
+      {
+        "id": "A11Y/SPEC-02",
+        "title": "Error messages in the registration form",
+        "type": "specification",
+        "file": "solution/specifications/A11Y/SPEC-02.md",
+        "matches": [
+          {
+            "line": 12,
+            "text": "# Error messages in the registration form"
+          },
+          {
+            "line": 20,
+            "text": "The error message appears directly below the affected field and is linked to the field. On submit, a list of all errors appears above the form; each entry jumps to the affected field."
+          }
+        ]
+      },
+      {
+        "id": "A11Y/SR-01",
+        "title": "Complete the registration with a screen reader",
+        "type": "stakeholder-requirement",
+        "file": "discovery/needs/A11Y/SR-01.md",
+        "matches": [
+          {
+            "line": 19,
+            "text": "- AC2: The person accepts the solution if the screen reader reads an error message to them as soon as it occurs. ^ac-2"
+          },
+          {
+            "line": 20,
+            "text": "- AC3: The person accepts the solution if they can jump from an error message directly to the affected field. (applies if:: [[A11Y/SR-01#^ac-2|AC2]]) ^ac-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "term": "Screen"
+    },
+    "result": [
+      {
+        "id": "A11Y/ADR-01",
+        "title": "Native HTML form elements in the registration",
+        "type": "architecture-decision-record",
+        "file": "solution/decisions/A11Y/ADR-01.md",
+        "matches": [
+          {
+            "line": 15,
+            "text": "Screen readers and keyboard operation require that every element passes its role, its state and its label to the assistive technology."
+          }
+        ]
+      },
+      {
+        "id": "A11Y/BR-01",
+        "title": "Make products accessible to people with disabilities",
+        "type": "business-requirement",
+        "file": "discovery/goals/A11Y/BR-01.md",
+        "matches": [
+          {
+            "line": 18,
+            "text": "People who use a screen reader, a screen magnifier or only the keyboard complete the registration as often as all other people. ^met-1"
+          }
+        ]
+      },
+      {
+        "id": "A11Y/FR-01",
+        "title": "Registration form for screen readers",
+        "type": "functional-requirement",
+        "file": "discovery/features/A11Y/FR-01.md",
+        "matches": [
+          {
+            "line": 16,
+            "text": "# Registration form for screen readers"
+          },
+          {
+            "line": 18,
+            "text": "The registration form must be fully readable by screen readers and report errors so that they are read aloud."
+          },
+          {
+            "line": 22,
+            "text": "- AC1: When a screen reader reads the form aloud, it names the label of each field and whether the field is required. ^ac-1"
+          },
+          {
+            "line": 28,
+            "text": "> A screen reader is software that outputs the content of the screen as speech or braille. (cites:: [[accessibility-concept#^def-screen-reader|Definition in the accessibility concept]])"
+          }
+        ]
+      },
+      {
+        "id": "A11Y/NFR-02",
+        "title": "Cancel the registration after ten minutes without input",
+        "type": "non-functional-requirement",
+        "file": "discovery/constraints/A11Y/NFR-02.md",
+        "matches": [
+          {
+            "line": 20,
+            "text": "People who work with a screen reader or only with the keyboard may need longer for the form. A fixed time limit without extension can exclude them from the registration that NFR-01 ensures for them."
+          }
+        ]
+      },
+      {
+        "id": "A11Y/SR-01",
+        "title": "Complete the registration with a screen reader",
+        "type": "stakeholder-requirement",
+        "file": "discovery/needs/A11Y/SR-01.md",
+        "matches": [
+          {
+            "line": 12,
+            "text": "# Complete the registration with a screen reader"
+          },
+          {
+            "line": 14,
+            "text": "People who use a screen reader want to register without help from others. (exists because of:: [[accessibility-concept#^clm-1|Result of the user interviews]]) ^clm-1"
+          },
+          {
+            "line": 18,
+            "text": "- AC1: The person accepts the solution if they find all fields of the registration with the screen reader and can fill them in. ^ac-1"
+          },
+          {
+            "line": 19,
+            "text": "- AC2: The person accepts the solution if the screen reader reads an error message to them as soon as it occurs. ^ac-2"
+          }
+        ]
+      },
+      {
+        "id": "doc/wiki/concepts/raw/accessibility-concept",
+        "title": "Accessibility concept",
+        "type": "concept",
+        "file": "wiki/concepts/raw/accessibility-concept.md",
+        "matches": [
+          {
+            "line": 5,
+            "text": "In the user interviews on the registration, three of twelve people said that they use a screen reader. Two of them cancelled the registration because they could not solve the picture puzzle. ^clm-1"
+          },
+          {
+            "line": 11,
+            "text": "We assume that the share of people with a screen reader in the whole target group is about as high as in the interviews. (exists because of:: [[accessibility-concept#^clm-1|Result of the user interviews]]) ^asm-1"
+          },
+          {
+            "line": 15,
+            "text": "A screen reader is software that outputs the content of the screen as speech or braille. ^def-screen-reader"
+          },
+          {
+            "line": 19,
+            "text": "People with visual, hearing or motor impairments belong to the target group of the platform. They use the platform with a screen reader, a screen magnifier, subtitles or exclusively with the keyboard."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "term": "SR-01"
+    },
+    "result": [
+      {
+        "id": "A11Y/SR-01",
+        "title": "Complete the registration with a screen reader",
+        "type": "stakeholder-requirement",
+        "file": "discovery/needs/A11Y/SR-01.md",
+        "matches": [
+          {
+            "line": 20,
+            "text": "- AC3: The person accepts the solution if they can jump from an error message directly to the affected field. (applies if:: [[A11Y/SR-01#^ac-2|AC2]]) ^ac-3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "term": "wcag"
+    },
+    "result": [
+      {
+        "id": "A11Y/NFR-01",
+        "title": "Conformance with WCAG 2.2 at level AA",
+        "type": "non-functional-requirement",
+        "file": "discovery/constraints/A11Y/NFR-01.md",
+        "matches": [
+          {
+            "line": 13,
+            "text": "# Conformance with WCAG 2.2 at level AA"
+          },
+          {
+            "line": 15,
+            "text": "All pages of the registration must meet the success criteria of the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA."
+          },
+          {
+            "line": 19,
+            "text": "- AC1: An audit against WCAG 2.2 finds no deviation at level A or AA on any page of the registration. ^ac-1"
+          }
+        ]
+      },
+      {
+        "id": "doc/wiki/concepts/raw/accessibility-concept",
+        "title": "Accessibility concept",
+        "type": "concept",
+        "file": "wiki/concepts/raw/accessibility-concept.md",
+        "matches": [
+          {
+            "line": 23,
+            "text": "The standard for accessibility is the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "term": "error",
+      "type": [
+        "specification"
+      ]
+    },
+    "result": [
+      {
+        "id": "A11Y/SPEC-02",
+        "title": "Error messages in the registration form",
+        "type": "specification",
+        "file": "solution/specifications/A11Y/SPEC-02.md",
+        "matches": [
+          {
+            "line": 12,
+            "text": "# Error messages in the registration form"
+          },
+          {
+            "line": 20,
+            "text": "The error message appears directly below the affected field and is linked to the field. On submit, a list of all errors appears above the form; each entry jumps to the affected field."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "term": "registration",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": [
+      {
+        "id": "A11Y/BR-01",
+        "title": "Make products accessible to people with disabilities",
+        "type": "business-requirement",
+        "file": "discovery/goals/A11Y/BR-01.md",
+        "matches": [
+          {
+            "line": 18,
+            "text": "People who use a screen reader, a screen magnifier or only the keyboard complete the registration as often as all other people. ^met-1"
+          }
+        ]
+      },
+      {
+        "id": "A11Y/FR-01",
+        "title": "Registration form for screen readers",
+        "type": "functional-requirement",
+        "file": "discovery/features/A11Y/FR-01.md",
+        "matches": [
+          {
+            "line": 16,
+            "text": "# Registration form for screen readers"
+          },
+          {
+            "line": 18,
+            "text": "The registration form must be fully readable by screen readers and report errors so that they are read aloud."
+          }
+        ]
+      },
+      {
+        "id": "A11Y/FR-02",
+        "title": "Operate the registration fully with the keyboard",
+        "type": "functional-requirement",
+        "file": "discovery/features/A11Y/FR-02.md",
+        "matches": [
+          {
+            "line": 15,
+            "text": "# Operate the registration fully with the keyboard"
+          },
+          {
+            "line": 17,
+            "text": "Every element of the registration must be reachable and operable with the keyboard."
+          }
+        ]
+      },
+      {
+        "id": "A11Y/SPEC-01",
+        "title": "Registration form",
+        "type": "specification",
+        "file": "solution/specifications/A11Y/SPEC-01.md",
+        "matches": [
+          {
+            "line": 16,
+            "text": "# Registration form"
+          }
+        ]
+      },
+      {
+        "id": "A11Y/SR-01",
+        "title": "Complete the registration with a screen reader",
+        "type": "stakeholder-requirement",
+        "file": "discovery/needs/A11Y/SR-01.md",
+        "matches": [
+          {
+            "line": 12,
+            "text": "# Complete the registration with a screen reader"
+          },
+          {
+            "line": 18,
+            "text": "- AC1: The person accepts the solution if they find all fields of the registration with the screen reader and can fill them in. ^ac-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "term": "Regist*"
+    },
+    "result": [
+      {
+        "id": "A11Y/ADR-01",
+        "title": "Native HTML form elements in the registration",
+        "type": "architecture-decision-record",
+        "file": "solution/decisions/A11Y/ADR-01.md",
+        "matches": [
+          {
+            "line": 11,
+            "text": "# Native HTML form elements in the registration"
+          },
+          {
+            "line": 19,
+            "text": "The registration uses only native HTML form elements such as `input`, `select` and `button`. Custom components that rebuild such elements are not allowed in the registration."
+          }
+        ]
+      },
+      {
+        "id": "A11Y/BR-01",
+        "title": "Make products accessible to people with disabilities",
+        "type": "business-requirement",
+        "file": "discovery/goals/A11Y/BR-01.md",
+        "matches": [
+          {
+            "line": 18,
+            "text": "People who use a screen reader, a screen magnifier or only the keyboard complete the registration as often as all other people. ^met-1"
+          }
+        ]
+      },
+      {
+        "id": "A11Y/BR-02",
+        "title": "Protect personal data on shared devices",
+        "type": "business-requirement",
+        "file": "discovery/goals/A11Y/BR-02.md",
+        "matches": [
+          {
+            "line": 10,
+            "text": "Anyone who registers on a shared device, for example in a library, should leave no data behind for the next person."
+          }
+        ]
+      },
+      {
+        "id": "A11Y/FR-01",
+        "title": "Registration form for screen readers",
+        "type": "functional-requirement",
+        "file": "discovery/features/A11Y/FR-01.md",
+        "matches": [
+          {
+            "line": 16,
+            "text": "# Registration form for screen readers"
+          },
+          {
+            "line": 18,
+            "text": "The registration form must be fully readable by screen readers and report errors so that they are read aloud."
+          }
+        ]
+      },
+      {
+        "id": "A11Y/FR-02",
+        "title": "Operate the registration fully with the keyboard",
+        "type": "functional-requirement",
+        "file": "discovery/features/A11Y/FR-02.md",
+        "matches": [
+          {
+            "line": 15,
+            "text": "# Operate the registration fully with the keyboard"
+          },
+          {
+            "line": 17,
+            "text": "Every element of the registration must be reachable and operable with the keyboard."
+          }
+        ]
+      },
+      {
+        "id": "A11Y/FR-04",
+        "title": "Protection against automated sign-ups without a puzzle",
+        "type": "functional-requirement",
+        "file": "discovery/features/A11Y/FR-04.md",
+        "matches": [
+          {
+            "line": 35,
+            "text": "- AC2: When a program submits the form less than three seconds after loading it, the system rejects the registration. ^ac-2"
+          }
+        ]
+      },
+      {
+        "id": "A11Y/NFR-01",
+        "title": "Conformance with WCAG 2.2 at level AA",
+        "type": "non-functional-requirement",
+        "file": "discovery/constraints/A11Y/NFR-01.md",
+        "matches": [
+          {
+            "line": 15,
+            "text": "All pages of the registration must meet the success criteria of the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA."
+          },
+          {
+            "line": 19,
+            "text": "- AC1: An audit against WCAG 2.2 finds no deviation at level A or AA on any page of the registration. ^ac-1"
+          }
+        ]
+      },
+      {
+        "id": "A11Y/NFR-02",
+        "title": "Cancel the registration after ten minutes without input",
+        "type": "non-functional-requirement",
+        "file": "discovery/constraints/A11Y/NFR-02.md",
+        "matches": [
+          {
+            "line": 14,
+            "text": "# Cancel the registration after ten minutes without input"
+          },
+          {
+            "line": 16,
+            "text": "The system must cancel a registration and delete all input when there is no input for ten minutes."
+          },
+          {
+            "line": 20,
+            "text": "People who work with a screen reader or only with the keyboard may need longer for the form. A fixed time limit without extension can exclude them from the registration that NFR-01 ensures for them."
+          },
+          {
+            "line": 24,
+            "text": "- AC1: When there is no input for ten minutes, the system cancels the registration and deletes all input. ^ac-1"
+          }
+        ]
+      },
+      {
+        "id": "A11Y/SPEC-01",
+        "title": "Registration form",
+        "type": "specification",
+        "file": "solution/specifications/A11Y/SPEC-01.md",
+        "matches": [
+          {
+            "line": 16,
+            "text": "# Registration form"
+          },
+          {
+            "line": 28,
+            "text": "The tab order follows the order of the fields in the table. The button “Register” comes next."
+          }
+        ]
+      },
+      {
+        "id": "A11Y/SPEC-02",
+        "title": "Error messages in the registration form",
+        "type": "specification",
+        "file": "solution/specifications/A11Y/SPEC-02.md",
+        "matches": [
+          {
+            "line": 12,
+            "text": "# Error messages in the registration form"
+          }
+        ]
+      },
+      {
+        "id": "A11Y/SPEC-03",
+        "title": "Time check on submit",
+        "type": "specification",
+        "file": "solution/specifications/A11Y/SPEC-03.md",
+        "matches": [
+          {
+            "line": 14,
+            "text": "When the form loads, the server stores the time. On submit, it compares it with the current time. If less than three seconds lie in between, it rejects the registration. (exists because of:: [[A11Y/FR-04#^dec-1|Decision in FR-04]]) ^dec-1"
+          }
+        ]
+      },
+      {
+        "id": "A11Y/SR-01",
+        "title": "Complete the registration with a screen reader",
+        "type": "stakeholder-requirement",
+        "file": "discovery/needs/A11Y/SR-01.md",
+        "matches": [
+          {
+            "line": 12,
+            "text": "# Complete the registration with a screen reader"
+          },
+          {
+            "line": 14,
+            "text": "People who use a screen reader want to register without help from others. (exists because of:: [[accessibility-concept#^clm-1|Result of the user interviews]]) ^clm-1"
+          },
+          {
+            "line": 18,
+            "text": "- AC1: The person accepts the solution if they find all fields of the registration with the screen reader and can fill them in. ^ac-1"
+          }
+        ]
+      },
+      {
+        "id": "A11Y/SR-02",
+        "title": "Operate the registration with the keyboard only",
+        "type": "stakeholder-requirement",
+        "file": "discovery/needs/A11Y/SR-02.md",
+        "matches": [
+          {
+            "line": 10,
+            "text": "# Operate the registration with the keyboard only"
+          },
+          {
+            "line": 16,
+            "text": "- AC1: The person accepts the solution if they reach and activate every element of the registration without a mouse. ^ac-1"
+          }
+        ]
+      },
+      {
+        "id": "A11Y/SR-03",
+        "title": "Understand explainer videos without sound",
+        "type": "stakeholder-requirement",
+        "file": "discovery/needs/A11Y/SR-03.md",
+        "matches": [
+          {
+            "line": 12,
+            "text": "People with hearing impairments want to understand the explainer videos for the registration."
+          }
+        ]
+      },
+      {
+        "id": "A11Y/SR-04",
+        "title": "A cancelled registration leaves no data behind",
+        "type": "stakeholder-requirement",
+        "file": "discovery/needs/A11Y/SR-04.md",
+        "matches": [
+          {
+            "line": 10,
+            "text": "# A cancelled registration leaves no data behind"
+          },
+          {
+            "line": 12,
+            "text": "People who leave a registration on a shared device want to be sure that nobody sees their input."
+          }
+        ]
+      },
+      {
+        "id": "doc/wiki/concepts/raw/accessibility-concept",
+        "title": "Accessibility concept",
+        "type": "concept",
+        "file": "wiki/concepts/raw/accessibility-concept.md",
+        "matches": [
+          {
+            "line": 5,
+            "text": "In the user interviews on the registration, three of twelve people said that they use a screen reader. Two of them cancelled the registration because they could not solve the picture puzzle. ^clm-1"
+          },
+          {
+            "line": 7,
+            "text": "> I cancelled the registration twice because nobody could describe the picture to me."
+          }
+        ]
+      }
+    ]
+  }
+]

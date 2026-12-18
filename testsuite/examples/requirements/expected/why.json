@@ -1,0 +1,1301 @@
+{
+  "A11Y/ADR-01": {
+    "id": "A11Y/ADR-01",
+    "replaced_by": [],
+    "steps": [
+      {
+        "source": "A11Y/ADR-01",
+        "relation": "derives-from",
+        "target": "A11Y/FR-01",
+        "replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": [
+          {
+            "source": "A11Y/FR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01",
+            "replaced_by": [],
+            "see_above": false,
+            "cut_off": false,
+            "steps": [
+              {
+                "source": "A11Y/SR-01",
+                "relation": "derives-from",
+                "target": "A11Y/BR-01",
+                "replaced_by": [],
+                "see_above": false,
+                "cut_off": false,
+                "steps": [
+                  {
+                    "source": "A11Y/BR-01",
+                    "relation": "derives-from",
+                    "target": "doc/wiki/concepts/raw/accessibility-concept#target-group",
+                    "replaced_by": [],
+                    "see_above": false,
+                    "cut_off": false,
+                    "steps": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "source": "A11Y/ADR-01",
+        "relation": "derives-from",
+        "target": "A11Y/FR-02",
+        "replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": [
+          {
+            "source": "A11Y/FR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02",
+            "replaced_by": [],
+            "see_above": false,
+            "cut_off": false,
+            "steps": [
+              {
+                "source": "A11Y/SR-02",
+                "relation": "derives-from",
+                "target": "A11Y/BR-01",
+                "replaced_by": [],
+                "see_above": true,
+                "cut_off": false,
+                "steps": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "A11Y/BR-01": {
+    "id": "A11Y/BR-01",
+    "replaced_by": [],
+    "steps": [
+      {
+        "source": "A11Y/BR-01",
+        "relation": "derives-from",
+        "target": "doc/wiki/concepts/raw/accessibility-concept#target-group",
+        "replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "A11Y/BR-02": {
+    "id": "A11Y/BR-02",
+    "replaced_by": [],
+    "steps": [],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "A11Y/FR-01": {
+    "id": "A11Y/FR-01",
+    "replaced_by": [],
+    "steps": [
+      {
+        "source": "A11Y/FR-01",
+        "relation": "derives-from",
+        "target": "A11Y/SR-01",
+        "replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": [
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01",
+            "replaced_by": [],
+            "see_above": false,
+            "cut_off": false,
+            "steps": [
+              {
+                "source": "A11Y/BR-01",
+                "relation": "derives-from",
+                "target": "doc/wiki/concepts/raw/accessibility-concept#target-group",
+                "replaced_by": [],
+                "see_above": false,
+                "cut_off": false,
+                "steps": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "id": "A11Y/FR-01#quo-1",
+        "replaced_by": [],
+        "steps": [
+          {
+            "source": "A11Y/FR-01#quo-1",
+            "relation": "quotes",
+            "target": "doc/wiki/concepts/raw/accessibility-concept#def-screen-reader",
+            "replaced_by": [],
+            "see_above": false,
+            "cut_off": false,
+            "steps": []
+          }
+        ]
+      }
+    ],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "A11Y/FR-01#quo-1": {
+    "id": "A11Y/FR-01#quo-1",
+    "replaced_by": [],
+    "steps": [
+      {
+        "source": "A11Y/FR-01#quo-1",
+        "relation": "quotes",
+        "target": "doc/wiki/concepts/raw/accessibility-concept#def-screen-reader",
+        "replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "A11Y/FR-02": {
+    "id": "A11Y/FR-02",
+    "replaced_by": [],
+    "steps": [
+      {
+        "source": "A11Y/FR-02",
+        "relation": "derives-from",
+        "target": "A11Y/SR-02",
+        "replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": [
+          {
+            "source": "A11Y/SR-02",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01",
+            "replaced_by": [],
+            "see_above": false,
+            "cut_off": false,
+            "steps": [
+              {
+                "source": "A11Y/BR-01",
+                "relation": "derives-from",
+                "target": "doc/wiki/concepts/raw/accessibility-concept#target-group",
+                "replaced_by": [],
+                "see_above": false,
+                "cut_off": false,
+                "steps": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "A11Y/FR-03": {
+    "id": "A11Y/FR-03",
+    "replaced_by": [
+      "A11Y/FR-04"
+    ],
+    "steps": [
+      {
+        "source": "A11Y/FR-03",
+        "relation": "derives-from",
+        "target": "A11Y/SR-01",
+        "replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": [
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01",
+            "replaced_by": [],
+            "see_above": false,
+            "cut_off": false,
+            "steps": [
+              {
+                "source": "A11Y/BR-01",
+                "relation": "derives-from",
+                "target": "doc/wiki/concepts/raw/accessibility-concept#target-group",
+                "replaced_by": [],
+                "see_above": false,
+                "cut_off": false,
+                "steps": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "A11Y/FR-04": {
+    "id": "A11Y/FR-04",
+    "replaced_by": [],
+    "steps": [
+      {
+        "source": "A11Y/FR-04",
+        "relation": "derives-from",
+        "target": "A11Y/SR-01",
+        "replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": [
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01",
+            "replaced_by": [],
+            "see_above": false,
+            "cut_off": false,
+            "steps": [
+              {
+                "source": "A11Y/BR-01",
+                "relation": "derives-from",
+                "target": "doc/wiki/concepts/raw/accessibility-concept#target-group",
+                "replaced_by": [],
+                "see_above": false,
+                "cut_off": false,
+                "steps": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "A11Y/FR-04#dec-1": {
+    "id": "A11Y/FR-04#dec-1",
+    "replaced_by": [],
+    "steps": [],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "A11Y/FR-04#rat-1": {
+    "id": "A11Y/FR-04#rat-1",
+    "replaced_by": [],
+    "steps": [],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "A11Y/NFR-01": {
+    "id": "A11Y/NFR-01",
+    "replaced_by": [],
+    "steps": [
+      {
+        "source": "A11Y/NFR-01",
+        "relation": "derives-from",
+        "target": "A11Y/SR-01",
+        "replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": [
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01",
+            "replaced_by": [],
+            "see_above": false,
+            "cut_off": false,
+            "steps": [
+              {
+                "source": "A11Y/BR-01",
+                "relation": "derives-from",
+                "target": "doc/wiki/concepts/raw/accessibility-concept#target-group",
+                "replaced_by": [],
+                "see_above": false,
+                "cut_off": false,
+                "steps": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "source": "A11Y/NFR-01",
+        "relation": "derives-from",
+        "target": "A11Y/SR-02",
+        "replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": [
+          {
+            "source": "A11Y/SR-02",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01",
+            "replaced_by": [],
+            "see_above": true,
+            "cut_off": false,
+            "steps": []
+          }
+        ]
+      }
+    ],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "A11Y/NFR-02": {
+    "id": "A11Y/NFR-02",
+    "replaced_by": [],
+    "steps": [
+      {
+        "source": "A11Y/NFR-02",
+        "relation": "derives-from",
+        "target": "A11Y/SR-04",
+        "replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": [
+          {
+            "source": "A11Y/SR-04",
+            "relation": "derives-from",
+            "target": "A11Y/BR-02",
+            "replaced_by": [],
+            "see_above": false,
+            "cut_off": false,
+            "steps": []
+          }
+        ]
+      }
+    ],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "A11Y/SPEC-01": {
+    "id": "A11Y/SPEC-01",
+    "replaced_by": [],
+    "steps": [
+      {
+        "source": "A11Y/SPEC-01",
+        "relation": "resolves",
+        "target": "A11Y/FR-01",
+        "replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": [
+          {
+            "source": "A11Y/FR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01",
+            "replaced_by": [],
+            "see_above": false,
+            "cut_off": false,
+            "steps": [
+              {
+                "source": "A11Y/SR-01",
+                "relation": "derives-from",
+                "target": "A11Y/BR-01",
+                "replaced_by": [],
+                "see_above": false,
+                "cut_off": false,
+                "steps": [
+                  {
+                    "source": "A11Y/BR-01",
+                    "relation": "derives-from",
+                    "target": "doc/wiki/concepts/raw/accessibility-concept#target-group",
+                    "replaced_by": [],
+                    "see_above": false,
+                    "cut_off": false,
+                    "steps": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "source": "A11Y/SPEC-01",
+        "relation": "resolves",
+        "target": "A11Y/FR-02",
+        "replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": [
+          {
+            "source": "A11Y/FR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02",
+            "replaced_by": [],
+            "see_above": false,
+            "cut_off": false,
+            "steps": [
+              {
+                "source": "A11Y/SR-02",
+                "relation": "derives-from",
+                "target": "A11Y/BR-01",
+                "replaced_by": [],
+                "see_above": true,
+                "cut_off": false,
+                "steps": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "A11Y/SPEC-02": {
+    "id": "A11Y/SPEC-02",
+    "replaced_by": [],
+    "steps": [
+      {
+        "source": "A11Y/SPEC-02",
+        "relation": "resolves",
+        "target": "A11Y/FR-01",
+        "replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": [
+          {
+            "source": "A11Y/FR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01",
+            "replaced_by": [],
+            "see_above": false,
+            "cut_off": false,
+            "steps": [
+              {
+                "source": "A11Y/SR-01",
+                "relation": "derives-from",
+                "target": "A11Y/BR-01",
+                "replaced_by": [],
+                "see_above": false,
+                "cut_off": false,
+                "steps": [
+                  {
+                    "source": "A11Y/BR-01",
+                    "relation": "derives-from",
+                    "target": "doc/wiki/concepts/raw/accessibility-concept#target-group",
+                    "replaced_by": [],
+                    "see_above": false,
+                    "cut_off": false,
+                    "steps": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "A11Y/SPEC-03": {
+    "id": "A11Y/SPEC-03",
+    "replaced_by": [],
+    "steps": [
+      {
+        "source": "A11Y/SPEC-03",
+        "relation": "resolves",
+        "target": "A11Y/FR-04",
+        "replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": [
+          {
+            "source": "A11Y/FR-04",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01",
+            "replaced_by": [],
+            "see_above": false,
+            "cut_off": false,
+            "steps": [
+              {
+                "source": "A11Y/SR-01",
+                "relation": "derives-from",
+                "target": "A11Y/BR-01",
+                "replaced_by": [],
+                "see_above": false,
+                "cut_off": false,
+                "steps": [
+                  {
+                    "source": "A11Y/BR-01",
+                    "relation": "derives-from",
+                    "target": "doc/wiki/concepts/raw/accessibility-concept#target-group",
+                    "replaced_by": [],
+                    "see_above": false,
+                    "cut_off": false,
+                    "steps": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "id": "A11Y/SPEC-03#dec-1",
+        "replaced_by": [],
+        "steps": [
+          {
+            "source": "A11Y/SPEC-03#dec-1",
+            "relation": "derives-from",
+            "target": "A11Y/FR-04#dec-1",
+            "replaced_by": [],
+            "see_above": false,
+            "cut_off": false,
+            "steps": []
+          }
+        ]
+      }
+    ],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "A11Y/SPEC-03#dec-1": {
+    "id": "A11Y/SPEC-03#dec-1",
+    "replaced_by": [],
+    "steps": [
+      {
+        "source": "A11Y/SPEC-03#dec-1",
+        "relation": "derives-from",
+        "target": "A11Y/FR-04#dec-1",
+        "replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "A11Y/SPEC-04": {
+    "id": "A11Y/SPEC-04",
+    "replaced_by": [],
+    "steps": [
+      {
+        "source": "A11Y/SPEC-04",
+        "relation": "resolves",
+        "target": "A11Y/FR-03",
+        "replaced_by": [
+          "A11Y/FR-04"
+        ],
+        "see_above": false,
+        "cut_off": false,
+        "steps": [
+          {
+            "source": "A11Y/FR-03",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01",
+            "replaced_by": [],
+            "see_above": false,
+            "cut_off": false,
+            "steps": [
+              {
+                "source": "A11Y/SR-01",
+                "relation": "derives-from",
+                "target": "A11Y/BR-01",
+                "replaced_by": [],
+                "see_above": false,
+                "cut_off": false,
+                "steps": [
+                  {
+                    "source": "A11Y/BR-01",
+                    "relation": "derives-from",
+                    "target": "doc/wiki/concepts/raw/accessibility-concept#target-group",
+                    "replaced_by": [],
+                    "see_above": false,
+                    "cut_off": false,
+                    "steps": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "A11Y/SR-01": {
+    "id": "A11Y/SR-01",
+    "replaced_by": [],
+    "steps": [
+      {
+        "source": "A11Y/SR-01",
+        "relation": "derives-from",
+        "target": "A11Y/BR-01",
+        "replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": [
+          {
+            "source": "A11Y/BR-01",
+            "relation": "derives-from",
+            "target": "doc/wiki/concepts/raw/accessibility-concept#target-group",
+            "replaced_by": [],
+            "see_above": false,
+            "cut_off": false,
+            "steps": []
+          }
+        ]
+      }
+    ],
+    "parts": [
+      {
+        "id": "A11Y/SR-01#clm-1",
+        "replaced_by": [],
+        "steps": [
+          {
+            "source": "A11Y/SR-01#clm-1",
+            "relation": "derives-from",
+            "target": "doc/wiki/concepts/raw/accessibility-concept#clm-1",
+            "replaced_by": [],
+            "see_above": false,
+            "cut_off": false,
+            "steps": []
+          }
+        ]
+      }
+    ],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "A11Y/SR-01#ac-1": {
+    "id": "A11Y/SR-01#ac-1",
+    "replaced_by": [],
+    "steps": [],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "A11Y/SR-01#ac-2": {
+    "id": "A11Y/SR-01#ac-2",
+    "replaced_by": [],
+    "steps": [],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "A11Y/SR-01#ac-3": {
+    "id": "A11Y/SR-01#ac-3",
+    "replaced_by": [],
+    "steps": [],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "A11Y/SR-01#ac-4": {
+    "id": "A11Y/SR-01#ac-4",
+    "replaced_by": [],
+    "steps": [],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "A11Y/SR-01#clm-1": {
+    "id": "A11Y/SR-01#clm-1",
+    "replaced_by": [],
+    "steps": [
+      {
+        "source": "A11Y/SR-01#clm-1",
+        "relation": "derives-from",
+        "target": "doc/wiki/concepts/raw/accessibility-concept#clm-1",
+        "replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "A11Y/SR-02": {
+    "id": "A11Y/SR-02",
+    "replaced_by": [],
+    "steps": [
+      {
+        "source": "A11Y/SR-02",
+        "relation": "derives-from",
+        "target": "A11Y/BR-01",
+        "replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": [
+          {
+            "source": "A11Y/BR-01",
+            "relation": "derives-from",
+            "target": "doc/wiki/concepts/raw/accessibility-concept#target-group",
+            "replaced_by": [],
+            "see_above": false,
+            "cut_off": false,
+            "steps": []
+          }
+        ]
+      }
+    ],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "A11Y/SR-02#ac-1": {
+    "id": "A11Y/SR-02#ac-1",
+    "replaced_by": [],
+    "steps": [],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "A11Y/SR-02#ac-2": {
+    "id": "A11Y/SR-02#ac-2",
+    "replaced_by": [],
+    "steps": [],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "A11Y/SR-03": {
+    "id": "A11Y/SR-03",
+    "replaced_by": [],
+    "steps": [
+      {
+        "source": "A11Y/SR-03",
+        "relation": "derives-from",
+        "target": "A11Y/BR-01",
+        "replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": [
+          {
+            "source": "A11Y/BR-01",
+            "relation": "derives-from",
+            "target": "doc/wiki/concepts/raw/accessibility-concept#target-group",
+            "replaced_by": [],
+            "see_above": false,
+            "cut_off": false,
+            "steps": []
+          }
+        ]
+      }
+    ],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "A11Y/SR-04": {
+    "id": "A11Y/SR-04",
+    "replaced_by": [],
+    "steps": [
+      {
+        "source": "A11Y/SR-04",
+        "relation": "derives-from",
+        "target": "A11Y/BR-02",
+        "replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "A11Y/SR-04#ac-1": {
+    "id": "A11Y/SR-04#ac-1",
+    "replaced_by": [],
+    "steps": [],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "doc/wiki/concepts/raw/accessibility-concept#asm-1": {
+    "id": "doc/wiki/concepts/raw/accessibility-concept#asm-1",
+    "replaced_by": [],
+    "steps": [
+      {
+        "source": "doc/wiki/concepts/raw/accessibility-concept#asm-1",
+        "relation": "derives-from",
+        "target": "doc/wiki/concepts/raw/accessibility-concept#clm-1",
+        "replaced_by": [],
+        "see_above": false,
+        "cut_off": false,
+        "steps": []
+      }
+    ],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "doc/wiki/concepts/raw/accessibility-concept#clm-1": {
+    "id": "doc/wiki/concepts/raw/accessibility-concept#clm-1",
+    "replaced_by": [],
+    "steps": [],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "doc/wiki/concepts/raw/accessibility-concept#def-screen-reader": {
+    "id": "doc/wiki/concepts/raw/accessibility-concept#def-screen-reader",
+    "replaced_by": [],
+    "steps": [],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "doc/wiki/concepts/raw/accessibility-concept#standard": {
+    "id": "doc/wiki/concepts/raw/accessibility-concept#standard",
+    "replaced_by": [],
+    "steps": [],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  },
+  "doc/wiki/concepts/raw/accessibility-concept#target-group": {
+    "id": "doc/wiki/concepts/raw/accessibility-concept#target-group",
+    "replaced_by": [],
+    "steps": [],
+    "parts": [],
+    "followed": [
+      {
+        "relation": "derives-from",
+        "field": "exists because of"
+      },
+      {
+        "relation": "resolves",
+        "field": "describes solution for"
+      },
+      {
+        "relation": "quotes",
+        "field": "cites"
+      }
+    ]
+  }
+}

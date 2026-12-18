@@ -1,0 +1,26 @@
+name: 'Count: FR-06 succeeds FR-03, which FR-04 already replaces'
+changes:
+- file: discovery/features/A11Y/FR-06.md
+  create: |
+    ---
+    id: A11Y/FR-06
+    type: functional-requirement
+    title: Check by email confirmation
+    owner: business
+    exists because of:
+      - "[[A11Y/SR-01]]"
+    succeeds:
+      - "[[A11Y/FR-03]]"
+    ---
+
+    # Check by email confirmation
+expect:
+  codes:
+  - E-REL-MAX
+  findings:
+  - code: E-REL-MAX
+    file: discovery/features/A11Y/FR-04.md
+    line: 11
+  - code: E-REL-MAX
+    file: discovery/features/A11Y/FR-06.md
+    line: 9

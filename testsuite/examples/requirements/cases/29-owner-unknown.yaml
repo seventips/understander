@@ -1,0 +1,12 @@
+name: 'Allowed values: FR-02 names the owner buisness, which is not under owners'
+changes:
+- file: discovery/features/A11Y/FR-02.md
+  replace: 'owner: business'
+  with: 'owner: buisness'
+expect:
+  codes:
+  - E-OWNER-UNKNOWN
+  findings:
+  - code: E-OWNER-UNKNOWN
+    file: discovery/features/A11Y/FR-02.md
+    line: 5

@@ -1,0 +1,15 @@
+name: 'Type: FR-02 implements the whole SR-02 instead of an acceptance criterion'
+changes:
+- file: discovery/features/A11Y/FR-02.md
+  replace: |2
+      - "[[A11Y/SR-02#^ac-2|AC2 of A11Y/SR-02]]"
+  with: |2
+      - "[[A11Y/SR-02#^ac-2|AC2 of A11Y/SR-02]]"
+      - "[[A11Y/SR-02]]"
+expect:
+  codes:
+  - E-REL-TYPE
+  findings:
+  - code: E-REL-TYPE
+    file: discovery/features/A11Y/FR-02.md
+    line: 13

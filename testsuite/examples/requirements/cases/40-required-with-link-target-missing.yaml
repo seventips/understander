@@ -1,0 +1,16 @@
+name: 'Required and link target: FR-01 names ''exists because of'' with a typo in the link'
+changes:
+- file: discovery/features/A11Y/FR-01.md
+  replace: |
+    exists because of:
+      - "[[A11Y/SR-01]]"
+  with: |
+    exists because of:
+      - "[[A11Y/SR-1]]"
+expect:
+  codes:
+  - E-LINK-TARGET
+  findings:
+  - code: E-LINK-TARGET
+    file: discovery/features/A11Y/FR-01.md
+    line: 9

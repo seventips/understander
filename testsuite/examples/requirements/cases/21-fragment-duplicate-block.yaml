@@ -1,0 +1,15 @@
+name: 'Same block ID: SR-03 has ^ac-1 twice, the relationship in the second block is not evaluated'
+changes:
+- file: discovery/needs/A11Y/SR-03.md
+  replace: |
+    as subtitles. ^ac-1
+  with: |
+    as subtitles. ^ac-1
+    - AC2: The person accepts the solution if they can switch the subtitles on and off. (applies if:: [[A11Y/SR-03#^ac-9]]) ^AC-1
+expect:
+  codes:
+  - E-FRAGMENT-DUPLICATE
+  findings:
+  - code: E-FRAGMENT-DUPLICATE
+    file: discovery/needs/A11Y/SR-03.md
+    line: 17

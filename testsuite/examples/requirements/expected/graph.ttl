@@ -1,0 +1,790 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix o: <https://example.org/simulation/onto#> .
+@prefix u: <https://example.org/understander#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+<https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept#asm-1> o:derives-from <https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept#clm-1> .
+<https://example.org/simulation/A11Y/SPEC-04> o:resolves <https://example.org/simulation/A11Y/FR-03> .
+<https://example.org/simulation/A11Y/SPEC-03#dec-1> o:derives-from <https://example.org/simulation/A11Y/FR-04#dec-1> .
+<https://example.org/simulation/A11Y/SPEC-03> o:resolves <https://example.org/simulation/A11Y/FR-04> .
+<https://example.org/simulation/A11Y/SPEC-02> o:constrained-by <https://example.org/simulation/A11Y/ADR-01> ;
+	o:resolves <https://example.org/simulation/A11Y/FR-01> .
+<https://example.org/simulation/A11Y/SPEC-01> o:constrained-by <https://example.org/simulation/A11Y/NFR-01> , <https://example.org/simulation/A11Y/ADR-01> ;
+	o:resolves <https://example.org/simulation/A11Y/FR-02> , <https://example.org/simulation/A11Y/FR-01> .
+<https://example.org/simulation/A11Y/ADR-01> o:derives-from <https://example.org/simulation/A11Y/FR-02> , <https://example.org/simulation/A11Y/FR-01> .
+<https://example.org/simulation/A11Y/SR-04> o:derives-from <https://example.org/simulation/A11Y/BR-02> .
+<https://example.org/simulation/A11Y/SR-03> o:derives-from <https://example.org/simulation/A11Y/BR-01> .
+<https://example.org/simulation/A11Y/SR-02> o:derives-from <https://example.org/simulation/A11Y/BR-01> .
+<https://example.org/simulation/A11Y/SR-01#ac-3> o:applies-if <https://example.org/simulation/A11Y/SR-01#ac-2> .
+<https://example.org/simulation/A11Y/SR-01#clm-1> o:derives-from <https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept#clm-1> .
+<https://example.org/simulation/A11Y/SR-01> o:derives-from <https://example.org/simulation/A11Y/BR-01> .
+<https://example.org/simulation/A11Y/BR-01> o:derives-from <https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept#target-group> .
+<https://example.org/simulation/A11Y/FR-04#rat-1> o:supports <https://example.org/simulation/A11Y/FR-04#dec-1> .
+<https://example.org/simulation/A11Y/FR-04> o:supersedes <https://example.org/simulation/A11Y/FR-03> ;
+	o:fulfills <https://example.org/simulation/A11Y/SR-01#ac-4> ;
+	o:derives-from <https://example.org/simulation/A11Y/SR-01> .
+<https://example.org/simulation/A11Y/FR-03> o:fulfills <https://example.org/simulation/A11Y/SR-01#ac-4> ;
+	o:derives-from <https://example.org/simulation/A11Y/SR-01> .
+<https://example.org/simulation/A11Y/FR-02> o:fulfills <https://example.org/simulation/A11Y/SR-02#ac-2> , <https://example.org/simulation/A11Y/SR-02#ac-1> ;
+	o:derives-from <https://example.org/simulation/A11Y/SR-02> .
+<https://example.org/simulation/A11Y/FR-01#quo-1> o:quotes <https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept#def-screen-reader> .
+<https://example.org/simulation/A11Y/FR-01> o:fulfills <https://example.org/simulation/A11Y/SR-01#ac-3> , <https://example.org/simulation/A11Y/SR-01#ac-2> , <https://example.org/simulation/A11Y/SR-01#ac-1> ;
+	o:derives-from <https://example.org/simulation/A11Y/SR-01> .
+<https://example.org/simulation/A11Y/NFR-02> o:conflicts-with <https://example.org/simulation/A11Y/NFR-01> ;
+	o:fulfills <https://example.org/simulation/A11Y/SR-04#ac-1> ;
+	o:derives-from <https://example.org/simulation/A11Y/SR-04> .
+<https://example.org/simulation/A11Y/NFR-01> o:informed-by <https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept#standard> ;
+	o:derives-from <https://example.org/simulation/A11Y/SR-02> , <https://example.org/simulation/A11Y/SR-01> .
+<https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept#standard> u:heading "Standard" ;
+	u:line 21 ;
+	u:file "wiki/concepts/raw/accessibility-concept.md" ;
+	u:partOf <https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept> ;
+	u:document <https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept> ;
+	a u:Section .
+<https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept#target-group> u:heading "Target group" ;
+	u:line 17 ;
+	u:file "wiki/concepts/raw/accessibility-concept.md" ;
+	u:partOf <https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept> ;
+	u:document <https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept> ;
+	a u:Section .
+<https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept#def-screen-reader> a o:definition ;
+	u:inSection <https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept#terms> ;
+	u:text "A screen reader is software that outputs the content of the screen as speech or braille." ;
+	u:line 15 ;
+	u:file "wiki/concepts/raw/accessibility-concept.md" ;
+	u:partOf <https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept> ;
+	u:document <https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept> ;
+	a u:Block .
+<https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept#terms> u:heading "Terms" ;
+	u:line 13 ;
+	u:file "wiki/concepts/raw/accessibility-concept.md" ;
+	u:partOf <https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept> ;
+	u:document <https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept> ;
+	a u:Section .
+<https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept#asm-1> a o:assumption ;
+	u:inSection <https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept#background> ;
+	u:text "We assume that the share of people with a screen reader in the whole target group is about as high as in the interviews." ;
+	u:line 11 ;
+	u:file "wiki/concepts/raw/accessibility-concept.md" ;
+	u:partOf <https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept> ;
+	u:document <https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept> ;
+	a u:Block .
+<https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept#quo-1> a o:quote ;
+	u:inSection <https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept#background> ;
+	u:text "I cancelled the registration twice because nobody could describe the picture to me." ;
+	u:line 7 ;
+	u:file "wiki/concepts/raw/accessibility-concept.md" ;
+	u:partOf <https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept> ;
+	u:document <https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept> ;
+	a u:Block .
+<https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept#clm-1> a o:claim ;
+	u:inSection <https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept#background> ;
+	u:text "In the user interviews on the registration, three of twelve people said that they use a screen reader. Two of them cancelled the registration because they could not solve the picture puzzle." ;
+	u:line 5 ;
+	u:file "wiki/concepts/raw/accessibility-concept.md" ;
+	u:partOf <https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept> ;
+	u:document <https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept> ;
+	a u:Block .
+<https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept#background> u:heading "Background" ;
+	u:line 3 ;
+	u:file "wiki/concepts/raw/accessibility-concept.md" ;
+	u:partOf <https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept> ;
+	u:document <https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept> ;
+	a u:Section .
+<https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept#accessibility-concept> u:heading "Accessibility concept" ;
+	u:line 1 ;
+	u:file "wiki/concepts/raw/accessibility-concept.md" ;
+	u:partOf <https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept> ;
+	u:document <https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept> ;
+	a u:Section .
+<https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept> u:title "Accessibility concept" ;
+	a o:concept ;
+	u:line 1 ;
+	u:file "wiki/concepts/raw/accessibility-concept.md" ;
+	u:document <https://example.org/simulation/doc/wiki/concepts/raw/accessibility-concept> ;
+	a u:Document .
+<https://example.org/simulation/A11Y/SPEC-04#procedure> u:heading "Procedure" ;
+	u:line 12 ;
+	u:file "solution/specifications/A11Y/SPEC-04.md" ;
+	u:partOf <https://example.org/simulation/A11Y/SPEC-04> ;
+	u:document <https://example.org/simulation/A11Y/SPEC-04> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/SPEC-04#picture-puzzle-with-a-sequence-of-numbers-read-aloud> u:heading "Picture puzzle with a sequence of numbers read aloud" ;
+	u:line 10 ;
+	u:file "solution/specifications/A11Y/SPEC-04.md" ;
+	u:partOf <https://example.org/simulation/A11Y/SPEC-04> ;
+	u:document <https://example.org/simulation/A11Y/SPEC-04> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/SPEC-04> u:owner "engineering" ;
+	u:title "Picture puzzle with a sequence of numbers read aloud" ;
+	a o:specification ;
+	u:line 1 ;
+	u:file "solution/specifications/A11Y/SPEC-04.md" ;
+	u:document <https://example.org/simulation/A11Y/SPEC-04> ;
+	a u:Document .
+<https://example.org/simulation/A11Y/SPEC-03#dec-1> a o:decision ;
+	u:inSection <https://example.org/simulation/A11Y/SPEC-03#procedure> ;
+	u:text "When the form loads, the server stores the time. On submit, it compares it with the current time. If less than three seconds lie in between, it rejects the registration." ;
+	u:line 14 ;
+	u:file "solution/specifications/A11Y/SPEC-03.md" ;
+	u:partOf <https://example.org/simulation/A11Y/SPEC-03> ;
+	u:document <https://example.org/simulation/A11Y/SPEC-03> ;
+	a u:Block .
+<https://example.org/simulation/A11Y/SPEC-03#procedure> u:heading "Procedure" ;
+	u:line 12 ;
+	u:file "solution/specifications/A11Y/SPEC-03.md" ;
+	u:partOf <https://example.org/simulation/A11Y/SPEC-03> ;
+	u:document <https://example.org/simulation/A11Y/SPEC-03> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/SPEC-03#time-check-on-submit> u:heading "Time check on submit" ;
+	u:line 10 ;
+	u:file "solution/specifications/A11Y/SPEC-03.md" ;
+	u:partOf <https://example.org/simulation/A11Y/SPEC-03> ;
+	u:document <https://example.org/simulation/A11Y/SPEC-03> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/SPEC-03> u:owner "engineering" ;
+	u:title "Time check on submit" ;
+	a o:specification ;
+	u:line 1 ;
+	u:file "solution/specifications/A11Y/SPEC-03.md" ;
+	u:document <https://example.org/simulation/A11Y/SPEC-03> ;
+	a u:Document .
+<https://example.org/simulation/A11Y/SPEC-02#display> u:heading "Display" ;
+	u:line 18 ;
+	u:file "solution/specifications/A11Y/SPEC-02.md" ;
+	u:partOf <https://example.org/simulation/A11Y/SPEC-02> ;
+	u:document <https://example.org/simulation/A11Y/SPEC-02> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/SPEC-02#validation> u:heading "Validation" ;
+	u:line 14 ;
+	u:file "solution/specifications/A11Y/SPEC-02.md" ;
+	u:partOf <https://example.org/simulation/A11Y/SPEC-02> ;
+	u:document <https://example.org/simulation/A11Y/SPEC-02> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/SPEC-02#error-messages-in-the-registration-form> u:heading "Error messages in the registration form" ;
+	u:line 12 ;
+	u:file "solution/specifications/A11Y/SPEC-02.md" ;
+	u:partOf <https://example.org/simulation/A11Y/SPEC-02> ;
+	u:document <https://example.org/simulation/A11Y/SPEC-02> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/SPEC-02> u:owner "engineering" ;
+	u:title "Error messages in the registration form" ;
+	a o:specification ;
+	u:line 1 ;
+	u:file "solution/specifications/A11Y/SPEC-02.md" ;
+	u:document <https://example.org/simulation/A11Y/SPEC-02> ;
+	a u:Document .
+<https://example.org/simulation/A11Y/SPEC-01#order> u:heading "Order" ;
+	u:line 26 ;
+	u:file "solution/specifications/A11Y/SPEC-01.md" ;
+	u:partOf <https://example.org/simulation/A11Y/SPEC-01> ;
+	u:document <https://example.org/simulation/A11Y/SPEC-01> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/SPEC-01#fields> u:heading "Fields" ;
+	u:line 18 ;
+	u:file "solution/specifications/A11Y/SPEC-01.md" ;
+	u:partOf <https://example.org/simulation/A11Y/SPEC-01> ;
+	u:document <https://example.org/simulation/A11Y/SPEC-01> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/SPEC-01#registration-form> u:heading "Registration form" ;
+	u:line 16 ;
+	u:file "solution/specifications/A11Y/SPEC-01.md" ;
+	u:partOf <https://example.org/simulation/A11Y/SPEC-01> ;
+	u:document <https://example.org/simulation/A11Y/SPEC-01> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/SPEC-01> u:owner "engineering" ;
+	u:tag "release-1" ;
+	u:title "Registration form" ;
+	a o:specification ;
+	u:line 1 ;
+	u:file "solution/specifications/A11Y/SPEC-01.md" ;
+	u:document <https://example.org/simulation/A11Y/SPEC-01> ;
+	a u:Document .
+<https://example.org/simulation/A11Y/ADR-01#rationale> u:heading "Rationale" ;
+	u:line 21 ;
+	u:file "solution/decisions/A11Y/ADR-01.md" ;
+	u:partOf <https://example.org/simulation/A11Y/ADR-01> ;
+	u:document <https://example.org/simulation/A11Y/ADR-01> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/ADR-01#decision> u:heading "Decision" ;
+	u:line 17 ;
+	u:file "solution/decisions/A11Y/ADR-01.md" ;
+	u:partOf <https://example.org/simulation/A11Y/ADR-01> ;
+	u:document <https://example.org/simulation/A11Y/ADR-01> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/ADR-01#context> u:heading "Context" ;
+	u:line 13 ;
+	u:file "solution/decisions/A11Y/ADR-01.md" ;
+	u:partOf <https://example.org/simulation/A11Y/ADR-01> ;
+	u:document <https://example.org/simulation/A11Y/ADR-01> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/ADR-01#native-html-form-elements-in-the-registration> u:heading "Native HTML form elements in the registration" ;
+	u:line 11 ;
+	u:file "solution/decisions/A11Y/ADR-01.md" ;
+	u:partOf <https://example.org/simulation/A11Y/ADR-01> ;
+	u:document <https://example.org/simulation/A11Y/ADR-01> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/ADR-01> u:owner "engineering" ;
+	u:title "Native HTML form elements in the registration" ;
+	a o:architecture-decision-record ;
+	u:line 1 ;
+	u:file "solution/decisions/A11Y/ADR-01.md" ;
+	u:document <https://example.org/simulation/A11Y/ADR-01> ;
+	a u:Document .
+<https://example.org/simulation/A11Y/SR-04#ac-2> a o:acceptance-criterion ;
+	u:inSection <https://example.org/simulation/A11Y/SR-04#acceptance-criteria> ;
+	u:text "AC2: The person accepts the solution if closing the browser window discards all input." ;
+	u:line 17 ;
+	u:file "discovery/needs/A11Y/SR-04.md" ;
+	u:partOf <https://example.org/simulation/A11Y/SR-04> ;
+	u:document <https://example.org/simulation/A11Y/SR-04> ;
+	a u:Block .
+<https://example.org/simulation/A11Y/SR-04#ac-1> a o:acceptance-criterion ;
+	u:inSection <https://example.org/simulation/A11Y/SR-04#acceptance-criteria> ;
+	u:text "AC1: The person accepts the solution if an abandoned form shows no more data after a fixed time without input." ;
+	u:line 16 ;
+	u:file "discovery/needs/A11Y/SR-04.md" ;
+	u:partOf <https://example.org/simulation/A11Y/SR-04> ;
+	u:document <https://example.org/simulation/A11Y/SR-04> ;
+	a u:Block .
+<https://example.org/simulation/A11Y/SR-04#acceptance-criteria> u:heading "Acceptance criteria" ;
+	u:line 14 ;
+	u:file "discovery/needs/A11Y/SR-04.md" ;
+	u:partOf <https://example.org/simulation/A11Y/SR-04> ;
+	u:document <https://example.org/simulation/A11Y/SR-04> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/SR-04#a-cancelled-registration-leaves-no-data-behind> u:heading "A cancelled registration leaves no data behind" ;
+	u:line 10 ;
+	u:file "discovery/needs/A11Y/SR-04.md" ;
+	u:partOf <https://example.org/simulation/A11Y/SR-04> ;
+	u:document <https://example.org/simulation/A11Y/SR-04> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/SR-04> u:owner "business" ;
+	u:title "A cancelled registration leaves no data behind" ;
+	a o:stakeholder-requirement ;
+	u:line 1 ;
+	u:file "discovery/needs/A11Y/SR-04.md" ;
+	u:document <https://example.org/simulation/A11Y/SR-04> ;
+	a u:Document .
+<https://example.org/simulation/A11Y/SR-03#ac-1> a o:acceptance-criterion ;
+	u:inSection <https://example.org/simulation/A11Y/SR-03#acceptance-criteria> ;
+	u:text "AC1: The person accepts the solution if they can read all spoken content of the explainer videos as subtitles." ;
+	u:line 16 ;
+	u:file "discovery/needs/A11Y/SR-03.md" ;
+	u:partOf <https://example.org/simulation/A11Y/SR-03> ;
+	u:document <https://example.org/simulation/A11Y/SR-03> ;
+	a u:Block .
+<https://example.org/simulation/A11Y/SR-03#acceptance-criteria> u:heading "Acceptance criteria" ;
+	u:line 14 ;
+	u:file "discovery/needs/A11Y/SR-03.md" ;
+	u:partOf <https://example.org/simulation/A11Y/SR-03> ;
+	u:document <https://example.org/simulation/A11Y/SR-03> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/SR-03#understand-explainer-videos-without-sound> u:heading "Understand explainer videos without sound" ;
+	u:line 10 ;
+	u:file "discovery/needs/A11Y/SR-03.md" ;
+	u:partOf <https://example.org/simulation/A11Y/SR-03> ;
+	u:document <https://example.org/simulation/A11Y/SR-03> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/SR-03> u:owner "business" ;
+	u:title "Understand explainer videos without sound" ;
+	a o:stakeholder-requirement ;
+	u:line 1 ;
+	u:file "discovery/needs/A11Y/SR-03.md" ;
+	u:document <https://example.org/simulation/A11Y/SR-03> ;
+	a u:Document .
+<https://example.org/simulation/A11Y/SR-02#ac-2> a o:acceptance-criterion ;
+	u:inSection <https://example.org/simulation/A11Y/SR-02#acceptance-criteria> ;
+	u:text "AC2: The person accepts the solution if they can always see which element has the focus." ;
+	u:line 17 ;
+	u:file "discovery/needs/A11Y/SR-02.md" ;
+	u:partOf <https://example.org/simulation/A11Y/SR-02> ;
+	u:document <https://example.org/simulation/A11Y/SR-02> ;
+	a u:Block .
+<https://example.org/simulation/A11Y/SR-02#ac-1> a o:acceptance-criterion ;
+	u:inSection <https://example.org/simulation/A11Y/SR-02#acceptance-criteria> ;
+	u:text "AC1: The person accepts the solution if they reach and activate every element of the registration without a mouse." ;
+	u:line 16 ;
+	u:file "discovery/needs/A11Y/SR-02.md" ;
+	u:partOf <https://example.org/simulation/A11Y/SR-02> ;
+	u:document <https://example.org/simulation/A11Y/SR-02> ;
+	a u:Block .
+<https://example.org/simulation/A11Y/SR-02#acceptance-criteria> u:heading "Acceptance criteria" ;
+	u:line 14 ;
+	u:file "discovery/needs/A11Y/SR-02.md" ;
+	u:partOf <https://example.org/simulation/A11Y/SR-02> ;
+	u:document <https://example.org/simulation/A11Y/SR-02> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/SR-02#operate-the-registration-with-the-keyboard-only> u:heading "Operate the registration with the keyboard only" ;
+	u:line 10 ;
+	u:file "discovery/needs/A11Y/SR-02.md" ;
+	u:partOf <https://example.org/simulation/A11Y/SR-02> ;
+	u:document <https://example.org/simulation/A11Y/SR-02> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/SR-02> u:owner "business" ;
+	u:title "Operate the registration with the keyboard only" ;
+	a o:stakeholder-requirement ;
+	u:line 1 ;
+	u:file "discovery/needs/A11Y/SR-02.md" ;
+	u:document <https://example.org/simulation/A11Y/SR-02> ;
+	a u:Document .
+<https://example.org/simulation/A11Y/SR-01#ac-4> a o:acceptance-criterion ;
+	u:inSection <https://example.org/simulation/A11Y/SR-01#acceptance-criteria> ;
+	u:text "AC4: The person accepts the solution if they pass the check against automated sign-ups without having to recognize a picture." ;
+	u:line 21 ;
+	u:file "discovery/needs/A11Y/SR-01.md" ;
+	u:partOf <https://example.org/simulation/A11Y/SR-01> ;
+	u:document <https://example.org/simulation/A11Y/SR-01> ;
+	a u:Block .
+<https://example.org/simulation/A11Y/SR-01#ac-3> a o:acceptance-criterion ;
+	u:inSection <https://example.org/simulation/A11Y/SR-01#acceptance-criteria> ;
+	u:text "AC3: The person accepts the solution if they can jump from an error message directly to the affected field." ;
+	u:line 20 ;
+	u:file "discovery/needs/A11Y/SR-01.md" ;
+	u:partOf <https://example.org/simulation/A11Y/SR-01> ;
+	u:document <https://example.org/simulation/A11Y/SR-01> ;
+	a u:Block .
+<https://example.org/simulation/A11Y/SR-01#ac-2> a o:acceptance-criterion ;
+	u:inSection <https://example.org/simulation/A11Y/SR-01#acceptance-criteria> ;
+	u:text "AC2: The person accepts the solution if the screen reader reads an error message to them as soon as it occurs." ;
+	u:line 19 ;
+	u:file "discovery/needs/A11Y/SR-01.md" ;
+	u:partOf <https://example.org/simulation/A11Y/SR-01> ;
+	u:document <https://example.org/simulation/A11Y/SR-01> ;
+	a u:Block .
+<https://example.org/simulation/A11Y/SR-01#ac-1> a o:acceptance-criterion ;
+	u:inSection <https://example.org/simulation/A11Y/SR-01#acceptance-criteria> ;
+	u:text "AC1: The person accepts the solution if they find all fields of the registration with the screen reader and can fill them in." ;
+	u:line 18 ;
+	u:file "discovery/needs/A11Y/SR-01.md" ;
+	u:partOf <https://example.org/simulation/A11Y/SR-01> ;
+	u:document <https://example.org/simulation/A11Y/SR-01> ;
+	a u:Block .
+<https://example.org/simulation/A11Y/SR-01#acceptance-criteria> u:heading "Acceptance criteria" ;
+	u:line 16 ;
+	u:file "discovery/needs/A11Y/SR-01.md" ;
+	u:partOf <https://example.org/simulation/A11Y/SR-01> ;
+	u:document <https://example.org/simulation/A11Y/SR-01> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/SR-01#clm-1> a o:claim ;
+	u:inSection <https://example.org/simulation/A11Y/SR-01#complete-the-registration-with-a-screen-reader> ;
+	u:text "People who use a screen reader want to register without help from others." ;
+	u:line 14 ;
+	u:file "discovery/needs/A11Y/SR-01.md" ;
+	u:partOf <https://example.org/simulation/A11Y/SR-01> ;
+	u:document <https://example.org/simulation/A11Y/SR-01> ;
+	a u:Block .
+<https://example.org/simulation/A11Y/SR-01#complete-the-registration-with-a-screen-reader> u:heading "Complete the registration with a screen reader" ;
+	u:line 12 ;
+	u:file "discovery/needs/A11Y/SR-01.md" ;
+	u:partOf <https://example.org/simulation/A11Y/SR-01> ;
+	u:document <https://example.org/simulation/A11Y/SR-01> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/SR-01> u:owner "business" ;
+	u:tag "release-1" ;
+	u:title "Complete the registration with a screen reader" ;
+	a o:stakeholder-requirement ;
+	u:line 1 ;
+	u:file "discovery/needs/A11Y/SR-01.md" ;
+	u:document <https://example.org/simulation/A11Y/SR-01> ;
+	a u:Document .
+<https://example.org/simulation/A11Y/BR-02#met-1> a o:metric ;
+	u:inSection <https://example.org/simulation/A11Y/BR-02#metric> ;
+	u:text "There is no report that someone saw the data of another person in an open form." ;
+	u:line 14 ;
+	u:file "discovery/goals/A11Y/BR-02.md" ;
+	u:partOf <https://example.org/simulation/A11Y/BR-02> ;
+	u:document <https://example.org/simulation/A11Y/BR-02> ;
+	a u:Block .
+<https://example.org/simulation/A11Y/BR-02#metric> u:heading "Metric" ;
+	u:line 12 ;
+	u:file "discovery/goals/A11Y/BR-02.md" ;
+	u:partOf <https://example.org/simulation/A11Y/BR-02> ;
+	u:document <https://example.org/simulation/A11Y/BR-02> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/BR-02#protect-personal-data-on-shared-devices> u:heading "Protect personal data on shared devices" ;
+	u:line 8 ;
+	u:file "discovery/goals/A11Y/BR-02.md" ;
+	u:partOf <https://example.org/simulation/A11Y/BR-02> ;
+	u:document <https://example.org/simulation/A11Y/BR-02> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/BR-02> u:owner "business" ;
+	u:title "Protect personal data on shared devices" ;
+	a o:business-requirement ;
+	u:line 1 ;
+	u:file "discovery/goals/A11Y/BR-02.md" ;
+	u:document <https://example.org/simulation/A11Y/BR-02> ;
+	a u:Document .
+<https://example.org/simulation/A11Y/BR-01#met-1> a o:metric ;
+	u:inSection <https://example.org/simulation/A11Y/BR-01#metric> ;
+	u:text "People who use a screen reader, a screen magnifier or only the keyboard complete the registration as often as all other people." ;
+	u:line 18 ;
+	u:file "discovery/goals/A11Y/BR-01.md" ;
+	u:partOf <https://example.org/simulation/A11Y/BR-01> ;
+	u:document <https://example.org/simulation/A11Y/BR-01> ;
+	a u:Block .
+<https://example.org/simulation/A11Y/BR-01#metric> u:heading "Metric" ;
+	u:line 16 ;
+	u:file "discovery/goals/A11Y/BR-01.md" ;
+	u:partOf <https://example.org/simulation/A11Y/BR-01> ;
+	u:document <https://example.org/simulation/A11Y/BR-01> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/BR-01#make-products-accessible-to-people-with-disabilities> u:heading "Make products accessible to people with disabilities" ;
+	u:line 12 ;
+	u:file "discovery/goals/A11Y/BR-01.md" ;
+	u:partOf <https://example.org/simulation/A11Y/BR-01> ;
+	u:document <https://example.org/simulation/A11Y/BR-01> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/BR-01> u:owner "business" ;
+	u:tag "release-1" ;
+	u:title "Make products accessible to people with disabilities" ;
+	a o:business-requirement ;
+	u:line 1 ;
+	u:file "discovery/goals/A11Y/BR-01.md" ;
+	u:document <https://example.org/simulation/A11Y/BR-01> ;
+	a u:Document .
+<https://example.org/simulation/A11Y/FR-04#ac-2> a o:acceptance-criterion ;
+	u:inSection <https://example.org/simulation/A11Y/FR-04#acceptance-criteria> ;
+	u:text "AC2: When a program submits the form less than three seconds after loading it, the system rejects the registration." ;
+	u:line 35 ;
+	u:file "discovery/features/A11Y/FR-04.md" ;
+	u:partOf <https://example.org/simulation/A11Y/FR-04> ;
+	u:document <https://example.org/simulation/A11Y/FR-04> ;
+	a u:Block .
+<https://example.org/simulation/A11Y/FR-04#ac-1> a o:acceptance-criterion ;
+	u:inSection <https://example.org/simulation/A11Y/FR-04#acceptance-criteria> ;
+	u:text "AC1: When a person fills in and submits the form, the system asks for no additional input for the check." ;
+	u:line 34 ;
+	u:file "discovery/features/A11Y/FR-04.md" ;
+	u:partOf <https://example.org/simulation/A11Y/FR-04> ;
+	u:document <https://example.org/simulation/A11Y/FR-04> ;
+	a u:Block .
+<https://example.org/simulation/A11Y/FR-04#acceptance-criteria> u:heading "Acceptance criteria" ;
+	u:line 32 ;
+	u:file "discovery/features/A11Y/FR-04.md" ;
+	u:partOf <https://example.org/simulation/A11Y/FR-04> ;
+	u:document <https://example.org/simulation/A11Y/FR-04> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/FR-04#oq-1> a o:question ;
+	u:inSection <https://example.org/simulation/A11Y/FR-04#open-questions> ;
+	u:text "Are three seconds of minimum duration enough for people who fill in the form with voice control?" ;
+	u:line 30 ;
+	u:file "discovery/features/A11Y/FR-04.md" ;
+	u:partOf <https://example.org/simulation/A11Y/FR-04> ;
+	u:document <https://example.org/simulation/A11Y/FR-04> ;
+	a u:Block .
+<https://example.org/simulation/A11Y/FR-04#open-questions> u:heading "Open questions" ;
+	u:line 28 ;
+	u:file "discovery/features/A11Y/FR-04.md" ;
+	u:partOf <https://example.org/simulation/A11Y/FR-04> ;
+	u:document <https://example.org/simulation/A11Y/FR-04> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/FR-04#oos-1> a o:out-of-scope ;
+	u:inSection <https://example.org/simulation/A11Y/FR-04#out-of-scope> ;
+	u:text "This requirement does not check sign-ups through the programming interface." ;
+	u:line 26 ;
+	u:file "discovery/features/A11Y/FR-04.md" ;
+	u:partOf <https://example.org/simulation/A11Y/FR-04> ;
+	u:document <https://example.org/simulation/A11Y/FR-04> ;
+	a u:Block .
+<https://example.org/simulation/A11Y/FR-04#out-of-scope> u:heading "Out of scope" ;
+	u:line 24 ;
+	u:file "discovery/features/A11Y/FR-04.md" ;
+	u:partOf <https://example.org/simulation/A11Y/FR-04> ;
+	u:document <https://example.org/simulation/A11Y/FR-04> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/FR-04#rat-1> a o:rationale ;
+	u:inSection <https://example.org/simulation/A11Y/FR-04#decision> ;
+	u:text "A puzzle with an audio alternative excludes people who can neither see the picture nor hear the audio file." ;
+	u:line 22 ;
+	u:file "discovery/features/A11Y/FR-04.md" ;
+	u:partOf <https://example.org/simulation/A11Y/FR-04> ;
+	u:document <https://example.org/simulation/A11Y/FR-04> ;
+	a u:Block .
+<https://example.org/simulation/A11Y/FR-04#dec-1> a o:decision ;
+	u:inSection <https://example.org/simulation/A11Y/FR-04#decision> ;
+	u:text "The system checks for automated sign-ups without the person entering anything." ;
+	u:line 20 ;
+	u:file "discovery/features/A11Y/FR-04.md" ;
+	u:partOf <https://example.org/simulation/A11Y/FR-04> ;
+	u:document <https://example.org/simulation/A11Y/FR-04> ;
+	a u:Block .
+<https://example.org/simulation/A11Y/FR-04#decision> u:heading "Decision" ;
+	u:line 18 ;
+	u:file "discovery/features/A11Y/FR-04.md" ;
+	u:partOf <https://example.org/simulation/A11Y/FR-04> ;
+	u:document <https://example.org/simulation/A11Y/FR-04> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/FR-04#protection-against-automated-sign-ups-without-a-puzzle> u:heading "Protection against automated sign-ups without a puzzle" ;
+	u:line 14 ;
+	u:file "discovery/features/A11Y/FR-04.md" ;
+	u:partOf <https://example.org/simulation/A11Y/FR-04> ;
+	u:document <https://example.org/simulation/A11Y/FR-04> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/FR-04> u:owner "business" ;
+	u:title "Protection against automated sign-ups without a puzzle" ;
+	a o:functional-requirement ;
+	u:line 1 ;
+	u:file "discovery/features/A11Y/FR-04.md" ;
+	u:document <https://example.org/simulation/A11Y/FR-04> ;
+	a u:Document .
+<https://example.org/simulation/A11Y/FR-03#ac-1> a o:acceptance-criterion ;
+	u:inSection <https://example.org/simulation/A11Y/FR-03#acceptance-criteria> ;
+	u:text "AC1: When the person chooses the audio alternative, the system plays a sequence of six digits." ;
+	u:line 18 ;
+	u:file "discovery/features/A11Y/FR-03.md" ;
+	u:partOf <https://example.org/simulation/A11Y/FR-03> ;
+	u:document <https://example.org/simulation/A11Y/FR-03> ;
+	a u:Block .
+<https://example.org/simulation/A11Y/FR-03#acceptance-criteria> u:heading "Acceptance criteria" ;
+	u:line 16 ;
+	u:file "discovery/features/A11Y/FR-03.md" ;
+	u:partOf <https://example.org/simulation/A11Y/FR-03> ;
+	u:document <https://example.org/simulation/A11Y/FR-03> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/FR-03#picture-puzzle-with-audio-alternative> u:heading "Picture puzzle with audio alternative" ;
+	u:line 12 ;
+	u:file "discovery/features/A11Y/FR-03.md" ;
+	u:partOf <https://example.org/simulation/A11Y/FR-03> ;
+	u:document <https://example.org/simulation/A11Y/FR-03> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/FR-03> u:owner "business" ;
+	u:title "Picture puzzle with audio alternative" ;
+	a o:functional-requirement ;
+	u:line 1 ;
+	u:file "discovery/features/A11Y/FR-03.md" ;
+	u:document <https://example.org/simulation/A11Y/FR-03> ;
+	a u:Document .
+<https://example.org/simulation/A11Y/FR-02#ac-2> a o:acceptance-criterion ;
+	u:inSection <https://example.org/simulation/A11Y/FR-02#acceptance-criteria> ;
+	u:text "AC2: When an element has the focus, the system shows a visible frame around this element." ;
+	u:line 22 ;
+	u:file "discovery/features/A11Y/FR-02.md" ;
+	u:partOf <https://example.org/simulation/A11Y/FR-02> ;
+	u:document <https://example.org/simulation/A11Y/FR-02> ;
+	a u:Block .
+<https://example.org/simulation/A11Y/FR-02#ac-1> a o:acceptance-criterion ;
+	u:inSection <https://example.org/simulation/A11Y/FR-02#acceptance-criteria> ;
+	u:text "AC1: When the person moves through the form with the Tab key, they reach every field and every button in the order of display." ;
+	u:line 21 ;
+	u:file "discovery/features/A11Y/FR-02.md" ;
+	u:partOf <https://example.org/simulation/A11Y/FR-02> ;
+	u:document <https://example.org/simulation/A11Y/FR-02> ;
+	a u:Block .
+<https://example.org/simulation/A11Y/FR-02#acceptance-criteria> u:heading "Acceptance criteria" ;
+	u:line 19 ;
+	u:file "discovery/features/A11Y/FR-02.md" ;
+	u:partOf <https://example.org/simulation/A11Y/FR-02> ;
+	u:document <https://example.org/simulation/A11Y/FR-02> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/FR-02#operate-the-registration-fully-with-the-keyboard> u:heading "Operate the registration fully with the keyboard" ;
+	u:line 15 ;
+	u:file "discovery/features/A11Y/FR-02.md" ;
+	u:partOf <https://example.org/simulation/A11Y/FR-02> ;
+	u:document <https://example.org/simulation/A11Y/FR-02> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/FR-02> u:owner "business" ;
+	u:tag "release-1" ;
+	u:title "Operate the registration fully with the keyboard" ;
+	a o:functional-requirement ;
+	u:line 1 ;
+	u:file "discovery/features/A11Y/FR-02.md" ;
+	u:document <https://example.org/simulation/A11Y/FR-02> ;
+	a u:Document .
+<https://example.org/simulation/A11Y/FR-01#quo-1> a o:quote ;
+	u:inSection <https://example.org/simulation/A11Y/FR-01#terms> ;
+	u:text "A screen reader is software that outputs the content of the screen as speech or braille." ;
+	u:line 28 ;
+	u:file "discovery/features/A11Y/FR-01.md" ;
+	u:partOf <https://example.org/simulation/A11Y/FR-01> ;
+	u:document <https://example.org/simulation/A11Y/FR-01> ;
+	a u:Block .
+<https://example.org/simulation/A11Y/FR-01#terms> u:heading "Terms" ;
+	u:line 26 ;
+	u:file "discovery/features/A11Y/FR-01.md" ;
+	u:partOf <https://example.org/simulation/A11Y/FR-01> ;
+	u:document <https://example.org/simulation/A11Y/FR-01> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/FR-01#ac-3> a o:acceptance-criterion ;
+	u:inSection <https://example.org/simulation/A11Y/FR-01#acceptance-criteria> ;
+	u:text "AC3: When the person selects an error message, the system sets the focus on the affected field." ;
+	u:line 24 ;
+	u:file "discovery/features/A11Y/FR-01.md" ;
+	u:partOf <https://example.org/simulation/A11Y/FR-01> ;
+	u:document <https://example.org/simulation/A11Y/FR-01> ;
+	a u:Block .
+<https://example.org/simulation/A11Y/FR-01#ac-2> a o:acceptance-criterion ;
+	u:inSection <https://example.org/simulation/A11Y/FR-01#acceptance-criteria> ;
+	u:text "AC2: When the validation of a field fails, the system announces the error message without moving the focus." ;
+	u:line 23 ;
+	u:file "discovery/features/A11Y/FR-01.md" ;
+	u:partOf <https://example.org/simulation/A11Y/FR-01> ;
+	u:document <https://example.org/simulation/A11Y/FR-01> ;
+	a u:Block .
+<https://example.org/simulation/A11Y/FR-01#ac-1> a o:acceptance-criterion ;
+	u:inSection <https://example.org/simulation/A11Y/FR-01#acceptance-criteria> ;
+	u:text "AC1: When a screen reader reads the form aloud, it names the label of each field and whether the field is required." ;
+	u:line 22 ;
+	u:file "discovery/features/A11Y/FR-01.md" ;
+	u:partOf <https://example.org/simulation/A11Y/FR-01> ;
+	u:document <https://example.org/simulation/A11Y/FR-01> ;
+	a u:Block .
+<https://example.org/simulation/A11Y/FR-01#acceptance-criteria> u:heading "Acceptance criteria" ;
+	u:line 20 ;
+	u:file "discovery/features/A11Y/FR-01.md" ;
+	u:partOf <https://example.org/simulation/A11Y/FR-01> ;
+	u:document <https://example.org/simulation/A11Y/FR-01> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/FR-01#registration-form-for-screen-readers> u:heading "Registration form for screen readers" ;
+	u:line 16 ;
+	u:file "discovery/features/A11Y/FR-01.md" ;
+	u:partOf <https://example.org/simulation/A11Y/FR-01> ;
+	u:document <https://example.org/simulation/A11Y/FR-01> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/FR-01> u:owner "business" ;
+	u:tag "release-1" ;
+	u:title "Registration form for screen readers" ;
+	a o:functional-requirement ;
+	u:line 1 ;
+	u:file "discovery/features/A11Y/FR-01.md" ;
+	u:document <https://example.org/simulation/A11Y/FR-01> ;
+	a u:Document .
+<https://example.org/simulation/A11Y/NFR-02#ac-1> a o:acceptance-criterion ;
+	u:inSection <https://example.org/simulation/A11Y/NFR-02#acceptance-criteria> ;
+	u:text "AC1: When there is no input for ten minutes, the system cancels the registration and deletes all input." ;
+	u:line 24 ;
+	u:file "discovery/constraints/A11Y/NFR-02.md" ;
+	u:partOf <https://example.org/simulation/A11Y/NFR-02> ;
+	u:document <https://example.org/simulation/A11Y/NFR-02> ;
+	a u:Block .
+<https://example.org/simulation/A11Y/NFR-02#acceptance-criteria> u:heading "Acceptance criteria" ;
+	u:line 22 ;
+	u:file "discovery/constraints/A11Y/NFR-02.md" ;
+	u:partOf <https://example.org/simulation/A11Y/NFR-02> ;
+	u:document <https://example.org/simulation/A11Y/NFR-02> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/NFR-02#conflict> u:heading "Conflict" ;
+	u:line 18 ;
+	u:file "discovery/constraints/A11Y/NFR-02.md" ;
+	u:partOf <https://example.org/simulation/A11Y/NFR-02> ;
+	u:document <https://example.org/simulation/A11Y/NFR-02> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/NFR-02#cancel-the-registration-after-ten-minutes-without-input> u:heading "Cancel the registration after ten minutes without input" ;
+	u:line 14 ;
+	u:file "discovery/constraints/A11Y/NFR-02.md" ;
+	u:partOf <https://example.org/simulation/A11Y/NFR-02> ;
+	u:document <https://example.org/simulation/A11Y/NFR-02> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/NFR-02> u:owner "governance" ;
+	u:title "Cancel the registration after ten minutes without input" ;
+	a o:non-functional-requirement ;
+	u:line 1 ;
+	u:file "discovery/constraints/A11Y/NFR-02.md" ;
+	u:document <https://example.org/simulation/A11Y/NFR-02> ;
+	a u:Document .
+<https://example.org/simulation/A11Y/NFR-01#ac-1> a o:acceptance-criterion ;
+	u:inSection <https://example.org/simulation/A11Y/NFR-01#acceptance-criteria> ;
+	u:text "AC1: An audit against WCAG 2.2 finds no deviation at level A or AA on any page of the registration." ;
+	u:line 19 ;
+	u:file "discovery/constraints/A11Y/NFR-01.md" ;
+	u:partOf <https://example.org/simulation/A11Y/NFR-01> ;
+	u:document <https://example.org/simulation/A11Y/NFR-01> ;
+	a u:Block .
+<https://example.org/simulation/A11Y/NFR-01#acceptance-criteria> u:heading "Acceptance criteria" ;
+	u:line 17 ;
+	u:file "discovery/constraints/A11Y/NFR-01.md" ;
+	u:partOf <https://example.org/simulation/A11Y/NFR-01> ;
+	u:document <https://example.org/simulation/A11Y/NFR-01> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/NFR-01#conformance-with-wcag-2.2-at-level-aa> u:heading "Conformance with WCAG 2.2 at level AA" ;
+	u:line 13 ;
+	u:file "discovery/constraints/A11Y/NFR-01.md" ;
+	u:partOf <https://example.org/simulation/A11Y/NFR-01> ;
+	u:document <https://example.org/simulation/A11Y/NFR-01> ;
+	a u:Section .
+<https://example.org/simulation/A11Y/NFR-01> u:owner "governance" ;
+	u:title "Conformance with WCAG 2.2 at level AA" ;
+	a o:non-functional-requirement ;
+	u:line 1 ;
+	u:file "discovery/constraints/A11Y/NFR-01.md" ;
+	u:document <https://example.org/simulation/A11Y/NFR-01> ;
+	a u:Document .
+o:applies-unless u:meaning "The acceptance criterion does not apply if the acceptance criterion in the target applies." ;
+	rdfs:label "does not apply if" ;
+	a u:Relation .
+o:applies-if u:meaning "The acceptance criterion applies only if the acceptance criterion in the target applies." ;
+	rdfs:label "applies if" ;
+	a u:Relation .
+o:fulfills u:meaning "The requirement implements the acceptance criterion in the target." ;
+	rdfs:label "implements" ;
+	a u:Relation .
+o:opposes u:meaning "The source is an argument against the statement in the target. Both can hold at the same time." ;
+	rdfs:label "speaks against" ;
+	a u:Relation .
+o:supports u:meaning "The source is an argument for the statement in the target." ;
+	rdfs:label "speaks for" ;
+	a u:Relation .
+o:quotes u:meaning "The source reproduces a passage from the target word for word." ;
+	rdfs:label "cites" ;
+	a u:Relation .
+o:conflicts-with u:meaning "The source and the target contradict each other, and the contradiction is not resolved. The relationship applies in both directions." ;
+	rdfs:label "in conflict with" ;
+	a u:Relation .
+o:supersedes u:meaning "The source takes the place of the target. The target is replaced from then on." ;
+	rdfs:label "succeeds" ;
+	a u:Relation .
+o:informed-by u:meaning "The source received hints or context from the target without depending on it." ;
+	rdfs:label "informed by" ;
+	a u:Relation .
+o:constrained-by u:meaning "The target sets binding limits that the source must keep to." ;
+	rdfs:label "constrained by" ;
+	a u:Relation .
+o:resolves u:meaning "The source describes the solution to a problem or the answer to a question stated in the target." ;
+	rdfs:label "describes solution for" ;
+	a u:Relation .
+o:derives-from u:meaning "The source exists because the target exists." ;
+	rdfs:label "exists because of" ;
+	a u:Relation .
+o:question u:abbreviation "oq" ;
+	rdfs:label "Question" ;
+	a u:BlockType .
+o:metric u:abbreviation "met" ;
+	rdfs:label "Metric" ;
+	a u:BlockType .
+o:out-of-scope u:abbreviation "oos" ;
+	rdfs:label "Out of scope" ;
+	a u:BlockType .
+o:rationale u:abbreviation "rat" ;
+	rdfs:label "Rationale" ;
+	a u:BlockType .
+o:decision u:abbreviation "dec" ;
+	rdfs:label "Decision" ;
+	a u:BlockType .
+o:assumption u:abbreviation "asm" ;
+	rdfs:label "Assumption" ;
+	a u:BlockType .
+o:claim u:abbreviation "clm" ;
+	rdfs:label "Claim" ;
+	a u:BlockType .
+o:definition u:abbreviation "def" ;
+	rdfs:label "Definition" ;
+	a u:BlockType .
+o:quote u:abbreviation "quo" ;
+	rdfs:label "Quote" ;
+	a u:BlockType .
+o:acceptance-criterion u:abbreviation "ac" ;
+	rdfs:label "Acceptance criterion" ;
+	a u:BlockType .
+o:concept rdfs:label "Concept" ;
+	a u:DocumentType .
+o:specification rdfs:label "Specification" ;
+	a u:DocumentType .
+o:architecture-decision-record rdfs:label "Architecture decision" ;
+	a u:DocumentType .
+o:non-functional-requirement rdfs:label "Non-functional requirement" ;
+	a u:DocumentType .
+o:functional-requirement rdfs:label "Functional requirement" ;
+	a u:DocumentType .
+o:stakeholder-requirement rdfs:label "Stakeholder requirement" ;
+	a u:DocumentType .
+o:business-requirement rdfs:label "Business goal" ;
+	a u:DocumentType .

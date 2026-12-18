@@ -1,0 +1,3149 @@
+#. Translators: joins the labels of document types, such as "A or B"
+#: src/understander/rules.py
+msgid " or "
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"An old building usually has thin outer walls.\" says something about old buildings and fits a claim."
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"Assumption: At most 120 guests come to the party.\""
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"Assumption: …\", \"we assume\", \"we proceed on the basis that\", \"for planning, the assumption is\""
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"In this expert report, an old building is any residential building built before 1950.\""
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"Initial question, settled on 3 May: Does the ceiling on the ground floor carry the new bathtub?\""
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"It is open whether the ceiling on the ground floor carries the new bathtub.\""
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"Most visitors come at the weekend.\""
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"Objection to the structural engineer's proposal: A glued laminated timber beam needs more depth than a steel beam for a span of 9 metres.\""
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"On 3 May, there was water in the drum after the wash cycle.\""
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"Probably 120 guests will come.\" is an uncertain estimate. \"For planning, we assume 120 guests.\" sets a basis."
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"Purpose of the canopy: Visitors stand in the dry at the front door.\""
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"Reason for the lime plaster: It absorbs moisture from the room air and releases it again.\""
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"Should the party take place in the garden if the weather allows?\""
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"Should the party take place in the garden?\" is a question, \"The host proposes the garden.\" a proposal."
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"Structural steel of grade S235 has a minimum yield strength of 235 newtons per square millimetre.\""
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"The aim of the conversion is a ground floor that can be reached without steps.\" The writer can also give the same sentence the block type `decision` if the aim has been resolved."
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"The bridge was opened in 1932.\""
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"The disposal of the rubble is not part of the demolition.\""
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"The electrical installation is not the subject of this offer.\""
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"The family doctor recommends measuring blood pressure morning and evening for two weeks.\""
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"The outer wall is rendered with lime plaster.\""
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"The party takes place on 12 June in the community hall.\""
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"The server answers after 80 milliseconds on average.\""
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"The stairwell is cleaned every Saturday.\""
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"The structural engineer proposes making the beam from glued laminated timber.\""
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"Under the road traffic regulations, vehicles may drive at most 50 km/h in built-up areas.\""
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"We assume that the water pipes in the old building are made of copper.\""
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"We do not build a basement.\" sets the construction. \"The basement is not the subject of this offer.\" delimits the document."
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"does not belong to\", \"is not part of\", \"is not the subject of\", \"does not cover\", \"does not deal with\", \"is excluded\". The block names the subject that it delimits against."
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"does not belong to\", \"is not part of\", \"is not the subject of\", \"does not cover\", \"is excluded\""
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"must\" and \"may\" show a decision when the text itself sets something. If the sentence renders what a law, a standard, a contract or another source allows or requires, it fits a claim. \"In built-up areas, vehicles may drive at most 50 km/h.\" renders the road traffic regulations in a driving school script."
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"recommended\" or \"assumption\" can be the subject of the sentence. \"The data sheet gives 5 °C only as the lower limit and not as the recommended working temperature.\" is a claim about the data sheet. In \"The acknowledgement of receipt from the bank is no acceptance of the loan application.\" the word \"acceptance\" names a step and no status."
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"recommends\", \"proposes\" and \"should\" show that nothing has been set yet. Such a sentence is no decision."
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"recommends\", \"proposes\", \"should\", with the person or body that proposes"
+msgstr ""
+
+#: src/understander/config.py
+msgid "\"recommends\", \"proposes\", \"should\". Who proposes stands in the sentence. \"Could\" describes a possibility and is no proposal on its own."
+msgstr ""
+
+#: src/understander/i18n.py
+#, python-format
+msgid "%(prog)s: error: %(message)s\n"
+msgstr ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "'{field}' and '{other}' both connect {source} and {target}. understander.yml excludes this combination."
+msgstr ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "'{field}' and '{other}' must not both connect the same source and target."
+msgstr ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "'{field}' applies in both directions and is written in only one of the two documents."
+msgstr ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "'{field}' applies in both directions."
+msgstr ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "'{field}' between {source} and {target} is written in both documents. The relationship applies in both directions and is written in only one of the two documents."
+msgstr ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "'{field}' connects parts: write it as an inline field in a block with a block ID. Its target is a part, linked with #^ and a block ID or with # and a heading."
+msgstr ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "'{field}' from {source} to {target} connects {source_type} and {target_type}. '{field}' is allowed only between documents of the same type."
+msgstr ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "'{field}' from {source} to {target} is not allowed. From {kind}, '{field}' may point to: {targets}."
+msgstr ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "'{field}' from {source} to {target} is not allowed. understander.yml allows no reference with '{field}' from {kind}."
+msgstr ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "'{field}' from {source} to {target} is part of a cycle: '{field}' leads from {target} back to {source}."
+msgstr ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "'{field}' is allowed only between documents of the same type."
+msgstr ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "'{field}' points to itself."
+msgstr ""
+
+#: src/understander/graph.py
+#, python-brace-format
+msgid "'{field}' points to the part [[{link}]]. The target of '{field}' is a whole document, linked without #."
+msgstr ""
+
+#: src/understander/graph.py
+#, python-brace-format
+msgid "'{field}' points to the whole document [[{link}]]. The target of '{field}' is a part, linked with #^ and a block ID or with # and a heading."
+msgstr ""
+
+#: src/understander/graph.py
+#, python-brace-format
+msgid "'{field}' stands in the front matter and so starts at the whole document. '{field}' connects parts: write it as an inline field in a block with a block ID."
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "'{key}' is no key of a document type, block type or relation in understander.yml, no label of a document type or block type, no field name of a relation and no reserved key. For a document, run `understander about ID`."
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "'{topic}' is no topic of `status`. The topics are: {topics}."
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "'{value}' is neither the key nor the field name of a relation in {file}. The relations: `understander explain --relations`"
+msgstr ""
+
+#: src/understander/cli/options.py
+#, python-brace-format
+msgid "'{value}' is not a whole number of 0 or more"
+msgstr ""
+
+#: src/understander/cli/options.py
+#, python-brace-format
+msgid "'{value}' is not a whole number of 1 or more"
+msgstr ""
+
+#: src/understander/views.py
+#, python-brace-format
+msgid "(cut off at depth {n})"
+msgstr ""
+
+#: src/understander/cli/commands/documents.py
+#: src/understander/cli/commands/stats.py
+msgid "(none)"
+msgstr ""
+
+#: src/understander/views.py
+#, python-brace-format
+msgid "(replaced by {documents})"
+msgstr ""
+
+#: src/understander/views.py
+msgid "(see above)"
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "--config names a file {file}, such as docs/{file}."
+msgstr ""
+
+#: src/understander/core.py
+msgid "--depth applies only to the views with ID, --why and --what-if."
+msgstr ""
+
+#: src/understander/core.py
+msgid "--namespace and --type apply only to the view without ID."
+msgstr ""
+
+#: src/understander/core.py
+msgid "--relation applies only to the view with ID."
+msgstr ""
+
+#: src/understander/core.py
+msgid "--with-bindings applies only to --what-if."
+msgstr ""
+
+#: src/understander/core.py
+msgid "A blank line stands between two blocks, and before and after a block ID on a line of its own. Then Obsidian, GitHub, VS Code and understander draw the same boundaries between blocks. A table directly below a paragraph belongs to the paragraph, and Obsidian does not show it as a table."
+msgstr ""
+
+#: src/understander/core.py
+msgid "A block is a paragraph, a list item, a table, a quote or a code fence. Each list item is a block of its own. A blank line ends a block. A list and a heading are blocks when a block ID names them. The source of a relationship is a document or a block with an ID, the target a document, a section or a block with an ID."
+msgstr ""
+
+#: src/understander/config.py
+msgid "A block type states how the writer means a block. A block is, for example, a paragraph, a list item or a table. The sentence \"The meeting takes place on Mondays.\" can be a decision that has been made, a proposal that has not been decided yet, or an assumption that is taken as valid without evidence. The wording does not show which of these is meant, so the writer puts a block ID at the end of the block, for a table on a line of its own after it."
+msgstr ""
+
+#: src/understander/config.py
+msgid "A claim is not worded as a question and does not have the block type `question`."
+msgstr ""
+
+#: src/understander/config.py
+msgid "A claim stands in one's own words, a quote word for word. A short partial quote in quotation marks stays part of the claim."
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+#, python-brace-format
+msgid "A conflict counts as resolved here only by a solution, because {file} has no relation {key}."
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+#, python-brace-format
+msgid "A conflict counts as resolved here only by replacement, because {file} has no relation {key}."
+msgstr ""
+
+#: src/understander/config.py
+msgid "A decision that has been made."
+msgstr ""
+
+#: src/understander/config.py
+msgid "A decision that someone recommends and that has not been made yet."
+msgstr ""
+
+#: src/understander/config.py
+msgid "A definition sets something too. The writer chooses the block type that matches the purpose of the sentence most closely."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "A document type groups documents of the same kind, such as logs, instructions or requirements. The same required metadata and rules apply to them. understander reads only the files in the folders under path and their subfolders. It recognizes the type by the folder or by type: in the front matter, which names the key of the type and takes precedence over the folder. If the type has a prefix, the id begins with this prefix and a hyphen, for an id with / the part after the last /."
+msgstr ""
+
+#: src/understander/core.py
+msgid "A key cannot be combined with --types, --relations, --registry or --syntax."
+msgstr ""
+
+#: src/understander/commands.py
+msgid "A line # param: has no name."
+msgstr ""
+
+#: src/understander/core.py
+msgid "A link without a field name is a mention. Rules, `why`, `what-if` and `path` do not evaluate it, `about` lists it apart from the relationships. A mention without a matching target gives no finding."
+msgstr ""
+
+#: src/understander/core.py
+msgid "A list or a single text, a `#` at the start is dropped. A tag contains no white space, does not consist of digits only and contains, of the ASCII characters, only letters, digits, `_`, `-` and `/` for nested tags. Umlauts and other characters outside ASCII are allowed. Any other entry gives `E-TAG-FORMAT`, the same tag twice in a document gives `E-TAG-DUPLICATE`, also in other upper and lower case. If the section Tags lists values, each tag must be one of them, otherwise it gives `E-TAG-UNKNOWN`."
+msgstr ""
+
+#: src/understander/config.py
+msgid "A matter that explicitly does not belong to a named subject. The subject can be a document, a process, a project or a service."
+msgstr ""
+
+#: src/understander/config.py
+msgid "A passage taken word for word from a source."
+msgstr ""
+
+#: src/understander/config.py
+msgid "A proposal becomes a decision only through a resolution. The resolution is a statement of its own."
+msgstr ""
+
+#: src/understander/config.py
+msgid "A question that the text asks, open or answered."
+msgstr ""
+
+#: src/understander/config.py
+msgid "A rationale can claim a fact. \"Reason for the community hall: It is the only room in the village with space for 120 guests.\" The writer chooses `rationale` or `claim`."
+msgstr ""
+
+#: src/understander/config.py
+msgid "A reason for or against a statement. This includes the reason for a decision, a proposal or a claim, a purpose and an objection."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "A relation is a kind of relationship. A document states it with the field name: in the front matter for the whole document, or as an inline field in a block with an ID."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+#, python-brace-format
+msgid "A relation is a kind of relationship. A document states it with the field name: in the front matter for the whole document, such as {front}, or as an inline field in a block with an ID, such as {inline}."
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "A relation that applies in both directions, that is `{key}` and each relation with `both_directions: true`, applies to both documents with a relationship in one of them. If it has `write_once: true`, the relationship stands in only one of the two documents, the same relationship in both gives `E-REL-TWICE`."
+msgstr ""
+
+#: src/understander/rules.py
+msgid "A relation that is not listed here has no rules."
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "A relationship of a block stands as an inline field in a block with an ID: in the text in round brackets `({field}:: [[{target}]])`, with several targets in square brackets `[{field}:: [[{target} A]], [[{target} B]]]` or as a line of its own in the block `{field}:: [[{target}]]`. The source is the smallest block with an ID in which the field stands. A field name starts with a letter and contains letters, digits, spaces, hyphens and underscores. An inline field of a relation in no block with an ID gives `E-FIELD-NO-BLOCK`, an inline field of a relation without a link `E-FIELD-NO-LINK`, an unknown field name with a link `E-FIELD-UNKNOWN`."
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "A relationship of the whole document stands in the front matter: the field name of a relation with a link, such as `{field}: \"[[{target}]]\"`, or with a list in which each line reads `- \"[[{target}]]\"`. In the front matter a wikilink stands in quotation marks, without them it gives `E-FIELD-NO-LINK`, and so does the field name without a link. The document uses the field name from the table of relations, upper and lower case do not count. Any other key with a link gives `E-FIELD-UNKNOWN`."
+msgstr ""
+
+#: src/understander/config.py
+msgid "A sentence with a question mark or a sentence that says explicitly that something is open, such as \"It is open whether …\" or \"It has not yet been decided …\". A block contains one question, because each question is answered on its own. Whether a question is open or answered stands in the wording, such as \"It is open …\" or \"Initial question, settled on 3 May: …\". An answer does not change the block type. A postponed question stays open. The sentence that postpones it is a decision and stands in a block of its own."
+msgstr ""
+
+#: src/understander/config.py
+msgid "A statement about how something is, was or behaves. The subject can be anything: a material, a historical event, the behaviour of people, a technical system. If the sentence names a source, such as \"according to the expert report\", the naming stays in the block. In the graph it is no evidence yet. A claim without evidence stays a claim. If a sentence renders what a law, a standard, a contract or another source allows or requires, it is a claim about this source, also with \"may\" or \"must\". An observation is a claim with evidence of its own."
+msgstr ""
+
+#: src/understander/config.py
+msgid "A statement that another text can rely on."
+msgstr ""
+
+#: src/understander/config.py
+msgid "A statement that is taken as valid without evidence."
+msgstr ""
+
+#: src/understander/config.py
+msgid "A statement that needs evidence."
+msgstr ""
+
+#: src/understander/config.py
+msgid "A statement with which the text itself sets what applies, what is done or what something is to be like. Who decided and when may stand in the block. A postponement is a decision too: \"The decision on the conservatory is postponed until spring.\" So is a task, that is the decision that something is done: \"The construction drawing is to be updated by Friday.\" A team that tracks tasks on their own sets up a block type of its own for them."
+msgstr ""
+
+#: src/understander/cli/parser.py
+msgid "A team adds commands as SPARQL files under .understander/commands/."
+msgstr ""
+
+#: src/understander/config.py
+msgid "A word under \"fits\" or \"contradicts\" shows the block type only if it expresses what the block itself is. The same words can also describe the content of the sentence."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Abbreviation"
+msgstr ""
+
+#: src/understander/cli/commands/path.py src/understander/cli/commands/tree.py
+msgid "All relationships:"
+msgstr ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "Allowed references: the source may refer to the target with '{field}'."
+msgstr ""
+
+#: src/understander/extract.py
+msgid "An entry under tags has no value."
+msgstr ""
+
+#: src/understander/extract.py
+msgid "An entry under tags is a list."
+msgstr ""
+
+#: src/understander/extract.py
+msgid "An entry under tags is a mapping of keys to values."
+msgstr ""
+
+#: src/understander/extract.py
+msgid "An entry under tags is empty."
+msgstr ""
+
+#: src/understander/commands.py
+msgid "Answer domain questions"
+msgstr ""
+
+#: src/understander/commands.py
+msgid "Answers from the meaning of the reserved relations. `understander explain --relations` shows which of them the project uses."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "As an inline field"
+msgstr ""
+
+#: src/understander/config.py
+msgid "Assumption"
+msgstr ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "At most {max} is allowed for {combination}."
+msgid_plural "At most {max} are allowed for {combination}."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "At most {max} is allowed."
+msgid_plural "At most {max} are allowed."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "At most {max} relationship '{field}' points to the same target for {combination}."
+msgid_plural "At most {max} relationships '{field}' point to the same target for {combination}."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "At most {max} relationship '{field}' points to the same target."
+msgid_plural "At most {max} relationships '{field}' point to the same target."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "At most {max} relationship '{field}' starts at the same source for {combination}."
+msgid_plural "At most {max} relationships '{field}' start at the same source for {combination}."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "At most {max} relationship '{field}' starts at the same source."
+msgid_plural "At most {max} relationships '{field}' start at the same source."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/understander/core.py
+msgid "Between the fences of a code fence, understander reads no headings, block IDs, links and inline fields, in a code span in backticks no links and inline fields. An example in backticks thus gives no relationship. In a heading, understander reads no links and inline fields. An inline field there with the field name of a relation or with a link gives `E-FIELD-IN-HEADING`."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "Block type '{key}'"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Block types"
+msgstr ""
+
+#: src/understander/cli/commands/stats.py
+msgid "Blocks by block type"
+msgstr ""
+
+#: src/understander/cli/parser.py
+msgid "COMMAND"
+msgstr ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "Chains of '{field}' do not lead back to their start. A chain continues only at the document or block that the previous reference points to."
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+#, python-brace-format
+msgid "Chains of '{field}' that lead back to where they start."
+msgstr ""
+
+#: src/understander/cli/commands/read.py
+msgid "Check the documents with: `understander check`"
+msgstr ""
+
+#: src/understander/config.py
+msgid "Claim"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Commands of the team"
+msgstr ""
+
+#: src/understander/cli/parser.py
+msgid "Commands of the team from .understander/commands/"
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+msgid "Conflicts"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Contradicts"
+msgstr ""
+
+#: src/understander/cli/commands/stats.py
+msgid "Count the documents by document type, namespace, owner and tag, the blocks by block type and the relationships by relation. With --tag only the documents with the tag, their blocks and the relationships between them."
+msgstr ""
+
+#: src/understander/cli/commands/create_folders.py
+msgid "Create the folder from path of each document type in understander.yml that is missing, and name each folder created."
+msgstr ""
+
+#: src/understander/cli/commands/join.py
+msgid "Create understander.yml as a scaffold with comments and examples if it is missing."
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+msgid "Cycles"
+msgstr ""
+
+#: src/understander/config.py
+msgid "Decision"
+msgstr ""
+
+#: src/understander/config.py
+msgid "Definition"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Description"
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "Document type '{key}'"
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "Document type '{key}': The block type '{key}' has the same key. Rename one of them, so that queries and rules can tell documents from blocks."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Document types"
+msgstr ""
+
+#: src/understander/cli/commands/stats.py
+msgid "Documents by namespace"
+msgstr ""
+
+#: src/understander/cli/commands/stats.py
+msgid "Documents by owner"
+msgstr ""
+
+#: src/understander/cli/commands/stats.py
+msgid "Documents by tag"
+msgstr ""
+
+#: src/understander/cli/commands/stats.py
+msgid "Documents by type"
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+#, python-brace-format
+msgid "Documents that another document refers to with '{field}', with these successors."
+msgstr ""
+
+#: src/understander/cli/commands/visualize.py
+msgid "Draw all documents with their relationships, the neighbourhood of a document like `about`, or with --why and --what-if the origin or impact of a document, section or block, as Mermaid, Mermaid in Markdown or DOT."
+msgstr ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "Each document of the type {types} needs at least one relationship '{field}' for {combination}. It can stand in the front matter or in one of its blocks."
+msgid_plural "Each document of these types needs at least one relationship '{field}' for {combination}: {types}. It can stand in the front matter or in one of its blocks."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "Each document of the type {types} needs at least one relationship '{field}'. It can stand in the front matter or in one of its blocks."
+msgid_plural "Each document of these types needs at least one relationship '{field}': {types}. It can stand in the front matter or in one of its blocks."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/understander/commands.py
+msgid "Each relationship as it stands in the documents. What it means is up to the reader."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Examples"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Explain the current understander.yml with the team commands: each section with a paragraph and a table, the rules as sentences, the reserved block types and relations that the project does not use and the syntax that understander reads. With KEY only the document type, block type or relation with this key, a document type or block type also by its label, a relation also by its field name."
+msgstr ""
+
+#: src/understander/cli/commands/ask.py
+#: src/understander/cli/commands/visualize.py src/understander/core.py
+msgid "FILE"
+msgstr ""
+
+#: src/understander/cli/commands/path.py
+msgid "FROM"
+msgstr ""
+
+#: src/understander/commands.py
+msgid "Find and count documents"
+msgstr ""
+
+#: src/understander/cli/commands/documents.py
+msgid "Find the documents with the word in their ID, title or text after the front matter, as a whole word and regardless of upper and lower case. Each line with the word follows with its number."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Fits"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+#, python-brace-format
+msgid "Folder shared with: {others}. A document there names its type with type: in the front matter."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "For a block of this type, the rows of the document type that it stands in also apply. `explain` shows them with the key of the document type."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+#, python-brace-format
+msgid "For a block of this type, the rows of the document type that it stands in also apply. `explain` shows them with the key of the document type: {keys}."
+msgstr ""
+
+#: src/understander/core.py
+msgid "From the second level on, an entry is affected if the entry above it changes."
+msgstr ""
+
+#: src/understander/cli/parser.py
+#, python-brace-format
+msgid "Help on a command: `{prog} {command} --help`"
+msgstr ""
+
+#: src/understander/cli/commands/about.py src/understander/cli/commands/tree.py
+#: src/understander/cli/commands/visualize.py src/understander/core.py
+msgid "ID"
+msgstr ""
+
+#: src/understander/cli/options.py
+msgid "ID of a document as `understander list` shows it, or the name of its file as in a link"
+msgstr ""
+
+#: src/understander/cli/options.py
+msgid "ID of a document as `understander list` shows it, or the name of its file as in a link; for a section or block # and its ID after it, for a block also #^ as in a link"
+msgstr ""
+
+#: src/understander/core.py
+msgid "Identifier of the document. The part before the last `/` is the namespace. If the document type has a prefix, the `id` starts with the prefix and a hyphen, for an `id` with `/` the part after the last `/`, otherwise it gives `E-ID-PREFIX`. Without `id`, the identifier is the path of the file. Two files with the same identifier give `E-ID-DUPLICATE`. If the section Namespaces lists values, the namespace must be one of them, otherwise it gives `E-NAMESPACE-UNKNOWN`."
+msgstr ""
+
+#: src/understander/config.py
+msgid "If a block renders wording from elsewhere, it is a quote at this place, even if the quoted text is a decision or a definition. The block type of the original belongs to the place in the source."
+msgstr ""
+
+#: src/understander/config.py
+msgid "If the sentence is marked as an assumption, it is no claim. \"Probably\" expresses uncertainty and fits both block types. The writer chooses."
+msgstr ""
+
+#: src/understander/rules.py
+msgid "If the source or the target names only a document type or any document, the row applies to the document and to every section and block with an ID in it. If the source or the target names a block type, the row applies only to blocks of this type. The sentences below a table can restrict its rows. For a relation without a table, any source may point to any target unless its sentences say otherwise. For a reserved relation, understander sets whether it applies in both directions and whether it connects only parts or only a document as target. All other rules are in understander.yml."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "In the front matter"
+msgstr ""
+
+#: src/understander/extract.py
+msgid "In the front matter a wikilink stands in quotation marks, such as `\"[[target]]\"`, several as a list with one link per line."
+msgstr ""
+
+#: src/understander/cli/application.py
+msgid "Interrupted."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+#, python-brace-format
+msgid "It begins with the abbreviation of the block type and a hyphen, such as `^{abbreviation}-1`."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "It begins with the abbreviation of the block type and a hyphen."
+msgstr ""
+
+#: src/understander/commands.py
+#, python-brace-format
+msgid "It cannot be read: {error}"
+msgstr ""
+
+#: src/understander/commands.py
+#, python-brace-format
+msgid "It leads to {path}, outside the project folder."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "KEY"
+msgstr ""
+
+#: src/understander/core.py
+msgid "Key of a document type from the section Document types. Without `type`, the document type of the folder applies. If several document types share a folder, a document there needs `type`, otherwise it gives `E-TYPE-AMBIGUOUS`. An unknown type gives `E-TYPE-UNKNOWN`."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Level"
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "Line {line}: YAML does not read the key {key} as text. Put the key in quotes."
+msgstr ""
+
+#: src/understander/graph.py
+#, python-brace-format
+msgid "Link target [[{link}]]: {reason}"
+msgstr ""
+
+#: src/understander/cli/commands/documents.py
+msgid "List each tag of a document with the number of its documents, sorted by tag, and the number of documents without tag."
+msgstr ""
+
+#: src/understander/cli/commands/documents.py
+msgid "List the documents with ID, document type, title and owner, sorted by ID."
+msgstr ""
+
+#: src/understander/cli/commands/check.py
+msgid "List the errors in the documents: entries that understander cannot read and violations of the rules from understander.yml, together with the warnings that are switched on. Ends with exit code 1 if there are findings. `status` shows conflicts, replaced documents and cycles."
+msgstr ""
+
+#: src/understander/cli/commands/path.py
+msgid "List the paths between two documents, sections or blocks over the references of all relations. First `path` looks for the paths on which a change to FROM reaches TO, as with `what-if`. Without one, `path` looks for the paths on which FROM goes back to TO, as with `why`. Each reference stands as it is written in the document, the shortest paths first. A path does not switch between a document and its sections and blocks, because a reference in the front matter starts at the document and a reference in the text at the smallest block with an ID that contains it. Without a path, `path` names a call of `about`, because `about` also follows the relationships of sections and blocks."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+#, python-brace-format
+msgid "Listed here are the relations whose table has a row for {label}, and the relations without a table."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Meaning"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Meaning from understander"
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "Message of the SPARQL parser: {error}"
+msgstr ""
+
+#: src/understander/config.py
+msgid "Minutes set: \"The move takes place on 1 March.\" A moving plan renders this sentence word for word as a block of its own and points with `quotes` to the place in the minutes. In the minutes the sentence is a decision, in the moving plan a quote."
+msgstr ""
+
+#: src/understander/core.py
+msgid "Name a document with its ID or with the name of its file without .md, as in a link."
+msgstr ""
+
+#: src/understander/core.py
+msgid "Name the document with this title like this:"
+msgid_plural "Name the documents with this title like this:"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Namespaces"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Neighbours"
+msgstr ""
+
+#: src/understander/cli/commands/join.py
+#, python-brace-format
+msgid "Next: adapt {file} to the documents, check it with `understander explain`, create the folders with `understander create-folders` and read the documents with `understander read`."
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+#, python-brace-format
+msgid "No conflict counts as resolved here, because {file} has neither the relation {solves} nor {replaces}."
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "No document has the ID or the name '{name}'."
+msgstr ""
+
+#: src/understander/cli/commands/read.py
+#, python-brace-format
+msgid "No documents found. No document type has an entry under paths in {file}."
+msgstr ""
+
+#: src/understander/cli/commands/read.py
+#, python-brace-format
+msgid "No documents found. No document type in {file} has the key path."
+msgstr ""
+
+#: src/understander/cli/commands/read.py
+#, python-brace-format
+msgid "No documents found. understander reads the .md files in the folders under path in {file}: {paths}"
+msgstr ""
+
+#: src/understander/cli/commands/read.py
+#, python-brace-format
+msgid "No documents found. understander reads the .md files in the folders under paths in {file}: {paths}"
+msgstr ""
+
+#: src/understander/cli/commands/check.py
+msgid "No findings."
+msgstr ""
+
+#: src/understander/cli/commands/about.py src/understander/cli/commands/ask.py
+#: src/understander/cli/commands/documents.py
+#: src/understander/cli/commands/path.py
+#: src/understander/cli/commands/status.py
+msgid "No results."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "No rules."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+#, python-brace-format
+msgid "No table has a row of its own for {label}."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Not set, so understander does not check these values."
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "Nothing refers to the block with {fields}."
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "Nothing refers to the document with {fields}."
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "Nothing refers to the section with {fields}."
+msgstr ""
+
+#: src/understander/config.py
+msgid "Out of scope"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Owners"
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+#, python-brace-format
+msgid "Pairs of documents that '{field}' connects, with their state."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Path"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Prefix"
+msgstr ""
+
+#: src/understander/config.py
+msgid "Proposal"
+msgstr ""
+
+#: src/understander/cli/commands/ask.py
+msgid "QUERY"
+msgstr ""
+
+#: src/understander/config.py
+msgid "Question"
+msgstr ""
+
+#: src/understander/config.py
+msgid "Quotation marks make a block a quote only if it contains nothing but wording from elsewhere. A short partial quote in a sentence in one's own words contradicts no block type. \"The basic rule is subject to the proviso 'unless information to the contrary is available'.\" is a claim."
+msgstr ""
+
+#. Translators: label of the reserved block type for a passage taken from a
+#. source
+#: src/understander/config.py
+msgid "Quote"
+msgstr ""
+
+#: src/understander/cli/commands/about.py
+#: src/understander/cli/commands/visualize.py
+msgid "RELATION"
+msgstr ""
+
+#: src/understander/config.py
+msgid "Rationale"
+msgstr ""
+
+#: src/understander/cli/commands/read.py
+msgid "Read all documents and save the state that the other commands answer from. Run it after each change to the documents or to understander.yml."
+msgstr ""
+
+#: src/understander/commands.py
+msgid "Read and check documents"
+msgstr ""
+
+#: src/understander/cli/parser.py
+msgid "Reads a team's Markdown documents, checks rules and answers questions."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "Relation '{key}'"
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "Relation '{key}': incompatible names the unknown relation '{other}'."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Relations"
+msgstr ""
+
+#: src/understander/cli/commands/stats.py
+msgid "Relationships by relation"
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+msgid "Replaced documents"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Required"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Required relations"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Reserved block types that the project does not use"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Reserved relations that the project does not use"
+msgstr ""
+
+#: src/understander/core.py
+msgid "Responsibility for the document. If the section Owners lists values, the value must be one of them, otherwise it gives `E-OWNER-UNKNOWN`."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Rules"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Rules and commands of the team can refer to a block type. For a reserved block type, understander sets the key and the meaning, the same in every project, so that agents and queries find it under the same key in every project. The column description then shows the meaning from understander. The project chooses the abbreviation and can change the label from understander; otherwise understander handles it like any other block type."
+msgstr ""
+
+#: src/understander/cli/commands/ask.py
+msgid "Run a SPARQL query on the state of the last `read`. The prefixes u:, o: and rdfs: are declared, and BASE is iri.base from understander.yml, so <TEAM/ID> names the document with that id."
+msgstr ""
+
+#: src/understander/cli/options.py
+msgid "SECONDS"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "SPARQL queries under .understander/commands/ that understander offers as commands."
+msgstr ""
+
+#: src/understander/mcp.py
+msgid "Serve the commands of understander as tools of an MCP server over stdio."
+msgstr ""
+
+#: src/understander/commands.py
+msgid "Set up the project"
+msgstr ""
+
+#: src/understander/config.py
+msgid "Sets what a term means in the project."
+msgstr ""
+
+#: src/understander/cli/commands/about.py
+msgid "Show a document, section or block with its details and all relationships in both directions. Each line is a relationship as it stands in a document. With --depth, each direction follows the relationships over several steps, for each document also those of its sections and blocks, for a section or block only its own. A link without a field name is a mention and appears under \"mentions\" or \"mentioned in\". For a single section or block, `about` also shows its heading or its block type and text. With * at the end, each document whose ID starts with the text before it."
+msgstr ""
+
+#: src/understander/commands.py
+msgid "Show connections"
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+msgid "Show the conflicts, replaced documents and cycles that follow from the reserved relations. Without --show a summary with numbers, with --show the documents of each topic. `check` shows the errors in the documents."
+msgstr ""
+
+#: src/understander/cli/commands/tree.py
+#, python-brace-format
+msgid "Show what a document, section or block goes back to. `why` follows only the reserved relations {relations}, because understander evaluates the meaning of these alone. The meaning of a relation that is not reserved is a text for the reader. `understander explain --relations` shows the field name and meaning of each relation of the project. A reference that is missing in the documents is missing in the answer. `understander about` shows all relationships."
+msgstr ""
+
+#: src/understander/cli/commands/tree.py
+#, python-brace-format
+msgid "Show what is affected when a document, section or block changes. `what-if` follows only the reserved relations {relations}, because understander evaluates the meaning of these alone. The meaning of a relation that is not reserved is a text for the reader. The first level is affected directly, each further level only if the entry above it changes. `understander explain --relations` shows the field name and meaning of each relation of the project. A reference that is missing in the documents is missing in the answer. `understander about` shows all relationships."
+msgstr ""
+
+#: src/understander/graph.py
+#, python-brace-format
+msgid "Similar name: {names}"
+msgid_plural "Similar names: {names}"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/understander/config.py
+msgid "Statement"
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+msgid "Summary"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Syntax"
+msgstr ""
+
+#: src/understander/cli/commands/path.py
+msgid "TO"
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+msgid "TOPIC"
+msgstr ""
+
+#: src/understander/cli/commands/visualize.py src/understander/cli/options.py
+#: src/understander/core.py
+msgid "TYPE"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Tags"
+msgstr ""
+
+#: src/understander/mcp.py
+#, python-brace-format
+msgid "The argument {name} of {tool} must be a list of texts."
+msgstr ""
+
+#: src/understander/mcp.py
+#, python-brace-format
+msgid "The argument {name} of {tool} must be a text."
+msgstr ""
+
+#: src/understander/mcp.py
+#, python-brace-format
+msgid "The argument {name} of {tool} must be a whole number of {minimum} or more."
+msgstr ""
+
+#: src/understander/tools.py
+#, python-brace-format
+msgid "The argument {name} of {tool} must be one of: {values}."
+msgstr ""
+
+#: src/understander/mcp.py
+#, python-brace-format
+msgid "The argument {name} of {tool} must be true or false."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The block ID ^{block_id} is at the end of a line that is followed by more text of the same block without a blank line, and names no block. An ID stands after its block, at the end of its last line or in its own line with a blank line after it."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The block ID ^{block_id} is at the start of the text and names no block. An ID stands after its block, at the end of its last line or in its own line with a blank line after it."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The block ID ^{block_id} is directly before a line of text and names no block. An ID stands after its block, at the end of its last line or in its own line with a blank line after it."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The block ID ^{block_id} names no block because the block gets the ID ^{existing} further down. A block carries exactly one ID, the last one."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The block ID ^{block_id} names no block because the front matter gets the ID ^{existing} further down. The front matter carries exactly one ID, the last one."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The block ID ^{block_id} names no block because the table has the ID ^{existing} further down. A table carries exactly one ID, the last one in it or after it."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "The block ID ^{block_id} names no block type. It starts with the abbreviation of a block type and a hyphen. Declared are: {known}."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "The block ID ^{block_id} starts with '{abbreviation}'. This abbreviation is not declared in the configuration. Declared are: {known}."
+msgstr ""
+
+#: src/understander/core.py
+msgid "The block ID starts with the abbreviation of a block type from the table of block types and a hyphen, followed by at least one character. That is how understander knows the block type. Upper and lower case of the abbreviation do not count. Any other block ID gives `E-BLOCK-TYPE`, and the block has no block type. Two equal block IDs in a document give `E-FRAGMENT-DUPLICATE`, also in other upper and lower case."
+msgstr ""
+
+#: src/understander/config.py
+msgid "The block contains only the wording taken over, in quotation marks or as a block quote. Omissions are marked with \"[…]\". An introduction such as \"The study writes on page 25:\" or a comment is a statement of its own in one's own words and stands in a block of its own. A short partial quote in a sentence in one's own words does not make the block a quote. The block has the block type of its own statement."
+msgstr ""
+
+#: src/understander/config.py
+msgid "The block names what it refers to and the reason. Forms: \"Reason for X: …\", \"Purpose of X: …\", \"Objection to X: …\". A clause with \"because\", \"so that\" or \"in order to\" in another sentence is a rationale too. It gets a block type of its own only when the sentence is split."
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "The block refers to nothing with {fields}."
+msgstr ""
+
+#: src/understander/config.py
+msgid "The block type fits any statement. The writer chooses it when no other block type fits or when they decide on none of them. It does not apply to a question, a proposal or a sentence that lists something as open."
+msgstr ""
+
+#: src/understander/config.py
+msgid "The block type of a block does not contradict its wording. Each reserved block type fits certain forms of wording and contradicts others. A block type that the wording contradicts does not fit, even if the content would allow another reading. A question is no claim, and a claim does not stand as a question. If several block types fit a sentence, the writer chooses."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The document has no {key} in the front matter. It is required for {type}."
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "The document refers to nothing with {fields}."
+msgstr ""
+
+#: src/understander/agents.py
+#, python-brace-format
+msgid "The document type '{key}' has no description."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+#, python-brace-format
+msgid "The document type '{key}' has the key of the reserved block type '{key}'. Rename the document type before you use the block type, such as to {key}-record."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+#, python-brace-format
+msgid "The document types {types} share the folder {folder}. A document there names its type with type: in the front matter."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The entry {value} under tags is not a text."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The field '{field}' contains [[{target}]] without quotation marks, and YAML reads it as a list in a list. In the front matter a wikilink stands in quotation marks, such as `\"[[{target}]]\"`."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The field '{field}' has no link."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The field '{field}' is not a relation in {file}. The link is ignored."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The file has {size} bytes. understander reads files up to {limit} bytes. max_file_size_mib in understander.yml sets another limit."
+msgstr ""
+
+#: src/understander/commands.py
+msgid "The file is not saved as UTF-8."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The file is not saved as UTF-8. The first invalid byte is in line {line}."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The file lies in the folder {folder} of several document types. type: in the front matter names the type, {options}."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The fragment #{fragment} already occurs in line {line}."
+msgstr ""
+
+#: src/understander/extract.py
+msgid "The front matter is nested too deeply."
+msgstr ""
+
+#: src/understander/extract.py
+msgid "The front matter is not a mapping of keys to values."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The front matter is not valid YAML in line {line}: {problem}."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The front matter is not valid YAML: {problem}."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The id {id} does not start with '{prefix}-' after the last /. {prefix} is the prefix of {type}."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The identifier {id} also belongs to {file}."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The inline field '{field}' is in a block without a block ID. A relationship of the whole document belongs in the front matter, a relationship of a part in a block with a block ID."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The inline field '{field}' is in a heading. understander reads no fields in headings. A relationship of the whole document belongs in the front matter, a relationship of a part in a block with a block ID below the heading, such as a paragraph or a list item."
+msgstr ""
+
+#: src/understander/commands.py
+msgid "The line # description: is missing."
+msgstr ""
+
+#: src/understander/graph.py
+#, python-brace-format
+msgid "The link points to ^{block_id}, which stands right after the front matter and names the whole document. An ID stands after its block, at the end of its last line or in its own line with a blank line after it."
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "The name '{name}' matches {count} documents:"
+msgstr ""
+
+#: src/understander/commands.py
+msgid "The name of a command consists of lowercase letters a to z, digits and hyphens and starts with a letter."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The namespace '{value}' of the id is not under namespaces in understander.yml. Allowed are: {allowed}."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The owner '{value}' is not under owners in understander.yml. Allowed are: {allowed}."
+msgstr ""
+
+#: src/understander/commands.py
+#, python-brace-format
+msgid "The parameter name {name} is no valid name of a SPARQL variable, such as id."
+msgstr ""
+
+#: src/understander/commands.py
+#, python-brace-format
+msgid "The parameter {name} has more than one line # param:."
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "The query contains an error at or before line {line}, column {column}."
+msgstr ""
+
+#: src/understander/core.py
+msgid "The query contains an error."
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "The query did not finish within {n} second. Simplify it or set another limit with --timeout."
+msgid_plural "The query did not finish within {n} seconds. Simplify it or set another limit with --timeout."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/understander/cli/commands/ask.py
+#, python-brace-format
+msgid "The query file {file} does not exist."
+msgstr ""
+
+#: src/understander/cli/commands/ask.py
+#, python-brace-format
+msgid "The query file {file} is not saved as UTF-8."
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "The query in {file} contains an error at or before line {line}, column {column}."
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "The query in {file} contains an error."
+msgstr ""
+
+#: src/understander/core.py
+msgid "The query is empty."
+msgstr ""
+
+#: src/understander/mcp.py
+#, python-brace-format
+msgid "The query process ended with exit code {code} and without a complete result."
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "The result has more than {n} row. `understander {command}` prints no result. Add LIMIT to the query or set another limit with --max-rows."
+msgid_plural "The result has more than {n} rows. `understander {command}` prints no result. Add LIMIT to the query or set another limit with --max-rows."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "The result has more than {n} triple. `understander {command}` prints no result. Add LIMIT to the query or set another limit with --max-rows."
+msgid_plural "The result has more than {n} triples. `understander {command}` prints no result. Add LIMIT to the query or set another limit with --max-rows."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/understander/cli/commands/ask.py
+#, python-brace-format
+msgid "The result is larger than {n} byte. `understander {command}` prints no result. Query fewer columns or shorter values, add LIMIT to the query if it has too many matches, or set another limit with --max-output-bytes."
+msgid_plural "The result is larger than {n} bytes. `understander {command}` prints no result. Query fewer columns or shorter values, add LIMIT to the query if it has too many matches, or set another limit with --max-output-bytes."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/understander/mcp.py
+#, python-brace-format
+msgid "The result is larger than {n} bytes, the limit of understander-mcp. Query fewer columns or shorter values, or add LIMIT to the query if it has too many matches."
+msgstr ""
+
+#: src/understander/tools.py
+#, python-brace-format
+msgid "The result is larger than {n} bytes, the limit of understander-mcp. `understander {command}` prints it in the project folder with the same arguments and --json."
+msgstr ""
+
+#: src/understander/config.py
+msgid "The same statement can express a decision or a fact. The writer chooses."
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "The section refers to nothing with {fields}."
+msgstr ""
+
+#: src/understander/config.py
+msgid "The sentence \"The family doctor recommends the measurement because the readings in the practice vary.\" holds a proposal and a rationale."
+msgstr ""
+
+#: src/understander/config.py
+msgid "The source and the target contradict each other, and the contradiction is not resolved. The relationship applies in both directions."
+msgstr ""
+
+#: src/understander/config.py
+msgid "The source describes the solution to a problem or the answer to a question stated in the target."
+msgstr ""
+
+#: src/understander/config.py
+msgid "The source exists because the target exists."
+msgstr ""
+
+#: src/understander/config.py
+msgid "The source is an argument against the statement in the target. Both can hold at the same time."
+msgstr ""
+
+#: src/understander/config.py
+msgid "The source is an argument for the statement in the target."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "The source of the relationship is the document or the smallest block with an ID in which the field stands. The target is what the link points to: a document, a section or a block. For a reserved relation, understander sets the key and the meaning, the same in every project, and for some also a rule. The project chooses the field name, the colour in `visualize` and all other rules."
+msgstr ""
+
+#: src/understander/config.py
+msgid "The source received hints or context from the target without depending on it."
+msgstr ""
+
+#: src/understander/config.py
+msgid "The source reproduces a passage from the target word for word."
+msgstr ""
+
+#: src/understander/config.py
+msgid "The source takes the place of the target. The target is replaced from then on."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The tag '{tag}' consists only of digits. A tag needs at least one other character."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The tag '{tag}' contains '{character}'. Of the ASCII characters, a tag contains only letters, digits, _, - and /."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The tag '{tag}' contains whitespace."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The tag '{tag}' is the same tag as '{first}'. Obsidian does not distinguish upper and lower case in tags."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The tag '{tag}' stands twice in the document."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The tag '{value}' is not under tags in understander.yml. Allowed are: {allowed}."
+msgstr ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "The target of '{field}' is a whole document, linked without #."
+msgstr ""
+
+#: src/understander/config.py
+msgid "The target sets binding limits that the source must keep to."
+msgstr ""
+
+#: src/understander/config.py
+msgid "The term stands in the sentence, and the sentence says what it denotes, such as with \"X counts as …\", \"X denotes …\" or \"By X we mean …\". In a glossary the term often stands before the explanation, such as \"**Old building** — residential building built before 1950.\" This is a definition too. Several sentences form one definition if only together they set the meaning. A definition can also describe how a process runs or how an object behaves. \"**Dunning run** — The process with which open invoices are dunned. It starts 14 days after the due date and ends with the payment or with the handover to a debt collection agency.\" is one block."
+msgstr ""
+
+#: src/understander/config.py
+msgid "The text marks the statement as a basis that is to apply without evidence, such as with \"Assumption: …\", \"We assume that …\" or \"For planning, we proceed on the basis of …\". Without such a marking, the sentence fits a claim. If an unproven claim is to count as an assumption, the writer changes the text. The block type alone does not change the status."
+msgstr ""
+
+#: src/understander/mcp.py
+#, python-brace-format
+msgid "The tool response exceeds the limit of {n} bytes."
+msgstr ""
+
+#: src/understander/core.py src/understander/extract.py
+#, python-brace-format
+msgid "The type '{type}' is not a document type in {file}."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The value of {key} is a list. understander reads {key} as text."
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "The value of {key} is a mapping of keys to values. understander reads {key} as text."
+msgstr ""
+
+#: src/understander/core.py
+msgid "The word to find is empty."
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "There are more than {n} paths, `path` shows the first {n}. --depth and --tag narrow the search."
+msgstr ""
+
+#: src/understander/cache.py
+msgid "There is no graph yet. Run `understander read` first."
+msgstr ""
+
+#: src/understander/core.py
+msgid "These commands answer questions in words:"
+msgstr ""
+
+#: src/understander/config.py
+msgid "They set something too. The writer chooses the block type that matches the purpose of the sentence most closely. \"We do not build a basement.\" sets the construction. \"The basement is not the subject of this offer.\" delimits the document."
+msgstr ""
+
+#: src/understander/extract.py
+msgid "This block is ignored."
+msgstr ""
+
+#: src/understander/extract.py
+msgid "This heading forms no section."
+msgstr ""
+
+#: src/understander/core.py
+msgid "Title of the document. Without `title`, the `id` applies, without `id` the first heading of level 1 without a block ID, otherwise the file name without `.md`."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "To use it, add under block_types:"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "To use it, add under relations:"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "To use one, add its key under block_types, with abbreviation. label changes the label from understander."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "To use one, add its key under relations, with field and the rules that the project needs. The column level names what the relation may connect: documents and parts, only parts, or only a document as target. Parts are the sections and the blocks with an ID of a document."
+msgstr ""
+
+#: src/understander/start.py
+#, python-brace-format
+msgid "Under Windows, pyoxigraph needs the Microsoft Visual C++ Redistributable: {url}"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Values that owner may have in the front matter."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Values that tags may have in the front matter."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Values that the part of an id before the last / may have. The column owner names the owner from owners that is responsible for the namespace. For the owner of a document, `check` only tests whether it is listed under owners."
+msgstr ""
+
+#: src/understander/cli/commands/documents.py src/understander/core.py
+msgid "WORD"
+msgstr ""
+
+#: src/understander/core.py
+msgid "Warning: documents changed since the last `read`. This answer uses the last `read`. Run `understander read` to update it."
+msgstr ""
+
+#: src/understander/commands.py
+#, python-brace-format
+msgid "Warning: {file} and {other} give the same command {name}. It is not available."
+msgstr ""
+
+#: src/understander/commands.py
+#, python-brace-format
+msgid "Warning: {file} is not available as a command. {problem}"
+msgstr ""
+
+#: src/understander/commands.py
+#, python-brace-format
+msgid "Warning: {folder} cannot be read: {error}"
+msgstr ""
+
+#: src/understander/commands.py
+#, python-brace-format
+msgid "Warning: {folder} leads outside the project folder. Its commands are skipped."
+msgstr ""
+
+#: src/understander/core.py
+msgid "With --verbose, `ask` shows the message of the SPARQL parser."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Wording"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "Wording and block type"
+msgstr ""
+
+#: src/understander/cli/commands/teach_agents.py
+msgid "Write the skill .agents/skills/understander/SKILL.md and a block in AGENTS.md that help AI agents read the documents with understander."
+msgstr ""
+
+#: src/understander/core.py
+msgid "YAML between two lines `---` at the start of the file. `id`, `type`, `title` and `owner` each have a single value. For them and for `tags`, a key without a value counts as a missing key, such as `id:` from a template. The column required of the document types names the keys that a document needs. If one is missing, this gives `E-METADATA-MISSING`, for `id` `E-ID-MISSING`. Invalid YAML gives `E-FRONT-MATTER`, such as a colon in a value without quotation marks as in `title: Password: show`, and so does a list or a mapping of keys and values as the value of `id`, `type`, `title` or `owner`. The file then stays out of the graph."
+msgstr ""
+
+#: src/understander/commands.py
+msgid "Your own queries"
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "`^{abbreviation}-1` at the end of the last line of a paragraph, list item or quote, after a space. For a table it stands at the end of one of its rows or cells or on a line of its own directly after the table. A whole list and a code fence get their ID on a line of its own after the block, with a blank line before and after. At the end of a heading it makes the heading a block. An ID consists of the letters A to Z and a to z, digits and hyphens. An ID at the end of a line of a paragraph, list item or quote that another line of the same block follows without a blank line gives `E-BLOCK-ID-POSITION`."
+msgstr ""
+
+#: src/understander/cli/commands/path.py
+#, python-brace-format
+msgid "`about` also follows the relationships of sections and blocks and shows {reached} with depth {n}:"
+msgstr ""
+
+#: src/understander/core.py
+msgid "`id`"
+msgstr ""
+
+#: src/understander/core.py
+msgid "`owner`"
+msgstr ""
+
+#: src/understander/reports.py
+#, python-brace-format
+msgid "`search` finds whole words. `understander search \"{word}*\"` finds words that begin like this."
+msgstr ""
+
+#: src/understander/core.py
+msgid "`tags`"
+msgstr ""
+
+#: src/understander/core.py
+msgid "`title`"
+msgstr ""
+
+#: src/understander/extract.py
+#, python-brace-format
+msgid "`type: {key}` for {label}"
+msgstr ""
+
+#: src/understander/core.py
+msgid "`type`"
+msgstr ""
+
+#: src/understander/core.py
+msgid "`understander ask` answers queries in SPARQL. They start with SELECT, ASK, CONSTRUCT, DESCRIBE or PREFIX."
+msgstr ""
+
+#: src/understander/core.py
+msgid "`understander ask` runs SELECT, ASK, CONSTRUCT and DESCRIBE queries. Updates such as INSERT and DELETE are not allowed."
+msgstr ""
+
+#: src/understander/core.py
+msgid "`understander list` shows the IDs of all documents."
+msgstr ""
+
+#: src/understander/agents.py
+msgid "`understander teach-agents` changed no file."
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "`understander {command}` blocks SERVICE to keep queries local. If a prefix contains SERVICE, rename the prefix and its uses."
+msgstr ""
+
+#: src/understander/mcp.py
+msgid "`visualize` takes at most one of id, why and what_if."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+#, python-brace-format
+msgid "`why` shows what a document, section or block goes back to. For this it follows each relation of the project with yes in the column why, from the source to the target. `what-if` shows what is affected when a document, section or block changes. For this it follows each relation of the project with yes in the column what-if, from the target to the source. When `why` or `what-if` follows a relation that applies in both directions, the command follows it in both directions. Only reserved relations have yes, because understander evaluates the meaning of these alone. The meaning of a relation that is not reserved is a text for the reader. `status` evaluates {contradicts}, {solves} and {replaces} for conflicts and replaced documents, and {derives} for cycles. `about` shows the relationships of every relation."
+msgstr ""
+
+#: src/understander/core.py
+msgid "a document and its relationships"
+msgstr ""
+
+#. Translators: abbreviation of a block type in an example of a block ID
+#: src/understander/core.py
+msgid "abbr"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "abbreviation"
+msgstr ""
+
+#: src/understander/cli/commands/teach_agents.py
+msgid "also write for Claude Code: CLAUDE.md and .claude/skills/understander"
+msgstr ""
+
+#: src/understander/i18n.py
+#, python-format
+msgid "ambiguous option: %(option)s could match %(matches)s"
+msgstr ""
+
+#: src/understander/graph.py
+#, python-brace-format
+msgid "ambiguous: {files}."
+msgstr ""
+
+#: src/understander/rules.py
+msgid "any document"
+msgstr ""
+
+#: src/understander/config.py
+msgid "any statement"
+msgstr ""
+
+#: src/understander/i18n.py
+#, python-format
+msgid "argument %(argument_name)s: %(message)s"
+msgstr ""
+
+#: src/understander/cli/commands/path.py
+#, python-brace-format
+msgid "at most N relationships on a path (default: {n})"
+msgstr ""
+
+#: src/understander/core.py
+msgid "blank lines"
+msgstr ""
+
+#: src/understander/core.py
+msgid "block"
+msgstr ""
+
+#: src/understander/core.py
+msgid "block ID"
+msgstr ""
+
+#: src/understander/graph.py
+#, python-brace-format
+msgid "block ^{block_id} is missing in {file}."
+msgstr ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "block in {type}"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+#: src/understander/cli/commands/stats.py src/understander/core.py
+msgid "block type"
+msgstr ""
+
+#: src/understander/views.py
+msgid "block type:"
+msgstr ""
+
+#: src/understander/cli/commands/stats.py
+msgid "blocks"
+msgstr ""
+
+#: src/understander/cli/commands/stats.py
+#, python-brace-format
+msgid "blocks: {n}"
+msgstr ""
+
+#: src/understander/core.py
+msgid "both directions"
+msgstr ""
+
+#: src/understander/agents.py src/understander/cache.py
+#: src/understander/cli/commands/join.py
+#, python-brace-format
+msgid "changed: {file}"
+msgstr ""
+
+#: src/understander/core.py
+msgid "code and headings"
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+msgid "conflicts with their state"
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+#, python-brace-format
+msgid "conflicts: {value}"
+msgstr ""
+
+#: src/understander/agents.py
+#, python-brace-format
+msgid "copied: {source} to {file}, because a symbolic link cannot be created here"
+msgstr ""
+
+#: src/understander/cli/commands/stats.py
+msgid "count documents, blocks and relationships"
+msgstr ""
+
+#: src/understander/cli/commands/create_folders.py
+msgid "create the folder of each document type that is missing"
+msgstr ""
+
+#: src/understander/agents.py src/understander/cli/commands/create_folders.py
+#: src/understander/cli/commands/join.py
+#, python-brace-format
+msgid "created: {file}"
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+#, python-brace-format
+msgid "cycles of the relation {key}"
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+#, python-brace-format
+msgid "cycles: {value}"
+msgstr ""
+
+#: src/understander/cache.py
+#, python-brace-format
+msgid "deleted: {file}"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "description"
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+msgid "details"
+msgstr ""
+
+#: src/understander/visualize.py
+msgid "document"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "document type"
+msgstr ""
+
+#: src/understander/cli/commands/documents.py
+#: src/understander/cli/commands/stats.py
+#: src/understander/cli/commands/status.py
+msgid "documents"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "documents and parts"
+msgstr ""
+
+#: src/understander/cli/commands/stats.py
+#, python-brace-format
+msgid "documents: {n}"
+msgstr ""
+
+#: src/understander/cli/commands/visualize.py
+msgid "draw the edges without field names"
+msgstr ""
+
+#: src/understander/cli/commands/visualize.py
+msgid "draw the graph or a section of it as Mermaid or DOT"
+msgstr ""
+
+#: src/understander/cli/commands/visualize.py
+msgid "draw what a document, section or block goes back to, like `why`"
+msgstr ""
+
+#: src/understander/cli/commands/visualize.py
+msgid "draw what is affected if a document, section or block changes, like `what-if`"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "element"
+msgstr ""
+
+#: src/understander/cli/options.py
+#, python-brace-format
+msgid "end the query after this many seconds, 0 for no limit (default: {n})"
+msgstr ""
+
+#: src/understander/i18n.py
+msgid "expected one argument"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "explain the configuration or one of its entries"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+#: src/understander/cli/commands/stats.py
+msgid "field"
+msgstr ""
+
+#: src/understander/core.py
+msgid "field name"
+msgstr ""
+
+#: src/understander/core.py
+msgid "file"
+msgstr ""
+
+#: src/understander/views.py
+msgid "file:"
+msgstr ""
+
+#: src/understander/cli/commands/documents.py
+msgid "find the documents that contain a word"
+msgstr ""
+
+#: src/understander/cli/commands/about.py
+#, python-brace-format
+msgid "follow the relationships over at most N steps in each direction (default: {n})"
+msgstr ""
+
+#: src/understander/core.py
+msgid "front matter"
+msgstr ""
+
+#: src/understander/graph.py
+#, python-brace-format
+msgid "heading in line {line} of {file} forms no section."
+msgstr ""
+
+#: src/understander/graph.py
+#, python-brace-format
+msgid "heading is missing in {file}."
+msgstr ""
+
+#: src/understander/views.py
+msgid "heading:"
+msgstr ""
+
+#: src/understander/cli/commands/documents.py
+#: src/understander/cli/commands/status.py
+msgid "id"
+msgstr ""
+
+#: src/understander/i18n.py
+#, python-format
+msgid "ignored explicit argument %r"
+msgstr ""
+
+#: src/understander/i18n.py
+#, python-format
+msgid "invalid choice: %(value)r (choose from %(choices)s)"
+msgstr ""
+
+#: src/understander/i18n.py
+#, python-format
+msgid "invalid choice: %(value)r, maybe you meant %(closest)r? (choose from %(choices)s)"
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "iri: 'base' must end with / and must not contain ? or #. It is '{value}'."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "iri: '{key}' is not a valid IRI: {error}."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "key"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "key of a document type, block type or relation, also of a reserved one that the project does not list"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "label"
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "language: {value!r} is not a supported language. Supported are: {languages}."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "level"
+msgstr ""
+
+#: src/understander/core.py
+msgid "link"
+msgstr ""
+
+#: src/understander/views.py
+msgid "linked from:"
+msgstr ""
+
+#: src/understander/agents.py
+#, python-brace-format
+msgid "linked: {file} to {target}"
+msgstr ""
+
+#: src/understander/views.py
+msgid "links to:"
+msgstr ""
+
+#: src/understander/cli/commands/check.py
+msgid "list errors and warnings in the documents"
+msgstr ""
+
+#: src/understander/cli/commands/documents.py
+msgid "list the documents"
+msgstr ""
+
+#: src/understander/cli/commands/path.py
+msgid "list the paths between two documents, sections or blocks"
+msgstr ""
+
+#: src/understander/cli/commands/documents.py
+msgid "list the tags with the number of their documents"
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "max_file_size_mib must be an integer of 0 or more, is {value!r}."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "meaning"
+msgstr ""
+
+#: src/understander/core.py
+msgid "mention"
+msgstr ""
+
+#: src/understander/views.py
+msgid "mentioned in"
+msgstr ""
+
+#: src/understander/views.py
+msgid "mentions"
+msgstr ""
+
+#: src/understander/cli/commands/visualize.py
+msgid "mermaid for Mermaid, markdown for Mermaid in a Markdown code block, dot for Graphviz (default: mermaid)"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "name"
+msgstr ""
+
+#: src/understander/cli/commands/stats.py
+msgid "namespace"
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "namespaces: '{key}' names the owner '{owner}', which is not under owners."
+msgstr ""
+
+#: src/understander/cache.py
+#, python-brace-format
+msgid "new: {file}"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "no"
+msgstr ""
+
+#: src/understander/graph.py
+msgid "no file found."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py src/understander/cli/output.py
+#: src/understander/config.py src/understander/views.py
+msgid "none"
+msgstr ""
+
+#: src/understander/i18n.py
+#, python-format
+msgid "not allowed with argument %s"
+msgstr ""
+
+#: src/understander/i18n.py
+#, python-format
+msgid "one of the arguments %s is required"
+msgstr ""
+
+#: src/understander/config.py
+msgid "one's own words; introduction or comment in the same block"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "only a document as target"
+msgstr ""
+
+#: src/understander/cli/options.py
+msgid "only documents of this document type"
+msgstr ""
+
+#: src/understander/cli/options.py
+msgid "only documents of this owner"
+msgstr ""
+
+#: src/understander/cli/options.py
+msgid "only documents whose ID starts with NAMESPACE/"
+msgstr ""
+
+#: src/understander/cli/options.py
+msgid "only documents with this tag"
+msgstr ""
+
+#: src/understander/cli/commands/about.py
+msgid "only nodes whose document has this tag; repeat it or separate values with commas"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "only parts"
+msgstr ""
+
+#: src/understander/cli/commands/path.py
+msgid "only paths whose documents all have this tag; repeat it or separate values with commas"
+msgstr ""
+
+#: src/understander/cli/options.py
+msgid "only relationships of this relation; give the field name as it stands in the documents or the key from understander.yml; repeat it or separate values with commas"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "only the document types and block types"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "only the owners, namespaces and tags"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "only the relations"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "only the syntax that understander reads"
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+msgid "only what concerns a document with this tag; repeat it or separate values with commas"
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+msgid "open"
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+#, python-brace-format
+msgid "open {n}"
+msgstr ""
+
+#: src/understander/i18n.py
+msgid "options"
+msgstr ""
+
+#: src/understander/cli/commands/documents.py
+#: src/understander/cli/commands/explain.py
+#: src/understander/cli/commands/stats.py
+msgid "owner"
+msgstr ""
+
+#: src/understander/views.py
+msgid "owner:"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "parameters"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "path"
+msgstr ""
+
+#: src/understander/core.py
+msgid "path to understander.yml, whose folder is the project folder (default: understander.yml in the current folder)"
+msgstr ""
+
+#: src/understander/config.py
+msgid "paths requires import.ontology."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "paths: '{key}' is not a document type in {file}."
+msgstr ""
+
+#: src/understander/i18n.py
+msgid "positional arguments"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "prefix"
+msgstr ""
+
+#: src/understander/cli/commands/ask.py
+#: src/understander/cli/commands/team_commands.py
+msgid "print SELECT and ASK results as SPARQL 1.1 Query Results JSON"
+msgstr ""
+
+#: src/understander/cli/options.py
+#, python-brace-format
+msgid "print at most this many bytes, 0 for no limit (default: {n})"
+msgstr ""
+
+#: src/understander/cli/options.py
+#, python-brace-format
+msgid "print at most this many rows or triples, 0 for no limit (default: {n})"
+msgstr ""
+
+#: src/understander/cli/commands/visualize.py
+msgid "print documents, sections, blocks and edges as JSON"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "print the configuration as JSON"
+msgstr ""
+
+#: src/understander/cli/commands/check.py
+msgid "print the findings as JSON"
+msgstr ""
+
+#: src/understander/cli/commands/create_folders.py
+msgid "print the folders created as JSON"
+msgstr ""
+
+#: src/understander/cli/commands/path.py
+msgid "print the paths as JSON"
+msgstr ""
+
+#: src/understander/cli/commands/about.py
+#: src/understander/cli/commands/documents.py
+#: src/understander/cli/commands/read.py src/understander/cli/commands/stats.py
+#: src/understander/cli/commands/status.py
+msgid "print the result as JSON"
+msgstr ""
+
+#: src/understander/cli/commands/tree.py
+msgid "print the tree as JSON"
+msgstr ""
+
+#: src/understander/core.py
+msgid "print the version and exit"
+msgstr ""
+
+#: src/understander/config.py
+msgid "question"
+msgstr ""
+
+#: src/understander/config.py
+msgid "question; \"X should be called\""
+msgstr ""
+
+#: src/understander/config.py
+msgid "question; \"assumption\"; \"recommends\", \"proposes\"; \"it is open\", \"remains open\", \"not yet decided\"; block that consists only of wording from elsewhere"
+msgstr ""
+
+#: src/understander/config.py
+msgid "question; \"it is open whether …\"; \"remains open\"; \"it has not yet been decided …\""
+msgstr ""
+
+#: src/understander/config.py
+msgid "question; \"recommends\", \"proposes\", \"should\"; \"assumption\"; \"it is open\", \"remains open\", \"not yet decided\"; block that consists only of wording from elsewhere"
+msgstr ""
+
+#: src/understander/config.py
+msgid "question; \"recommends\", \"proposes\"; \"it is open\", \"remains open\", \"not yet decided\""
+msgstr ""
+
+#: src/understander/config.py
+msgid "question; text that names evidence for the statement"
+msgstr ""
+
+#: src/understander/cli/commands/stats.py
+#, python-brace-format
+msgid "read at: {time}"
+msgstr ""
+
+#: src/understander/cli/commands/read.py
+msgid "read the documents and save the state for the other commands"
+msgstr ""
+
+#: src/understander/cli/commands/ask.py
+msgid "read the query from this file"
+msgstr ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "references from any document to {target}"
+msgstr ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "references from {source} to {target}"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+#: src/understander/cli/commands/stats.py
+msgid "relation"
+msgstr ""
+
+#: src/understander/core.py
+msgid "relationship of a block"
+msgstr ""
+
+#: src/understander/core.py
+msgid "relationship of the document"
+msgstr ""
+
+#: src/understander/cli/commands/stats.py
+msgid "relationships"
+msgstr ""
+
+#: src/understander/cli/commands/stats.py
+#, python-brace-format
+msgid "relationships: {n}"
+msgstr ""
+
+#: src/understander/agents.py
+#, python-brace-format
+msgid "removed: {file}"
+msgstr ""
+
+#: src/understander/cli/commands/join.py
+msgid "replace an existing understander.yml with the scaffold"
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+msgid "replaced by"
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+msgid "replaced documents with their successors"
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+#, python-brace-format
+msgid "replaced documents: {value}"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "required"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "reserved"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "reserved block type"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "reserved relation"
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+msgid "resolved by a solution"
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+#, python-brace-format
+msgid "resolved by a solution {n}"
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+msgid "resolved by replacement"
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+#, python-brace-format
+msgid "resolved by replacement {n}"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "rule"
+msgstr ""
+
+#: src/understander/cli/commands/ask.py
+msgid "run a SPARQL query on the graph"
+msgstr ""
+
+#: src/understander/config.py
+msgid "sentence that gives a reason for or against a statement, such as \"Reason for X: …\", \"Purpose of X: …\", \"Objection to X: …\", \"because\", \"so that\", \"in order to\""
+msgstr ""
+
+#: src/understander/config.py
+msgid "sentence that says what a term denotes, such as \"X counts as …\", \"X denotes …\"; glossary entry of the form \"**X** — …\" or \"X: …\""
+msgstr ""
+
+#: src/understander/cli/commands/join.py
+msgid "set up the project: understander.yml as a scaffold"
+msgstr ""
+
+#: src/understander/cli/commands/about.py
+msgid "show a document, section or block with its details and all relationships"
+msgstr ""
+
+#: src/understander/cli/commands/tree.py
+#, python-brace-format
+msgid "show at most N steps below the node (default: {n})"
+msgstr ""
+
+#: src/understander/cli/commands/visualize.py
+#, python-brace-format
+msgid "show at most N steps: below the node with --why and --what-if (default: {n}), in each direction with ID (default: {m})"
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+msgid "show conflicts, replaced documents and cycles"
+msgstr ""
+
+#: src/understander/cli/commands/tree.py
+msgid "show only nodes whose document has this tag; repeat it or separate values with commas"
+msgstr ""
+
+#: src/understander/cli/commands/ask.py
+msgid "show the message of the SPARQL parser for an invalid query"
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+msgid "show these topics after the summary; separated by spaces or commas or repeated:"
+msgstr ""
+
+#: src/understander/i18n.py
+msgid "show this help message and exit"
+msgstr ""
+
+#: src/understander/cli/commands/tree.py
+msgid "show what a document, section or block goes back to"
+msgstr ""
+
+#: src/understander/cli/commands/tree.py
+msgid "show what is affected if a document, section or block changes"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "source"
+msgstr ""
+
+#: src/understander/cli/commands/documents.py
+msgid "split the list by document type, namespace, owner or tag"
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+msgid "state"
+msgstr ""
+
+#: src/understander/config.py
+msgid "statement about how something is, was or behaves; rendering of what a law, a standard or another source allows or requires"
+msgstr ""
+
+#: src/understander/config.py
+msgid "statement that contains no question"
+msgstr ""
+
+#: src/understander/config.py
+msgid "statement that presents something as set; question"
+msgstr ""
+
+#: src/understander/config.py
+msgid "statement with which the text itself sets what applies or is done, such as with \"must\", \"may only\", \"applies\", \"amounts to\", \"we use\"; \"is to be …\"; \"is postponed\""
+msgstr ""
+
+#: src/understander/cli/commands/documents.py
+#: src/understander/cli/commands/stats.py
+msgid "tag"
+msgstr ""
+
+#: src/understander/views.py
+msgid "tags:"
+msgstr ""
+
+#. Translators: placeholder for the target of a link in an example
+#: src/understander/cli/commands/explain.py src/understander/core.py
+msgid "target"
+msgstr ""
+
+#: src/understander/views.py
+msgid "text:"
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+#, python-brace-format
+msgid "the conflict continues in {documents}"
+msgstr ""
+
+#: src/understander/core.py
+msgid "the documents of a document type"
+msgstr ""
+
+#: src/understander/core.py
+msgid "the documents with a word"
+msgstr ""
+
+#: src/understander/graph.py
+#, python-brace-format
+msgid "the file {file} because of the finding {code}"
+msgstr ""
+
+#: src/understander/i18n.py
+#, python-format
+msgid "the following arguments are required: %s"
+msgstr ""
+
+#: src/understander/cli/commands/ask.py
+msgid "the query"
+msgstr ""
+
+#: src/understander/cli/commands/documents.py
+msgid "the word to find as a whole word, with * at the end also words that begin like this"
+msgstr ""
+
+#: src/understander/cli/commands/documents.py
+#: src/understander/cli/commands/status.py
+msgid "title"
+msgstr ""
+
+#: src/understander/views.py
+msgid "title:"
+msgstr ""
+
+#: src/understander/cli/commands/documents.py
+#: src/understander/cli/commands/stats.py
+#: src/understander/cli/commands/status.py
+msgid "type"
+msgstr ""
+
+#: src/understander/views.py
+msgid "type:"
+msgstr ""
+
+#: src/understander/start.py
+#, python-brace-format
+msgid "understander cannot load pyoxigraph: {error}"
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "understander cannot set the arguments in the query of {file}: {error}. In a SELECT query the variable of each parameter stands in the SELECT line, in ASK and CONSTRUCT the WHERE clause binds it, in DESCRIBE it follows DESCRIBE."
+msgstr ""
+
+#: src/understander/graph.py
+#, python-brace-format
+msgid "understander does not read {files}."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "understander reads Markdown the way Obsidian does. The table shows how to write front matter, blocks, block IDs, inline fields and links so that understander reads them, and which findings `check` reports when a document departs from it."
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "understander reads each file with the extension `.md` in lower case in the folders of the document types and their subfolders. It skips files and folders whose name starts with `.`. A file that is not saved in UTF-8 gives `E-ENCODING`, a file over the limit from `max_file_size_mib`, by default {mib} MiB, gives `E-FILE-SIZE`. Such a file stays out of the graph."
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "understander reads wikilinks the way Obsidian does: `[[path]]` points to a document, `[[path#heading]]` to a section, `[[path#^{abbreviation}-1]]` to a block and `[[#^{abbreviation}-1]]` to a block in the same document. An alias follows after `|`, such as `[[path|text]]`, in a table cell `[[path\\|text]]`. The path is relative to the project folder, with or without `.md`, upper and lower case do not count, and a unique end of the path is enough. For a heading, punctuation such as `:` does not count either. Only a file that understander reads can be a target. A Markdown link such as `[text](path.md)` is text for understander. A link with a field name and no matching target gives `E-LINK-TARGET`."
+msgstr ""
+
+#: src/understander/mcp.py
+#, python-brace-format
+msgid "understander-mcp failed: {error}"
+msgstr ""
+
+#: src/understander/mcp.py
+#, python-brace-format
+msgid "understander-mcp has no tool {name}."
+msgstr ""
+
+#: src/understander/start.py
+#, python-brace-format
+msgid "understander-mcp needs the optional package mcp of understander. Install it with pipx: {command}"
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "understander.yml has none of the relations that `what-if` follows: {relations}."
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "understander.yml has none of the relations that `why` follows: {relations}."
+msgstr ""
+
+#: src/understander/i18n.py
+#, python-format
+msgid "unrecognized arguments: %s"
+msgstr ""
+
+#: src/understander/i18n.py
+msgid "usage: "
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "warnings names '{name}'. Allowed are: {allowed}."
+msgstr ""
+
+#: src/understander/core.py
+msgid "what a change to a document affects"
+msgstr ""
+
+#: src/understander/core.py
+msgid "what a document goes back to"
+msgstr ""
+
+#: src/understander/cli/commands/visualize.py
+msgid "with --what-if: also draw what each of these documents goes back to, like `why`"
+msgstr ""
+
+#: src/understander/cli/commands/visualize.py
+#, python-brace-format
+msgid "with ID: {relation}"
+msgstr ""
+
+#: src/understander/cli/commands/visualize.py
+msgid "without ID: only documents of this document type; repeat it or separate values with commas"
+msgstr ""
+
+#: src/understander/cli/commands/visualize.py
+msgid "without ID: only documents whose ID starts with NAMESPACE/; repeat it or separate values with commas"
+msgstr ""
+
+#: src/understander/cli/commands/visualize.py
+msgid "without ID: only documents with this tag; with ID, --why and --what-if: only nodes whose document has this tag; repeat it or separate values with commas"
+msgstr ""
+
+#: src/understander/config.py
+msgid "wording from elsewhere in quotation marks or as a block quote, only this wording in the block"
+msgstr ""
+
+#: src/understander/cli/commands/teach_agents.py
+msgid "write the skill and instructions for AI agents"
+msgstr ""
+
+#: src/understander/cli/commands/visualize.py
+msgid "write to this file instead of stdout"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+msgid "yes"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+#, python-brace-format
+msgid "{abbreviation}, such as `^{abbreviation}-1`"
+msgstr ""
+
+#: src/understander/mcp.py
+#, python-brace-format
+msgid "{command} did not finish within {n} second, the limit of understander-mcp. `understander {command}` prints the result in the project folder with the same arguments and --json."
+msgid_plural "{command} did not finish within {n} seconds, the limit of understander-mcp. `understander {command}` prints the result in the project folder with the same arguments and --json."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "{document} does not have the tag {tags}."
+msgid_plural "{document} has none of the tags {tags}."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "{document} has no block with the ID '{id}'."
+msgstr ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "{document} has no relationship '{field}' for {combination}. It is required for {type}."
+msgstr ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "{document} has no relationship '{field}'. It is required for {type}."
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "{document} has no section and no block with the ID '{fragment}'."
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+#, python-brace-format
+msgid "{document} replaced by {documents}"
+msgstr ""
+
+#: src/understander/cli/commands/visualize.py
+#, python-brace-format
+msgid "{document}; draws its neighbourhood like `about`"
+msgstr ""
+
+#: src/understander/cache.py
+#, python-brace-format
+msgid "{file} cannot be read: {error}. Run `understander read`."
+msgstr ""
+
+#: src/understander/cache.py
+#, python-brace-format
+msgid "{file} cannot be written: {error}"
+msgstr ""
+
+#: src/understander/cache.py
+#, python-brace-format
+msgid "{file} changed since the last `read`. Run `understander read`."
+msgstr ""
+
+#: src/understander/cli/commands/join.py
+#, python-brace-format
+msgid "{file} exists and stays unchanged. `understander join --force` replaces it with the scaffold."
+msgstr ""
+
+#: src/understander/cache.py
+#, python-brace-format
+msgid "{file} has another format. Run `understander read` first."
+msgstr ""
+
+#: src/understander/cli/commands/status.py
+#, python-brace-format
+msgid "{file} has no relation {key}."
+msgstr ""
+
+#: src/understander/cache.py
+#, python-brace-format
+msgid "{file} is damaged. Run `understander read`."
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "{file} is invalid:"
+msgstr ""
+
+#: src/understander/cache.py
+#, python-brace-format
+msgid "{file} is missing. Run `understander read` first."
+msgstr ""
+
+#: src/understander/agents.py
+#, python-brace-format
+msgid "{file} is neither the link to {target} nor a copy with the file {mark}. Move it away and run `understander teach-agents --claude-code` again. `understander teach-agents` changed no file."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{file} is nested too deeply."
+msgstr ""
+
+#: src/understander/agents.py src/understander/config.py
+#, python-brace-format
+msgid "{file} is not saved as UTF-8. The first invalid byte is in line {line}."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{file} is not valid YAML: {error}"
+msgstr ""
+
+#: src/understander/agents.py
+#, python-brace-format
+msgid "{file} leads back to a folder that contains it. Remove the link and run `understander teach-agents --claude-code` again. `understander teach-agents` changed no file."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{file} leads to {path}, outside the project folder."
+msgstr ""
+
+#: src/understander/agents.py
+#, python-brace-format
+msgid "{file} must contain the lines {start} and {end} once each and in this order, or neither. `understander teach-agents` changed no file."
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "{file} not found in {folder}. Run understander in the project folder. For a new project, start with `understander join`."
+msgstr ""
+
+#: src/understander/cli/options.py
+#, python-brace-format
+msgid "{filter}; repeat it or separate values with commas"
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "{folder} is a symbolic link or a junction. `understander read` writes only to folders in the project folder."
+msgstr ""
+
+#: src/understander/cache.py
+#, python-brace-format
+msgid "{graph} does not match {index}. Run `understander read` first."
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "{id} is a part of {document}. `understander visualize ID` shows a whole document, --why and --what-if also a part."
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "{id} is a part of {document}. `{name}` takes the ID of a document."
+msgstr ""
+
+#: src/understander/core.py
+#, python-brace-format
+msgid "{id} matches more than one node: {nodes}."
+msgstr ""
+
+#: src/understander/i18n.py
+#, python-brace-format
+msgid "{items} and {last}"
+msgstr ""
+
+#: src/understander/i18n.py
+#, python-brace-format
+msgid "{items} or {last}"
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{key} cannot stand together with import.ontology."
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+#, python-brace-format
+msgid "{key}: reserved relation, not listed in the project"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+#, python-brace-format
+msgid "{key}: {label}, reserved block type, not listed in the project"
+msgstr ""
+
+#: src/understander/cli/commands/explain.py
+#, python-brace-format
+msgid "{key}: {label}, {kind}"
+msgstr ""
+
+#: src/understander/commands.py
+#, python-brace-format
+msgid "{name} is a standard command of understander."
+msgstr ""
+
+#: src/understander/cli/options.py
+#, python-brace-format
+msgid "{node}; or the start of IDs followed by *"
+msgstr ""
+
+#: src/understander/cli/commands/read.py
+#, python-brace-format
+msgid "{n} block"
+msgid_plural "{n} blocks"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/understander/cli/commands/read.py
+#, python-brace-format
+msgid "{n} document"
+msgid_plural "{n} documents"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/understander/cli/commands/read.py
+#, python-brace-format
+msgid "{n} finding while reading. `understander check` lists it with the violations of the rules."
+msgid_plural "{n} findings while reading. `understander check` lists them with the violations of the rules."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/understander/cli/commands/read.py
+#, python-brace-format
+msgid "{n} link without a field name"
+msgid_plural "{n} links without a field name"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/understander/cli/commands/read.py
+#, python-brace-format
+msgid "{n} relationship"
+msgid_plural "{n} relationships"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "{n} relationship '{field}' points to {target}."
+msgid_plural "{n} relationships '{field}' point to {target}."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "{n} relationship '{field}' starts at {source}."
+msgid_plural "{n} relationships '{field}' start at {source}."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/understander/cli/commands/read.py
+#, python-brace-format
+msgid "{n} section"
+msgid_plural "{n} sections"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "{part} in any document"
+msgstr ""
+
+#: src/understander/rules.py
+#, python-brace-format
+msgid "{part} in {types}"
+msgstr ""
+
+#: src/understander/cli/commands/create_folders.py
+#, python-brace-format
+msgid "{path} exists and is not a folder."
+msgstr ""
+
+#: src/understander/views.py
+#, python-brace-format
+msgid "{source} mentions {target}"
+msgstr ""
+
+#: src/understander/mcp.py
+#, python-brace-format
+msgid "{tool} has no argument {name}."
+msgstr ""
+
+#: src/understander/mcp.py
+#, python-brace-format
+msgid "{tool} needs the argument {name}."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: 'color' must be # and 3 or 6 hex digits, such as #fff2cc, is {value!r}."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: 'path' stands under paths in {file}."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: '{key}' is empty."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: '{key}' is missing."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: '{key}' must be text, is {value!r}."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: '{key}' must be true or false, is {value!r}."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: A key consists of lowercase letters, digits and hyphens."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: The abbreviation '{abbreviation}' is already used by '{other}'."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: The abbreviation '{abbreviation}' must consist of lowercase letters only."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: The field name '{field}' is a metadata key of the front matter."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: The field name '{field}' is already used by '{other}'."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: The file {file} does not exist."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: a combination with required: true needs from. It names the types whose documents need the relationship."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: acyclic does not apply to a relation that applies in both directions. Such a relation always forms a cycle."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: allowed must be a list of combinations."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: allowed names the unknown block type '{name}'."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: allowed names the unknown type '{name}'."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: description is not allowed at a reserved block type, because understander sets its meaning. Remove description."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: expected a list of text values."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: expected a mapping of keys to values."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: path '{path}' must be relative to the project folder and must not contain '..'."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: prefix '{prefix}' must start with a letter and contain only letters and digits, with a hyphen only between two of them."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: required names the unknown type '{name}'."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: required_metadata names '{name}'. Allowed are: {allowed}."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: unknown key in allowed: {keys}."
+msgid_plural "{where}: unknown keys in allowed: {keys}."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: unknown key {keys}."
+msgid_plural "{where}: unknown keys {keys}."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: write_once requires a relation that applies in both directions."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: {file} cannot be read: {error}"
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: {file} leads to {path}, outside the project folder."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: {key} must be an integer of 0 or more, is {value!r}."
+msgstr ""
+
+#: src/understander/config.py
+#, python-brace-format
+msgid "{where}: {name} is not allowed at a reserved relation, because understander sets it. Remove {name}."
+msgstr ""
+

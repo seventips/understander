@@ -1,0 +1,21 @@
+name: 'Allowed values: FR-07 has the namespace BX, which is not under namespaces'
+changes:
+- file: discovery/features/A11Y/FR-07.md
+  create: |
+    ---
+    id: BX/FR-07
+    type: functional-requirement
+    title: Read error messages aloud
+    owner: business
+    exists because of:
+      - "[[A11Y/SR-01]]"
+    ---
+
+    # Read error messages aloud
+expect:
+  codes:
+  - E-NAMESPACE-UNKNOWN
+  findings:
+  - code: E-NAMESPACE-UNKNOWN
+    file: discovery/features/A11Y/FR-07.md
+    line: 2

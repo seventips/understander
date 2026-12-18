@@ -1,0 +1,12 @@
+name: 'Block ID with an undeclared abbreviation: ^mes-1 instead of ^met-1 in BR-01'
+changes:
+- file: discovery/goals/A11Y/BR-01.md
+  replace: ^met-1
+  with: ^mes-1
+expect:
+  codes:
+  - E-BLOCK-TYPE
+  findings:
+  - code: E-BLOCK-TYPE
+    file: discovery/goals/A11Y/BR-01.md
+    line: 18

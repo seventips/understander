@@ -1,0 +1,90 @@
+# Configuration of understander for this project.
+#
+# understander reads the Markdown documents under the folders of the document types below, builds a
+# graph from the relationships they state and checks the rules of the relations. The entries marked
+# "Example" show one document type, one block type and one relation. Replace or remove them.
+# After a change to this file, run `understander read`.
+
+iri:
+  # Base of the identifiers of all documents. A document with the id TEAM/N-01 gets the identifier
+  # https://example.org/project/TEAM/N-01. Replace example.org/project/ with an address of your
+  # own. The base ends with / and contains no ? and no #.
+  base: https://example.org/project/
+  # Namespace of the document types, block types and relations, with the prefix o: in queries
+  vocabulary: https://example.org/project/vocabulary#
+
+# Language of the messages, findings and help texts: en or de
+language: en
+
+# Files above this size in MiB are not read and give the finding E-FILE-SIZE. Default: 1
+# max_file_size_mib: 1
+
+# Types of documents. Each key is the name of a type, used in the front matter as `type:`.
+document_types:
+  # Example: replace or remove
+  note:
+    # Name of the type in the language of the team, required
+    label: Note
+    # Folder whose Markdown files have this type, with subfolders, relative to this file. Required.
+    # A document can also name its type with `type:` in the front matter.
+    path: notes
+    # Short form in the ids, such as N in TEAM/N-01. Optional.
+    prefix: N
+    # Description for `understander explain`. Optional.
+    description: Short text on a single topic.
+    # true: each document of this type needs an id in the front matter. Default: false
+    # id_required: false
+    # Fill colour in `understander visualize`, # and 3 or 6 hex digits. Default: "#ffffff"
+    # color: "#fff2cc"
+
+# Block types. A block in a document gets an ID that begins with the abbreviation of its block
+# type and a hyphen: the block ID ^pt-1 marks the block as a point. Only a block with an ID can be
+# the source or target of a relationship. understander reserves ten keys of block types with a
+# fixed meaning. They stand below as commented-out entries.
+block_types:
+  # Example: replace or remove
+  point:
+    # Lower case letters, unique in the project, required
+    abbreviation: pt
+    # Name of the block type in the language of the team, required
+    label: Point
+    # Description for `understander explain`. Optional for a block type with a key of your own,
+    # not allowed for a reserved block type.
+    description: Single statement that other documents can refer to.
+
+# Relations. A document states a relationship with the field name of a relation: in the front
+# matter for the whole document, such as `refers to: "[[TEAM/N-02]]"`, or as an inline field in a
+# block with an ID for a part, such as `(refers to:: [[TEAM/N-02#^pt-1]])`. understander reserves
+# nine keys of relations with a fixed meaning. They stand below as commented-out entries.
+relations:
+  # Example: replace or remove
+  refers-to:
+    # Field name in the documents, in the language of the team. Default: the key
+    field: refers to
+    # Meaning from the view of the document that states the relationship. Required for a relation
+    # with a key of your own, not allowed for a reserved relation.
+    meaning: The document builds on the target.
+    # true: the relationship holds for both documents. Not allowed for a reserved relation.
+    # Default: false
+    # both_directions: false
+    # true for a relation that holds in both directions: the relationship stands in only one of
+    # the two documents, otherwise the finding E-REL-TWICE. Default: false
+    # write_once: false
+    # Colour of the edge in `understander visualize`, # and 3 or 6 hex digits. Default: "#555555"
+    # color: "#28a745"
+    #
+    # Rules, each optional:
+    # Combinations of source and target that are allowed, otherwise the finding E-REL-TYPE.
+    # from and to list document types, from_block and to_block name a block type.
+    # allowed:
+    #   - { from: [note], to: [note] }
+    # Each document of these types needs at least one relationship of this relation, otherwise
+    # the finding E-REL-REQUIRED.
+    # required: [note]
+    # true: chains of this relation do not lead back to their start, otherwise E-REL-CYCLE.
+    # acyclic: true
+    # Highest number of relationships of this relation to the same target, otherwise E-REL-MAX.
+    # max_incoming: 1
+    # Relations that must not stand between the same source and target, otherwise
+    # E-REL-CONFLICT.
+    # incompatible: [other-relation]

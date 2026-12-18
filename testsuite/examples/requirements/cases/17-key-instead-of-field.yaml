@@ -1,0 +1,16 @@
+name: 'Key instead of field name in the document: ''derives-from'' in FR-02'
+changes:
+- file: discovery/features/A11Y/FR-02.md
+  replace: 'exists because of:'
+  with: 'derives-from:'
+expect:
+  codes:
+  - E-FIELD-UNKNOWN
+  - E-REL-REQUIRED
+  findings:
+  - code: E-REL-REQUIRED
+    file: discovery/features/A11Y/FR-02.md
+    line: 1
+  - code: E-FIELD-UNKNOWN
+    file: discovery/features/A11Y/FR-02.md
+    line: 8

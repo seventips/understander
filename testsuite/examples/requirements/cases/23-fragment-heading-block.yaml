@@ -1,0 +1,18 @@
+name: 'Heading with the fragment of a block ID: section Def screen reader in the concept after the block ^def-screen-reader'
+changes:
+- file: wiki/concepts/raw/accessibility-concept.md
+  replace: |
+    (WCAG) 2.2 at level AA.
+  with: |
+    (WCAG) 2.2 at level AA.
+
+    ## Def screen reader
+
+    The definition is in the section Terms.
+expect:
+  codes:
+  - E-FRAGMENT-DUPLICATE
+  findings:
+  - code: E-FRAGMENT-DUPLICATE
+    file: wiki/concepts/raw/accessibility-concept.md
+    line: 25

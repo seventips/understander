@@ -1,0 +1,12 @@
+name: 'Allowed values: SPEC-01 has the tag relase-1, which is not under tags'
+changes:
+- file: solution/specifications/A11Y/SPEC-01.md
+  replace: '  - release-1'
+  with: '  - relase-1'
+expect:
+  codes:
+  - E-TAG-UNKNOWN
+  findings:
+  - code: E-TAG-UNKNOWN
+    file: solution/specifications/A11Y/SPEC-01.md
+    line: 6

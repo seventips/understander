@@ -1,0 +1,174 @@
+[project]
+name = "understander"
+version = "0.2.0"
+description = "Reads Markdown documentation with Obsidian wikilinks and block IDs, with each relationship marked at its link, and builds an RDF graph. Checks links and relations against the rules in understander.yml, answers questions with SPARQL and gives AI assistants access through an MCP server."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Dimitri Wolinski" }]
+requires-python = ">=3.11"
+dependencies = [
+    "pyoxigraph>=0.5.13,<0.6",
+    "pyyaml>=6.0.4,<7",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Natural Language :: English",
+    "Natural Language :: German",
+    "Operating System :: MacOS",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Topic :: Documentation",
+    "Topic :: Software Development :: Documentation",
+]
+
+[project.urls]
+Repository = "https://github.com/seventips/understander"
+Documentation = "https://github.com/seventips/understander/tree/main/docs"
+Changelog = "https://github.com/seventips/understander/blob/main/CHANGELOG.md"
+Issues = "https://github.com/seventips/understander/issues"
+
+# The MCP server with its packages, installed with understander[mcp]
+[project.optional-dependencies]
+mcp = [
+    # cryptography has wheels for Intel Macs only up to 48
+    "cryptography<49; sys_platform == 'darwin' and platform_machine == 'x86_64'",
+    # Splits the resolution in uv.lock, so that other platforms keep the current version
+    "cryptography>=49; sys_platform != 'darwin' or platform_machine != 'x86_64'",
+    "mcp>=2.3.0,<3",
+]
+
+[project.scripts]
+understander = "understander.start:main"
+understander-mcp = "understander.start:mcp_main"
+
+# hatchling writes wheel entries without the UTF-8 flag, so that pipx upgrade works on Windows
+# with Python 3.14.11 or later and pip 26.3 or later
+[build-system]
+requires = ["hatchling>=1.33.0,<2"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.sdist]
+include = ["/src"]
+
+[dependency-groups]
+lint = [
+    "ruff>=0.17.6",
+    "ty>=1.1.0",
+]
+test = [
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+]
+# Extracts the texts from the code and compiles the catalogs
+i18n = [
+    "babel>=2.19.0",
+]
+dev = [
+    # The tests of the MCP server need the optional package
+    "understander[mcp]",
+    { include-group = "lint" },
+    { include-group = "test" },
+    { include-group = "i18n" },
+]
+mutation = [
+    "mutmut>=3.10.0",
+]
+
+[tool.uv]
+default-groups = ["dev"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src"]
+# ruff checks the package. The specification and the reference data stay as they are, also
+# code blocks in their Markdown files.
+extend-exclude = ["spec", "testsuite"]
+
+[tool.ruff.lint]
+select = ["ALL"]
+ignore = [
+    "D",       # pydocstyle
+    "COM812",  # trailing comma, conflicts with the formatter
+    "ISC001",  # implicit string concatenation, conflicts with the formatter
+    "CPY001",  # the license is stated in LICENSE and pyproject.toml
+    "TRY003",  # messages are written where the error occurs
+    "EM101",   # messages are written in the raise statement
+    "EM102",   # messages are written in the raise statement
+]
+
+[tool.ruff.lint.per-file-ignores]
+# scripts that uv run starts, no package
+"bench/*.py" = ["INP001"]
+"tools/*.py" = ["INP001"]
+"tests/**/*.py" = [
+    "S101",     # pytest checks with assert
+    "PLR2004",  # fixed values in expected results
+    "ANN",      # annotations are optional in tests
+]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+docstring-code-format = true
+
+[tool.ty.environment]
+python-version = "3.11"
+
+[tool.ty.terminal]
+error-on-warning = true
+
+# A name that is defined only on some paths fails at run time, so it is an error; an unused
+# ty: ignore comment is a warning
+[tool.ty.rules]
+possibly-unresolved-reference = "error"
+unused-ignore-comment = "warn"
+
+[tool.pytest]
+testpaths = ["tests"]
+addopts = [
+    "-ra",
+    "--strict-markers",
+    "--strict-config",
+    "--cov=understander",
+    "--cov-report=term-missing",
+]
+markers = [
+    "child_process: the test needs the query process of understander-mcp as a child process",
+]
+
+[tool.coverage.run]
+branch = true
+source = ["src/understander"]
+# The tools of understander-mcp run in query processes, which end with os._exit
+patch = ["subprocess", "_exit"]
+
+[tool.coverage.report]
+fail_under = 90
+exclude_lines = [
+    "pragma: no cover",
+    "if TYPE_CHECKING:",
+    "if __name__ == .__main__.:",
+]
+
+[tool.mutmut]
+source_paths = ["src/"]
+pytest_add_cli_args_test_selection = ["tests/"]
+# mutmut runs only the tests that reach a mutated function; the coverage minimum
+# would fail every such partial run and count each mutant as killed.
+pytest_add_cli_args = ["--no-cov", "-p", "no:cacheprovider"]
+# Lines that hold only the text of a message or of a help text get no mutations:
+# their wording gets no test. mutmut skips each expression that starts
+# on such a line, so a pattern only matches a line without other code.
+do_not_mutate_patterns = [
+    # _("...") or ngettext("...", "...") alone, also as keyword argument
+    '^\s*(\w+=)?(_|ngettext)\(("([^"\\]|\\.)*",?\s*)+\),?$',
+    # message = _("...")
+    '^\s*\w+ = _\("([^"\\]|\\.)*"\)$',
+    # help=_(...), description=_(...) and metavar=_(...) of argparse
+    '^\s*(help|description|metavar)=_\(',
+    # metavar="ID"
+    '^\s*metavar="[^"]*",?$',
+]

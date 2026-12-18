@@ -1,0 +1,236 @@
+# Configuration of the demo project of the testsuite.
+#
+# The file describes what a team sets: document types, block types and
+# the relations with their rules. understander only knows the rule kinds
+# allowed, required, acyclic, max_incoming, max_outgoing, incompatible,
+# same_type and write_once. What a relation means is stated here alone. Domain queries such as open
+# items live as team commands under .understander/commands/.
+# The format is described in the README of understander.
+
+iri:
+  # Base for all documents: A11Y/FR-01 becomes <https://example.org/simulation/A11Y/FR-01>,
+  # a document without id becomes doc/ with its path.
+  base: https://example.org/simulation/
+  # Namespace for types and relations, prefix o: in the queries.
+  vocabulary: https://example.org/simulation/onto#
+
+# Language of the messages, findings, help texts and output of understander.
+language: en
+
+# Document types. read reads the Markdown files under path, with subfolders.
+# A document belongs to the type that type names in the front matter, without type to
+# the type of its folder. id_required: true requires an id in the front matter,
+# required_metadata a list of entries from id, title, owner and tags. With
+# prefix, the id after the last / starts with the prefix and a hyphen.
+# color is the fill colour in visualize.
+document_types:
+  business-requirement:
+    { prefix: BR, label: Business goal, path: discovery/goals, color: "#fff2cc", id_required: true,
+      description: "Goal of the company from which needs are derived." }
+  stakeholder-requirement:
+    { prefix: SR, label: Stakeholder requirement, path: discovery/needs, color: "#ffe6cc", id_required: true,
+      description: Need of a group of stakeholders with acceptance criteria. }
+  functional-requirement:
+    { prefix: FR, label: Functional requirement, path: discovery/features, color: "#dae8fc", id_required: true,
+      description: "Behaviour that the system should show." }
+  non-functional-requirement:
+    { prefix: NFR, label: Non-functional requirement, path: discovery/constraints, color: "#e1d5e7", id_required: true,
+      description: "Property or limit that the system should keep." }
+  architecture-decision-record:
+    { prefix: ADR, label: Architecture decision, path: solution/decisions, color: "#f8cecc", id_required: true,
+      description: "Decision that constrains the solution, with its cause and rationale." }
+  specification:
+    { prefix: SPEC, label: Specification, path: solution/specifications, color: "#d5e8d4", id_required: true,
+      description: Description of the solution for one or more requirements. }
+  concept: { path: wiki/concepts/raw, label: Concept, color: "#f5f5f5" }
+
+# Block types. A block type states how the writer means a block. A
+# block is for example a paragraph, a list item or a table. The sentence "The
+# meeting takes place on Mondays." can be a decision that has been made, a
+# proposal that has not been decided yet, or an assumption that is taken as
+# valid without evidence. The wording does not show which of these
+# is meant. The abbreviation of the block type stands at the start of the block ID,
+# separated by a hyphen: ^ac-1 marks the block as an
+# acceptance criterion, ^dec-2 as a decision and ^def-screen-reader as a
+# definition. A block ID without a declared abbreviation is an error. Block types
+# have no parent block type; a rule lists the allowed
+# block types one by one.
+#
+# quote, definition, claim, assumption, decision, rationale, out-of-scope and
+# question are reserved block types. understander sets their meaning,
+# description does not stand at them. acceptance-criterion and metric are
+# block types with their own key and their own description.
+block_types:
+  acceptance-criterion:
+    abbreviation: ac
+    label: Acceptance criterion
+    description: Condition against which it is checked whether a requirement is met.
+  quote:
+    abbreviation: quo
+    label: Quote
+  definition:
+    abbreviation: def
+    label: Definition
+  claim:
+    abbreviation: clm
+    label: Claim
+  assumption:
+    abbreviation: asm
+    label: Assumption
+  decision:
+    abbreviation: dec
+    label: Decision
+  rationale:
+    abbreviation: rat
+    label: Rationale
+  out-of-scope:
+    abbreviation: oos
+    label: Out of scope
+  metric:
+    abbreviation: met
+    label: Metric
+    description: Quantity by which a business goal is measured.
+  question:
+    abbreviation: oq
+    label: Question
+
+# Relations. The key is the name in graph, rules and queries, for example
+# o:derives-from. field is the name as it stands in the document: as a key in the
+# front matter or as an inline field "field name:: [[Target]]". Without field, the
+# field name is the same as the key.
+#
+# derives-from, resolves, constrained-by, informed-by, conflicts-with,
+# supersedes, quotes, supports and opposes are reserved relations. understander
+# sets their meaning, and why and what-if follow only them.
+# meaning and both_directions do not stand at them. conflicts-with applies in
+# both directions, the target of supersedes is replaced from then on. supersedes points
+# to a whole document, supports and opposes connect parts.
+#
+#   meaning          Meaning, from the view of the document in which the marking stands.
+#   allowed          Allowed combinations. Without an entry, every combination is allowed.
+#                      from, to              Document type of source and target
+#                      from_block, to_block  Source or target must be a block of this block type
+#                      max_outgoing,         Maximum number of relationships that meet this combination,
+#                      max_incoming          from the same source or to the same target
+#                      required              true: Every document of the types under from needs
+#                                            at least one relationship that meets this combination.
+#   required         Every document of these types needs at least one such relationship.
+#   acyclic          Chains of this relation must not lead back to their starting point.
+#   max_incoming     Maximum number of relationships of this relation to the same target.
+#   max_outgoing     Maximum number of relationships of this relation from the same source.
+#   incompatible     Relations that must not stand between the same source and
+#                    the same target at the same time.
+#   same_type        Source and target of each relationship have the same document type.
+#   color            Colour of the edge in visualize.
+#   both_directions  The relationship applies to both documents.
+#   write_once       Only at conflicts-with or with both_directions. If the
+#                    relationship stands in both documents, that is a finding.
+relations:
+  derives-from:
+    field: exists because of
+    color: "#28a745"
+    acyclic: true
+    allowed:
+      - { from: [stakeholder-requirement], to: [business-requirement] }
+      - { from: [functional-requirement, non-functional-requirement], to: [stakeholder-requirement] }
+      - { from: [architecture-decision-record], to: [functional-requirement, non-functional-requirement, architecture-decision-record] }
+      - { from: [business-requirement], to: [concept] }
+      - { from: [stakeholder-requirement], from_block: claim, to: [concept], to_block: claim }
+      - { from: [concept], from_block: assumption, to: [concept], to_block: claim }
+      - { from: [specification], from_block: decision, to: [functional-requirement], to_block: decision }
+    required: [stakeholder-requirement, functional-requirement, non-functional-requirement, architecture-decision-record]
+
+  resolves:
+    field: describes solution for
+    color: "#0066cc"
+    allowed:
+      - { from: [specification], to: [functional-requirement, non-functional-requirement] }
+    required: [specification]
+
+  constrained-by:
+    field: constrained by
+    color: "#cc8800"
+    allowed:
+      - { from: [specification], to: [architecture-decision-record, non-functional-requirement] }
+
+  informed-by:
+    field: informed by
+    color: "#17becf"
+    allowed:
+      - { from: [non-functional-requirement], to: [concept] }
+
+  supersedes:
+    field: succeeds
+    color: "#888888"
+    acyclic: true
+    max_incoming: 1
+    allowed:
+      - { from: [business-requirement], to: [business-requirement] }
+      - { from: [stakeholder-requirement], to: [stakeholder-requirement] }
+      - { from: [functional-requirement], to: [functional-requirement] }
+      - { from: [non-functional-requirement], to: [non-functional-requirement] }
+      - { from: [architecture-decision-record], to: [architecture-decision-record] }
+      - { from: [specification], to: [specification] }
+
+  conflicts-with:
+    field: in conflict with
+    color: "#d62728"
+    write_once: true
+    allowed:
+      - { from: [business-requirement], to: [business-requirement] }
+      - { from: [stakeholder-requirement], to: [stakeholder-requirement] }
+      - { from: [functional-requirement], to: [functional-requirement] }
+      - { from: [non-functional-requirement], to: [non-functional-requirement] }
+      - { from: [architecture-decision-record], to: [architecture-decision-record] }
+      - { from: [specification], to: [specification] }
+
+  quotes:
+    field: cites
+    color: "#7f7f7f"
+    allowed:
+      - { from_block: quote }
+
+  supports:
+    field: speaks for
+    color: "#2ca02c"
+
+  opposes:
+    field: speaks against
+    color: "#ff7f0e"
+
+  fulfills:
+    field: implements
+    color: "#9467bd"
+    meaning: The requirement implements the acceptance criterion in the target.
+    allowed:
+      - { from: [functional-requirement, non-functional-requirement], to: [stakeholder-requirement], to_block: acceptance-criterion }
+
+  applies-if:
+    field: applies if
+    color: "#8c564b"
+    meaning: The acceptance criterion applies only if the acceptance criterion in the target applies.
+    acyclic: true
+    allowed:
+      - { from_block: acceptance-criterion, to_block: acceptance-criterion }
+    incompatible: [applies-unless]
+
+  applies-unless:
+    field: does not apply if
+    color: "#e377c2"
+    meaning: The acceptance criterion does not apply if the acceptance criterion in the target applies.
+    both_directions: true
+    write_once: true
+    allowed:
+      - { from_block: acceptance-criterion, to_block: acceptance-criterion }
+
+# Allowed values for owner in the front matter, for the namespace of an id, the part
+# before the last /, and for the tags. A value outside these sections is
+# a finding of read. If a section is missing, read does not check the value.
+owners:
+  business: { label: Business, description: Business requirements and business rules. }
+  engineering: { label: Engineering, description: Technical solution and architecture. }
+  governance: { label: Governance, description: Legal and organisational requirements. }
+namespaces:
+  A11Y: { label: Accessibility, description: Access for people with disabilities., owner: business }
+tags:
+  release-1: { description: Scope of the first release. }

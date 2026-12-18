@@ -1,0 +1,60 @@
+name: 'Wikilink without quotes in the front matter: as a value, as a list item next to a link, at an unknown field and two in one line'
+changes:
+- file: discovery/features/A11Y/FR-07.md
+  create: |
+    ---
+    id: A11Y/FR-07
+    type: functional-requirement
+    title: Show the progress of the registration
+    owner: business
+    exists because of: [[A11Y/SR-01]]
+    ---
+
+    # Show the progress of the registration
+- file: discovery/features/A11Y/FR-08.md
+  create: |
+    ---
+    id: A11Y/FR-08
+    type: functional-requirement
+    title: Pause the registration
+    owner: business
+    exists because of:
+      - "[[A11Y/SR-01]]"
+      - [[A11Y/SR-02]]
+    exists becuse of: [[A11Y/SR-02]]
+    ---
+
+    # Pause the registration
+- file: discovery/features/A11Y/FR-09.md
+  create: |
+    ---
+    id: A11Y/FR-09
+    type: functional-requirement
+    title: Continue the registration
+    owner: business
+    exists because of: [[A11Y/SR-01]], [[A11Y/SR-02]]
+    ---
+
+    # Continue the registration
+expect:
+  codes:
+  - E-FIELD-NO-LINK
+  - E-FIELD-UNKNOWN
+  - E-FRONT-MATTER
+  - E-REL-REQUIRED
+  findings:
+  - code: E-REL-REQUIRED
+    file: discovery/features/A11Y/FR-07.md
+    line: 1
+  - code: E-FIELD-NO-LINK
+    file: discovery/features/A11Y/FR-07.md
+    line: 6
+  - code: E-FIELD-NO-LINK
+    file: discovery/features/A11Y/FR-08.md
+    line: 8
+  - code: E-FIELD-UNKNOWN
+    file: discovery/features/A11Y/FR-08.md
+    line: 9
+  - code: E-FRONT-MATTER
+    file: discovery/features/A11Y/FR-09.md
+    line: 1

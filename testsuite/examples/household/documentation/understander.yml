@@ -1,0 +1,80 @@
+# Example: documentation of a household. Instructions, notes,
+# maintenance logs and decisions, connected through relationships.
+iri:
+  base: https://example.org/household/
+  vocabulary: https://example.org/household/onto#
+
+language: en
+
+document_types:
+  instruction:
+    label: Instruction
+    path: instructions
+    description: "How a recurring task in the household is done, step by step."
+  note:
+    label: Note
+    path: notes
+    description: "Hint or observation, for example the tip of a tradesperson."
+  maintenance-log:
+    label: Maintenance log
+    path: logs
+    description: "What was done and found during maintenance."
+  decision:
+    label: Decision
+    path: decisions
+    description: "Decision with its reasons, for example for a purchase."
+
+# claim and rationale are reserved block types, understander sets their
+# meaning. step is a block type with its own key.
+block_types:
+  step:
+    abbreviation: step
+    label: Step
+  claim:
+    abbreviation: observation
+    label: Observation
+  rationale:
+    abbreviation: reason
+    label: Reason
+
+relations:
+  performed-per:
+    field: performed per
+    meaning: The log records how the instruction was carried out.
+    allowed:
+      - { from: [maintenance-log], to: [instruction] }
+    required: [maintenance-log]
+  derives-from:
+    field: based on
+    allowed:
+      - { from: [decision, instruction], to: [maintenance-log], to_block: claim }
+      - { from: [decision, instruction], to: [note] }
+    required: [decision]
+  informed-by:
+    field: informed by
+    allowed:
+      - { from: [decision, instruction], to: [maintenance-log], to_block: claim }
+      - { from: [decision, instruction], to: [note] }
+  requires:
+    field: prerequisite
+    meaning: Before the instruction is carried out, the other instruction is done.
+    acyclic: true
+    allowed:
+      - { from: [instruction], to: [instruction] }
+  supersedes:
+    field: replaces
+    acyclic: true
+    max_incoming: 1
+    incompatible: [conflicts-with]
+    allowed:
+      - { from: [instruction], to: [instruction] }
+      - { from: [decision], to: [decision] }
+  conflicts-with:
+    field: contradicts
+    write_once: true
+    allowed:
+      - { from: [instruction, note], to: [instruction, note] }
+  supports:
+    field: speaks for
+    allowed:
+      - { from: [decision], from_block: rationale, to: [decision] }

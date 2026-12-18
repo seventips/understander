@@ -1,0 +1,10 @@
+# description: Unresolved conflicts of a document, no matter in which of the two documents they are noted
+# param: id  ID of a document, for example A11Y/NFR-01
+SELECT ?id ?counterpart ?noted_in WHERE {
+  { ?id o:conflicts-with ?counterpart . BIND (?id AS ?noted_in) }
+  UNION
+  { ?counterpart o:conflicts-with ?id . BIND (?counterpart AS ?noted_in) }
+  MINUS { ?n o:supersedes ?id }
+  MINUS { ?m o:supersedes ?counterpart }
+}
+ORDER BY ?id ?counterpart ?noted_in

@@ -1,0 +1,18 @@
+name: 'Upper limit at a combination: three SRs exist because of BR-01, two are allowed'
+changes:
+- file: understander.yml
+  replace: '{ from: [stakeholder-requirement], to: [business-requirement] }'
+  with: '{ from: [stakeholder-requirement], to: [business-requirement], max_incoming: 2 }'
+expect:
+  codes:
+  - E-REL-MAX
+  findings:
+  - code: E-REL-MAX
+    file: discovery/needs/A11Y/SR-01.md
+    line: 9
+  - code: E-REL-MAX
+    file: discovery/needs/A11Y/SR-02.md
+    line: 7
+  - code: E-REL-MAX
+    file: discovery/needs/A11Y/SR-03.md
+    line: 7

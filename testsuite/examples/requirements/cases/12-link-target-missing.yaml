@@ -1,0 +1,15 @@
+name: 'Link target missing: FR-01 implements AC9 of SR-01'
+changes:
+- file: discovery/features/A11Y/FR-01.md
+  replace: |2
+      - "[[A11Y/SR-01#^ac-3|AC3 of A11Y/SR-01]]"
+  with: |2
+      - "[[A11Y/SR-01#^ac-3|AC3 of A11Y/SR-01]]"
+      - "[[A11Y/SR-01#^ac-9]]"
+expect:
+  codes:
+  - E-LINK-TARGET
+  findings:
+  - code: E-LINK-TARGET
+    file: discovery/features/A11Y/FR-01.md
+    line: 14

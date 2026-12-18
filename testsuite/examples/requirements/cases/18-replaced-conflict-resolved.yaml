@@ -1,0 +1,23 @@
+name: 'NFR-03 succeeds NFR-01: ''constrained by'' in SPEC-01 is open, the conflict in NFR-02 is resolved'
+changes:
+- file: discovery/constraints/A11Y/NFR-03.md
+  create: |
+    ---
+    id: A11Y/NFR-03
+    type: non-functional-requirement
+    title: Conformance with WCAG 2.2 at level AA with extendable time limits
+    owner: governance
+    exists because of:
+      - "[[A11Y/SR-01]]"
+      - "[[A11Y/SR-02]]"
+    succeeds:
+      - "[[A11Y/NFR-01]]"
+    ---
+
+    # Conformance with WCAG 2.2 at level AA with extendable time limits
+expect:
+  codes: []
+  findings: []
+  open_replaced:
+  - A11Y/SPEC-01
+  - A11Y/SPEC-04

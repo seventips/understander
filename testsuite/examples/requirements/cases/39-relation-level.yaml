@@ -1,0 +1,38 @@
+name: 'Level: FR-07 succeeds a part, speaks for a decision in the front matter and against a whole document'
+changes:
+- file: discovery/features/A11Y/FR-07.md
+  create: |
+    ---
+    id: A11Y/FR-07
+    type: functional-requirement
+    title: Hint about the minimum duration
+    owner: business
+    exists because of:
+      - "[[A11Y/SR-01]]"
+    succeeds:
+      - "[[A11Y/FR-02]]"
+      - "[[A11Y/FR-01#^ac-1]]"
+    speaks for:
+      - "[[A11Y/FR-04#^dec-1]]"
+    ---
+
+    # Hint about the minimum duration
+
+    The system shows a hint when a form is submitted too early. ^dec-1
+
+    The hint explains to the person why they have to wait. (speaks for:: [[A11Y/FR-07#^dec-1]]) ^rat-1
+
+    The hint reveals the minimum duration to a program. (speaks against:: [[A11Y/FR-07#^dec-1]]) (speaks against:: [[A11Y/FR-04]]) ^rat-2
+expect:
+  codes:
+  - E-RELATION-LEVEL
+  findings:
+  - code: E-RELATION-LEVEL
+    file: discovery/features/A11Y/FR-07.md
+    line: 10
+  - code: E-RELATION-LEVEL
+    file: discovery/features/A11Y/FR-07.md
+    line: 12
+  - code: E-RELATION-LEVEL
+    file: discovery/features/A11Y/FR-07.md
+    line: 21

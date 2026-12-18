@@ -1,0 +1,6 @@
+# description: Maintenance logs that were carried out per a replaced instruction, with the instruction that replaces it
+SELECT ?log ?instruction ?new_instruction WHERE {
+  ?log o:performed-per ?instruction .
+  ?new_instruction o:supersedes ?instruction .
+}
+ORDER BY ?log ?instruction ?new_instruction

@@ -1,0 +1,22 @@
+name: 'Cycle within a type: FR-03 succeeds FR-04, FR-04 succeeds FR-03. SPEC-03 thus refers to the replaced FR-04'
+changes:
+- file: discovery/features/A11Y/FR-03.md
+  replace: |
+    owner: business
+  with: |
+    owner: business
+    succeeds:
+      - "[[A11Y/FR-04]]"
+expect:
+  codes:
+  - E-REL-CYCLE
+  findings:
+  - code: E-REL-CYCLE
+    file: discovery/features/A11Y/FR-03.md
+    line: 7
+  - code: E-REL-CYCLE
+    file: discovery/features/A11Y/FR-04.md
+    line: 11
+  open_replaced:
+  - A11Y/SPEC-03
+  - A11Y/SPEC-04

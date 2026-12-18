@@ -1,0 +1,12 @@
+# description: Documents with the tag that hang on no document with the same tag through 'exists because of' or 'describes solution for'
+# param: tag (text)  Tag of the release, for example release-1
+SELECT ?tag ?document WHERE {
+  ?document u:document ?document ; u:tag ?tag ; a ?type .
+  ?type a u:DocumentType .
+  FILTER (?type != o:business-requirement)
+  MINUS {
+    ?part u:document ?document ; o:derives-from|o:resolves ?target .
+    ?target u:document ?td . ?td u:tag ?tag .
+  }
+}
+ORDER BY ?document

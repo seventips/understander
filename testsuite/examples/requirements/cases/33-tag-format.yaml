@@ -1,0 +1,22 @@
+name: 'Format of a tag: SPEC-01 has the tag release 1 with a space, FR-01 a list as an entry under tags'
+changes:
+- file: solution/specifications/A11Y/SPEC-01.md
+  replace: '  - release-1'
+  with: '  - release 1'
+- file: discovery/features/A11Y/FR-01.md
+  replace: '  - release-1'
+  with: "  - release-1\n  - [release, 1]"
+expect:
+  codes:
+  - E-TAG-FORMAT
+  - E-TAG-UNKNOWN
+  findings:
+  - code: E-TAG-FORMAT
+    file: discovery/features/A11Y/FR-01.md
+    line: 6
+  - code: E-TAG-FORMAT
+    file: solution/specifications/A11Y/SPEC-01.md
+    line: 6
+  - code: E-TAG-UNKNOWN
+    file: solution/specifications/A11Y/SPEC-01.md
+    line: 6

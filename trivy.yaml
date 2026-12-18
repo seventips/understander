@@ -1,0 +1,7 @@
+# Licence categories for make audit. make audit fails for each licence that Trivy does not count
+# as permissive, notice or unencumbered. Trivy knows MIT-0 (cffi) and PSF-2.0
+# (typing_extensions) by name, but puts them in no category.
+license:
+  permissive:
+    - MIT-0
+    - PSF-2.0

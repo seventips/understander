@@ -1,0 +1,1527 @@
+[
+  {
+    "request": {},
+    "result": [
+      {
+        "id": "A11Y/ADR-01",
+        "title": "Native HTML form elements in the registration",
+        "type": "architecture-decision-record",
+        "type_label": "Architecture decision",
+        "owner": "engineering",
+        "tags": [],
+        "file": "solution/decisions/A11Y/ADR-01.md"
+      },
+      {
+        "id": "A11Y/BR-01",
+        "title": "Make products accessible to people with disabilities",
+        "type": "business-requirement",
+        "type_label": "Business goal",
+        "owner": "business",
+        "tags": [
+          "release-1"
+        ],
+        "file": "discovery/goals/A11Y/BR-01.md"
+      },
+      {
+        "id": "A11Y/BR-02",
+        "title": "Protect personal data on shared devices",
+        "type": "business-requirement",
+        "type_label": "Business goal",
+        "owner": "business",
+        "tags": [],
+        "file": "discovery/goals/A11Y/BR-02.md"
+      },
+      {
+        "id": "A11Y/FR-01",
+        "title": "Registration form for screen readers",
+        "type": "functional-requirement",
+        "type_label": "Functional requirement",
+        "owner": "business",
+        "tags": [
+          "release-1"
+        ],
+        "file": "discovery/features/A11Y/FR-01.md"
+      },
+      {
+        "id": "A11Y/FR-02",
+        "title": "Operate the registration fully with the keyboard",
+        "type": "functional-requirement",
+        "type_label": "Functional requirement",
+        "owner": "business",
+        "tags": [
+          "release-1"
+        ],
+        "file": "discovery/features/A11Y/FR-02.md"
+      },
+      {
+        "id": "A11Y/FR-03",
+        "title": "Picture puzzle with audio alternative",
+        "type": "functional-requirement",
+        "type_label": "Functional requirement",
+        "owner": "business",
+        "tags": [],
+        "file": "discovery/features/A11Y/FR-03.md"
+      },
+      {
+        "id": "A11Y/FR-04",
+        "title": "Protection against automated sign-ups without a puzzle",
+        "type": "functional-requirement",
+        "type_label": "Functional requirement",
+        "owner": "business",
+        "tags": [],
+        "file": "discovery/features/A11Y/FR-04.md"
+      },
+      {
+        "id": "A11Y/NFR-01",
+        "title": "Conformance with WCAG 2.2 at level AA",
+        "type": "non-functional-requirement",
+        "type_label": "Non-functional requirement",
+        "owner": "governance",
+        "tags": [],
+        "file": "discovery/constraints/A11Y/NFR-01.md"
+      },
+      {
+        "id": "A11Y/NFR-02",
+        "title": "Cancel the registration after ten minutes without input",
+        "type": "non-functional-requirement",
+        "type_label": "Non-functional requirement",
+        "owner": "governance",
+        "tags": [],
+        "file": "discovery/constraints/A11Y/NFR-02.md"
+      },
+      {
+        "id": "A11Y/SPEC-01",
+        "title": "Registration form",
+        "type": "specification",
+        "type_label": "Specification",
+        "owner": "engineering",
+        "tags": [
+          "release-1"
+        ],
+        "file": "solution/specifications/A11Y/SPEC-01.md"
+      },
+      {
+        "id": "A11Y/SPEC-02",
+        "title": "Error messages in the registration form",
+        "type": "specification",
+        "type_label": "Specification",
+        "owner": "engineering",
+        "tags": [],
+        "file": "solution/specifications/A11Y/SPEC-02.md"
+      },
+      {
+        "id": "A11Y/SPEC-03",
+        "title": "Time check on submit",
+        "type": "specification",
+        "type_label": "Specification",
+        "owner": "engineering",
+        "tags": [],
+        "file": "solution/specifications/A11Y/SPEC-03.md"
+      },
+      {
+        "id": "A11Y/SPEC-04",
+        "title": "Picture puzzle with a sequence of numbers read aloud",
+        "type": "specification",
+        "type_label": "Specification",
+        "owner": "engineering",
+        "tags": [],
+        "file": "solution/specifications/A11Y/SPEC-04.md"
+      },
+      {
+        "id": "A11Y/SR-01",
+        "title": "Complete the registration with a screen reader",
+        "type": "stakeholder-requirement",
+        "type_label": "Stakeholder requirement",
+        "owner": "business",
+        "tags": [
+          "release-1"
+        ],
+        "file": "discovery/needs/A11Y/SR-01.md"
+      },
+      {
+        "id": "A11Y/SR-02",
+        "title": "Operate the registration with the keyboard only",
+        "type": "stakeholder-requirement",
+        "type_label": "Stakeholder requirement",
+        "owner": "business",
+        "tags": [],
+        "file": "discovery/needs/A11Y/SR-02.md"
+      },
+      {
+        "id": "A11Y/SR-03",
+        "title": "Understand explainer videos without sound",
+        "type": "stakeholder-requirement",
+        "type_label": "Stakeholder requirement",
+        "owner": "business",
+        "tags": [],
+        "file": "discovery/needs/A11Y/SR-03.md"
+      },
+      {
+        "id": "A11Y/SR-04",
+        "title": "A cancelled registration leaves no data behind",
+        "type": "stakeholder-requirement",
+        "type_label": "Stakeholder requirement",
+        "owner": "business",
+        "tags": [],
+        "file": "discovery/needs/A11Y/SR-04.md"
+      },
+      {
+        "id": "doc/wiki/concepts/raw/accessibility-concept",
+        "title": "Accessibility concept",
+        "type": "concept",
+        "type_label": "Concept",
+        "owner": null,
+        "tags": [],
+        "file": "wiki/concepts/raw/accessibility-concept.md"
+      }
+    ]
+  },
+  {
+    "request": {
+      "type": [
+        "functional-requirement",
+        "specification"
+      ]
+    },
+    "result": [
+      {
+        "id": "A11Y/FR-01",
+        "title": "Registration form for screen readers",
+        "type": "functional-requirement",
+        "type_label": "Functional requirement",
+        "owner": "business",
+        "tags": [
+          "release-1"
+        ],
+        "file": "discovery/features/A11Y/FR-01.md"
+      },
+      {
+        "id": "A11Y/FR-02",
+        "title": "Operate the registration fully with the keyboard",
+        "type": "functional-requirement",
+        "type_label": "Functional requirement",
+        "owner": "business",
+        "tags": [
+          "release-1"
+        ],
+        "file": "discovery/features/A11Y/FR-02.md"
+      },
+      {
+        "id": "A11Y/FR-03",
+        "title": "Picture puzzle with audio alternative",
+        "type": "functional-requirement",
+        "type_label": "Functional requirement",
+        "owner": "business",
+        "tags": [],
+        "file": "discovery/features/A11Y/FR-03.md"
+      },
+      {
+        "id": "A11Y/FR-04",
+        "title": "Protection against automated sign-ups without a puzzle",
+        "type": "functional-requirement",
+        "type_label": "Functional requirement",
+        "owner": "business",
+        "tags": [],
+        "file": "discovery/features/A11Y/FR-04.md"
+      },
+      {
+        "id": "A11Y/SPEC-01",
+        "title": "Registration form",
+        "type": "specification",
+        "type_label": "Specification",
+        "owner": "engineering",
+        "tags": [
+          "release-1"
+        ],
+        "file": "solution/specifications/A11Y/SPEC-01.md"
+      },
+      {
+        "id": "A11Y/SPEC-02",
+        "title": "Error messages in the registration form",
+        "type": "specification",
+        "type_label": "Specification",
+        "owner": "engineering",
+        "tags": [],
+        "file": "solution/specifications/A11Y/SPEC-02.md"
+      },
+      {
+        "id": "A11Y/SPEC-03",
+        "title": "Time check on submit",
+        "type": "specification",
+        "type_label": "Specification",
+        "owner": "engineering",
+        "tags": [],
+        "file": "solution/specifications/A11Y/SPEC-03.md"
+      },
+      {
+        "id": "A11Y/SPEC-04",
+        "title": "Picture puzzle with a sequence of numbers read aloud",
+        "type": "specification",
+        "type_label": "Specification",
+        "owner": "engineering",
+        "tags": [],
+        "file": "solution/specifications/A11Y/SPEC-04.md"
+      }
+    ]
+  },
+  {
+    "request": {
+      "namespace": [
+        "A11Y"
+      ]
+    },
+    "result": [
+      {
+        "id": "A11Y/ADR-01",
+        "title": "Native HTML form elements in the registration",
+        "type": "architecture-decision-record",
+        "type_label": "Architecture decision",
+        "owner": "engineering",
+        "tags": [],
+        "file": "solution/decisions/A11Y/ADR-01.md"
+      },
+      {
+        "id": "A11Y/BR-01",
+        "title": "Make products accessible to people with disabilities",
+        "type": "business-requirement",
+        "type_label": "Business goal",
+        "owner": "business",
+        "tags": [
+          "release-1"
+        ],
+        "file": "discovery/goals/A11Y/BR-01.md"
+      },
+      {
+        "id": "A11Y/BR-02",
+        "title": "Protect personal data on shared devices",
+        "type": "business-requirement",
+        "type_label": "Business goal",
+        "owner": "business",
+        "tags": [],
+        "file": "discovery/goals/A11Y/BR-02.md"
+      },
+      {
+        "id": "A11Y/FR-01",
+        "title": "Registration form for screen readers",
+        "type": "functional-requirement",
+        "type_label": "Functional requirement",
+        "owner": "business",
+        "tags": [
+          "release-1"
+        ],
+        "file": "discovery/features/A11Y/FR-01.md"
+      },
+      {
+        "id": "A11Y/FR-02",
+        "title": "Operate the registration fully with the keyboard",
+        "type": "functional-requirement",
+        "type_label": "Functional requirement",
+        "owner": "business",
+        "tags": [
+          "release-1"
+        ],
+        "file": "discovery/features/A11Y/FR-02.md"
+      },
+      {
+        "id": "A11Y/FR-03",
+        "title": "Picture puzzle with audio alternative",
+        "type": "functional-requirement",
+        "type_label": "Functional requirement",
+        "owner": "business",
+        "tags": [],
+        "file": "discovery/features/A11Y/FR-03.md"
+      },
+      {
+        "id": "A11Y/FR-04",
+        "title": "Protection against automated sign-ups without a puzzle",
+        "type": "functional-requirement",
+        "type_label": "Functional requirement",
+        "owner": "business",
+        "tags": [],
+        "file": "discovery/features/A11Y/FR-04.md"
+      },
+      {
+        "id": "A11Y/NFR-01",
+        "title": "Conformance with WCAG 2.2 at level AA",
+        "type": "non-functional-requirement",
+        "type_label": "Non-functional requirement",
+        "owner": "governance",
+        "tags": [],
+        "file": "discovery/constraints/A11Y/NFR-01.md"
+      },
+      {
+        "id": "A11Y/NFR-02",
+        "title": "Cancel the registration after ten minutes without input",
+        "type": "non-functional-requirement",
+        "type_label": "Non-functional requirement",
+        "owner": "governance",
+        "tags": [],
+        "file": "discovery/constraints/A11Y/NFR-02.md"
+      },
+      {
+        "id": "A11Y/SPEC-01",
+        "title": "Registration form",
+        "type": "specification",
+        "type_label": "Specification",
+        "owner": "engineering",
+        "tags": [
+          "release-1"
+        ],
+        "file": "solution/specifications/A11Y/SPEC-01.md"
+      },
+      {
+        "id": "A11Y/SPEC-02",
+        "title": "Error messages in the registration form",
+        "type": "specification",
+        "type_label": "Specification",
+        "owner": "engineering",
+        "tags": [],
+        "file": "solution/specifications/A11Y/SPEC-02.md"
+      },
+      {
+        "id": "A11Y/SPEC-03",
+        "title": "Time check on submit",
+        "type": "specification",
+        "type_label": "Specification",
+        "owner": "engineering",
+        "tags": [],
+        "file": "solution/specifications/A11Y/SPEC-03.md"
+      },
+      {
+        "id": "A11Y/SPEC-04",
+        "title": "Picture puzzle with a sequence of numbers read aloud",
+        "type": "specification",
+        "type_label": "Specification",
+        "owner": "engineering",
+        "tags": [],
+        "file": "solution/specifications/A11Y/SPEC-04.md"
+      },
+      {
+        "id": "A11Y/SR-01",
+        "title": "Complete the registration with a screen reader",
+        "type": "stakeholder-requirement",
+        "type_label": "Stakeholder requirement",
+        "owner": "business",
+        "tags": [
+          "release-1"
+        ],
+        "file": "discovery/needs/A11Y/SR-01.md"
+      },
+      {
+        "id": "A11Y/SR-02",
+        "title": "Operate the registration with the keyboard only",
+        "type": "stakeholder-requirement",
+        "type_label": "Stakeholder requirement",
+        "owner": "business",
+        "tags": [],
+        "file": "discovery/needs/A11Y/SR-02.md"
+      },
+      {
+        "id": "A11Y/SR-03",
+        "title": "Understand explainer videos without sound",
+        "type": "stakeholder-requirement",
+        "type_label": "Stakeholder requirement",
+        "owner": "business",
+        "tags": [],
+        "file": "discovery/needs/A11Y/SR-03.md"
+      },
+      {
+        "id": "A11Y/SR-04",
+        "title": "A cancelled registration leaves no data behind",
+        "type": "stakeholder-requirement",
+        "type_label": "Stakeholder requirement",
+        "owner": "business",
+        "tags": [],
+        "file": "discovery/needs/A11Y/SR-04.md"
+      }
+    ]
+  },
+  {
+    "request": {
+      "owner": [
+        "business"
+      ]
+    },
+    "result": [
+      {
+        "id": "A11Y/BR-01",
+        "title": "Make products accessible to people with disabilities",
+        "type": "business-requirement",
+        "type_label": "Business goal",
+        "owner": "business",
+        "tags": [
+          "release-1"
+        ],
+        "file": "discovery/goals/A11Y/BR-01.md"
+      },
+      {
+        "id": "A11Y/BR-02",
+        "title": "Protect personal data on shared devices",
+        "type": "business-requirement",
+        "type_label": "Business goal",
+        "owner": "business",
+        "tags": [],
+        "file": "discovery/goals/A11Y/BR-02.md"
+      },
+      {
+        "id": "A11Y/FR-01",
+        "title": "Registration form for screen readers",
+        "type": "functional-requirement",
+        "type_label": "Functional requirement",
+        "owner": "business",
+        "tags": [
+          "release-1"
+        ],
+        "file": "discovery/features/A11Y/FR-01.md"
+      },
+      {
+        "id": "A11Y/FR-02",
+        "title": "Operate the registration fully with the keyboard",
+        "type": "functional-requirement",
+        "type_label": "Functional requirement",
+        "owner": "business",
+        "tags": [
+          "release-1"
+        ],
+        "file": "discovery/features/A11Y/FR-02.md"
+      },
+      {
+        "id": "A11Y/FR-03",
+        "title": "Picture puzzle with audio alternative",
+        "type": "functional-requirement",
+        "type_label": "Functional requirement",
+        "owner": "business",
+        "tags": [],
+        "file": "discovery/features/A11Y/FR-03.md"
+      },
+      {
+        "id": "A11Y/FR-04",
+        "title": "Protection against automated sign-ups without a puzzle",
+        "type": "functional-requirement",
+        "type_label": "Functional requirement",
+        "owner": "business",
+        "tags": [],
+        "file": "discovery/features/A11Y/FR-04.md"
+      },
+      {
+        "id": "A11Y/SR-01",
+        "title": "Complete the registration with a screen reader",
+        "type": "stakeholder-requirement",
+        "type_label": "Stakeholder requirement",
+        "owner": "business",
+        "tags": [
+          "release-1"
+        ],
+        "file": "discovery/needs/A11Y/SR-01.md"
+      },
+      {
+        "id": "A11Y/SR-02",
+        "title": "Operate the registration with the keyboard only",
+        "type": "stakeholder-requirement",
+        "type_label": "Stakeholder requirement",
+        "owner": "business",
+        "tags": [],
+        "file": "discovery/needs/A11Y/SR-02.md"
+      },
+      {
+        "id": "A11Y/SR-03",
+        "title": "Understand explainer videos without sound",
+        "type": "stakeholder-requirement",
+        "type_label": "Stakeholder requirement",
+        "owner": "business",
+        "tags": [],
+        "file": "discovery/needs/A11Y/SR-03.md"
+      },
+      {
+        "id": "A11Y/SR-04",
+        "title": "A cancelled registration leaves no data behind",
+        "type": "stakeholder-requirement",
+        "type_label": "Stakeholder requirement",
+        "owner": "business",
+        "tags": [],
+        "file": "discovery/needs/A11Y/SR-04.md"
+      }
+    ]
+  },
+  {
+    "request": {
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": [
+      {
+        "id": "A11Y/BR-01",
+        "title": "Make products accessible to people with disabilities",
+        "type": "business-requirement",
+        "type_label": "Business goal",
+        "owner": "business",
+        "tags": [
+          "release-1"
+        ],
+        "file": "discovery/goals/A11Y/BR-01.md"
+      },
+      {
+        "id": "A11Y/FR-01",
+        "title": "Registration form for screen readers",
+        "type": "functional-requirement",
+        "type_label": "Functional requirement",
+        "owner": "business",
+        "tags": [
+          "release-1"
+        ],
+        "file": "discovery/features/A11Y/FR-01.md"
+      },
+      {
+        "id": "A11Y/FR-02",
+        "title": "Operate the registration fully with the keyboard",
+        "type": "functional-requirement",
+        "type_label": "Functional requirement",
+        "owner": "business",
+        "tags": [
+          "release-1"
+        ],
+        "file": "discovery/features/A11Y/FR-02.md"
+      },
+      {
+        "id": "A11Y/SPEC-01",
+        "title": "Registration form",
+        "type": "specification",
+        "type_label": "Specification",
+        "owner": "engineering",
+        "tags": [
+          "release-1"
+        ],
+        "file": "solution/specifications/A11Y/SPEC-01.md"
+      },
+      {
+        "id": "A11Y/SR-01",
+        "title": "Complete the registration with a screen reader",
+        "type": "stakeholder-requirement",
+        "type_label": "Stakeholder requirement",
+        "owner": "business",
+        "tags": [
+          "release-1"
+        ],
+        "file": "discovery/needs/A11Y/SR-01.md"
+      }
+    ]
+  },
+  {
+    "request": {
+      "owner": [
+        "business",
+        "engineering"
+      ],
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": [
+      {
+        "id": "A11Y/BR-01",
+        "title": "Make products accessible to people with disabilities",
+        "type": "business-requirement",
+        "type_label": "Business goal",
+        "owner": "business",
+        "tags": [
+          "release-1"
+        ],
+        "file": "discovery/goals/A11Y/BR-01.md"
+      },
+      {
+        "id": "A11Y/FR-01",
+        "title": "Registration form for screen readers",
+        "type": "functional-requirement",
+        "type_label": "Functional requirement",
+        "owner": "business",
+        "tags": [
+          "release-1"
+        ],
+        "file": "discovery/features/A11Y/FR-01.md"
+      },
+      {
+        "id": "A11Y/FR-02",
+        "title": "Operate the registration fully with the keyboard",
+        "type": "functional-requirement",
+        "type_label": "Functional requirement",
+        "owner": "business",
+        "tags": [
+          "release-1"
+        ],
+        "file": "discovery/features/A11Y/FR-02.md"
+      },
+      {
+        "id": "A11Y/SPEC-01",
+        "title": "Registration form",
+        "type": "specification",
+        "type_label": "Specification",
+        "owner": "engineering",
+        "tags": [
+          "release-1"
+        ],
+        "file": "solution/specifications/A11Y/SPEC-01.md"
+      },
+      {
+        "id": "A11Y/SR-01",
+        "title": "Complete the registration with a screen reader",
+        "type": "stakeholder-requirement",
+        "type_label": "Stakeholder requirement",
+        "owner": "business",
+        "tags": [
+          "release-1"
+        ],
+        "file": "discovery/needs/A11Y/SR-01.md"
+      }
+    ]
+  },
+  {
+    "request": {
+      "group_by": "type"
+    },
+    "result": [
+      {
+        "group": "architecture-decision-record",
+        "documents": [
+          {
+            "id": "A11Y/ADR-01",
+            "title": "Native HTML form elements in the registration",
+            "type": "architecture-decision-record",
+            "type_label": "Architecture decision",
+            "owner": "engineering",
+            "tags": [],
+            "file": "solution/decisions/A11Y/ADR-01.md"
+          }
+        ]
+      },
+      {
+        "group": "business-requirement",
+        "documents": [
+          {
+            "id": "A11Y/BR-01",
+            "title": "Make products accessible to people with disabilities",
+            "type": "business-requirement",
+            "type_label": "Business goal",
+            "owner": "business",
+            "tags": [
+              "release-1"
+            ],
+            "file": "discovery/goals/A11Y/BR-01.md"
+          },
+          {
+            "id": "A11Y/BR-02",
+            "title": "Protect personal data on shared devices",
+            "type": "business-requirement",
+            "type_label": "Business goal",
+            "owner": "business",
+            "tags": [],
+            "file": "discovery/goals/A11Y/BR-02.md"
+          }
+        ]
+      },
+      {
+        "group": "concept",
+        "documents": [
+          {
+            "id": "doc/wiki/concepts/raw/accessibility-concept",
+            "title": "Accessibility concept",
+            "type": "concept",
+            "type_label": "Concept",
+            "owner": null,
+            "tags": [],
+            "file": "wiki/concepts/raw/accessibility-concept.md"
+          }
+        ]
+      },
+      {
+        "group": "functional-requirement",
+        "documents": [
+          {
+            "id": "A11Y/FR-01",
+            "title": "Registration form for screen readers",
+            "type": "functional-requirement",
+            "type_label": "Functional requirement",
+            "owner": "business",
+            "tags": [
+              "release-1"
+            ],
+            "file": "discovery/features/A11Y/FR-01.md"
+          },
+          {
+            "id": "A11Y/FR-02",
+            "title": "Operate the registration fully with the keyboard",
+            "type": "functional-requirement",
+            "type_label": "Functional requirement",
+            "owner": "business",
+            "tags": [
+              "release-1"
+            ],
+            "file": "discovery/features/A11Y/FR-02.md"
+          },
+          {
+            "id": "A11Y/FR-03",
+            "title": "Picture puzzle with audio alternative",
+            "type": "functional-requirement",
+            "type_label": "Functional requirement",
+            "owner": "business",
+            "tags": [],
+            "file": "discovery/features/A11Y/FR-03.md"
+          },
+          {
+            "id": "A11Y/FR-04",
+            "title": "Protection against automated sign-ups without a puzzle",
+            "type": "functional-requirement",
+            "type_label": "Functional requirement",
+            "owner": "business",
+            "tags": [],
+            "file": "discovery/features/A11Y/FR-04.md"
+          }
+        ]
+      },
+      {
+        "group": "non-functional-requirement",
+        "documents": [
+          {
+            "id": "A11Y/NFR-01",
+            "title": "Conformance with WCAG 2.2 at level AA",
+            "type": "non-functional-requirement",
+            "type_label": "Non-functional requirement",
+            "owner": "governance",
+            "tags": [],
+            "file": "discovery/constraints/A11Y/NFR-01.md"
+          },
+          {
+            "id": "A11Y/NFR-02",
+            "title": "Cancel the registration after ten minutes without input",
+            "type": "non-functional-requirement",
+            "type_label": "Non-functional requirement",
+            "owner": "governance",
+            "tags": [],
+            "file": "discovery/constraints/A11Y/NFR-02.md"
+          }
+        ]
+      },
+      {
+        "group": "specification",
+        "documents": [
+          {
+            "id": "A11Y/SPEC-01",
+            "title": "Registration form",
+            "type": "specification",
+            "type_label": "Specification",
+            "owner": "engineering",
+            "tags": [
+              "release-1"
+            ],
+            "file": "solution/specifications/A11Y/SPEC-01.md"
+          },
+          {
+            "id": "A11Y/SPEC-02",
+            "title": "Error messages in the registration form",
+            "type": "specification",
+            "type_label": "Specification",
+            "owner": "engineering",
+            "tags": [],
+            "file": "solution/specifications/A11Y/SPEC-02.md"
+          },
+          {
+            "id": "A11Y/SPEC-03",
+            "title": "Time check on submit",
+            "type": "specification",
+            "type_label": "Specification",
+            "owner": "engineering",
+            "tags": [],
+            "file": "solution/specifications/A11Y/SPEC-03.md"
+          },
+          {
+            "id": "A11Y/SPEC-04",
+            "title": "Picture puzzle with a sequence of numbers read aloud",
+            "type": "specification",
+            "type_label": "Specification",
+            "owner": "engineering",
+            "tags": [],
+            "file": "solution/specifications/A11Y/SPEC-04.md"
+          }
+        ]
+      },
+      {
+        "group": "stakeholder-requirement",
+        "documents": [
+          {
+            "id": "A11Y/SR-01",
+            "title": "Complete the registration with a screen reader",
+            "type": "stakeholder-requirement",
+            "type_label": "Stakeholder requirement",
+            "owner": "business",
+            "tags": [
+              "release-1"
+            ],
+            "file": "discovery/needs/A11Y/SR-01.md"
+          },
+          {
+            "id": "A11Y/SR-02",
+            "title": "Operate the registration with the keyboard only",
+            "type": "stakeholder-requirement",
+            "type_label": "Stakeholder requirement",
+            "owner": "business",
+            "tags": [],
+            "file": "discovery/needs/A11Y/SR-02.md"
+          },
+          {
+            "id": "A11Y/SR-03",
+            "title": "Understand explainer videos without sound",
+            "type": "stakeholder-requirement",
+            "type_label": "Stakeholder requirement",
+            "owner": "business",
+            "tags": [],
+            "file": "discovery/needs/A11Y/SR-03.md"
+          },
+          {
+            "id": "A11Y/SR-04",
+            "title": "A cancelled registration leaves no data behind",
+            "type": "stakeholder-requirement",
+            "type_label": "Stakeholder requirement",
+            "owner": "business",
+            "tags": [],
+            "file": "discovery/needs/A11Y/SR-04.md"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "group_by": "namespace"
+    },
+    "result": [
+      {
+        "group": "A11Y",
+        "documents": [
+          {
+            "id": "A11Y/ADR-01",
+            "title": "Native HTML form elements in the registration",
+            "type": "architecture-decision-record",
+            "type_label": "Architecture decision",
+            "owner": "engineering",
+            "tags": [],
+            "file": "solution/decisions/A11Y/ADR-01.md"
+          },
+          {
+            "id": "A11Y/BR-01",
+            "title": "Make products accessible to people with disabilities",
+            "type": "business-requirement",
+            "type_label": "Business goal",
+            "owner": "business",
+            "tags": [
+              "release-1"
+            ],
+            "file": "discovery/goals/A11Y/BR-01.md"
+          },
+          {
+            "id": "A11Y/BR-02",
+            "title": "Protect personal data on shared devices",
+            "type": "business-requirement",
+            "type_label": "Business goal",
+            "owner": "business",
+            "tags": [],
+            "file": "discovery/goals/A11Y/BR-02.md"
+          },
+          {
+            "id": "A11Y/FR-01",
+            "title": "Registration form for screen readers",
+            "type": "functional-requirement",
+            "type_label": "Functional requirement",
+            "owner": "business",
+            "tags": [
+              "release-1"
+            ],
+            "file": "discovery/features/A11Y/FR-01.md"
+          },
+          {
+            "id": "A11Y/FR-02",
+            "title": "Operate the registration fully with the keyboard",
+            "type": "functional-requirement",
+            "type_label": "Functional requirement",
+            "owner": "business",
+            "tags": [
+              "release-1"
+            ],
+            "file": "discovery/features/A11Y/FR-02.md"
+          },
+          {
+            "id": "A11Y/FR-03",
+            "title": "Picture puzzle with audio alternative",
+            "type": "functional-requirement",
+            "type_label": "Functional requirement",
+            "owner": "business",
+            "tags": [],
+            "file": "discovery/features/A11Y/FR-03.md"
+          },
+          {
+            "id": "A11Y/FR-04",
+            "title": "Protection against automated sign-ups without a puzzle",
+            "type": "functional-requirement",
+            "type_label": "Functional requirement",
+            "owner": "business",
+            "tags": [],
+            "file": "discovery/features/A11Y/FR-04.md"
+          },
+          {
+            "id": "A11Y/NFR-01",
+            "title": "Conformance with WCAG 2.2 at level AA",
+            "type": "non-functional-requirement",
+            "type_label": "Non-functional requirement",
+            "owner": "governance",
+            "tags": [],
+            "file": "discovery/constraints/A11Y/NFR-01.md"
+          },
+          {
+            "id": "A11Y/NFR-02",
+            "title": "Cancel the registration after ten minutes without input",
+            "type": "non-functional-requirement",
+            "type_label": "Non-functional requirement",
+            "owner": "governance",
+            "tags": [],
+            "file": "discovery/constraints/A11Y/NFR-02.md"
+          },
+          {
+            "id": "A11Y/SPEC-01",
+            "title": "Registration form",
+            "type": "specification",
+            "type_label": "Specification",
+            "owner": "engineering",
+            "tags": [
+              "release-1"
+            ],
+            "file": "solution/specifications/A11Y/SPEC-01.md"
+          },
+          {
+            "id": "A11Y/SPEC-02",
+            "title": "Error messages in the registration form",
+            "type": "specification",
+            "type_label": "Specification",
+            "owner": "engineering",
+            "tags": [],
+            "file": "solution/specifications/A11Y/SPEC-02.md"
+          },
+          {
+            "id": "A11Y/SPEC-03",
+            "title": "Time check on submit",
+            "type": "specification",
+            "type_label": "Specification",
+            "owner": "engineering",
+            "tags": [],
+            "file": "solution/specifications/A11Y/SPEC-03.md"
+          },
+          {
+            "id": "A11Y/SPEC-04",
+            "title": "Picture puzzle with a sequence of numbers read aloud",
+            "type": "specification",
+            "type_label": "Specification",
+            "owner": "engineering",
+            "tags": [],
+            "file": "solution/specifications/A11Y/SPEC-04.md"
+          },
+          {
+            "id": "A11Y/SR-01",
+            "title": "Complete the registration with a screen reader",
+            "type": "stakeholder-requirement",
+            "type_label": "Stakeholder requirement",
+            "owner": "business",
+            "tags": [
+              "release-1"
+            ],
+            "file": "discovery/needs/A11Y/SR-01.md"
+          },
+          {
+            "id": "A11Y/SR-02",
+            "title": "Operate the registration with the keyboard only",
+            "type": "stakeholder-requirement",
+            "type_label": "Stakeholder requirement",
+            "owner": "business",
+            "tags": [],
+            "file": "discovery/needs/A11Y/SR-02.md"
+          },
+          {
+            "id": "A11Y/SR-03",
+            "title": "Understand explainer videos without sound",
+            "type": "stakeholder-requirement",
+            "type_label": "Stakeholder requirement",
+            "owner": "business",
+            "tags": [],
+            "file": "discovery/needs/A11Y/SR-03.md"
+          },
+          {
+            "id": "A11Y/SR-04",
+            "title": "A cancelled registration leaves no data behind",
+            "type": "stakeholder-requirement",
+            "type_label": "Stakeholder requirement",
+            "owner": "business",
+            "tags": [],
+            "file": "discovery/needs/A11Y/SR-04.md"
+          }
+        ]
+      },
+      {
+        "group": null,
+        "documents": [
+          {
+            "id": "doc/wiki/concepts/raw/accessibility-concept",
+            "title": "Accessibility concept",
+            "type": "concept",
+            "type_label": "Concept",
+            "owner": null,
+            "tags": [],
+            "file": "wiki/concepts/raw/accessibility-concept.md"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "group_by": "owner"
+    },
+    "result": [
+      {
+        "group": "business",
+        "documents": [
+          {
+            "id": "A11Y/BR-01",
+            "title": "Make products accessible to people with disabilities",
+            "type": "business-requirement",
+            "type_label": "Business goal",
+            "owner": "business",
+            "tags": [
+              "release-1"
+            ],
+            "file": "discovery/goals/A11Y/BR-01.md"
+          },
+          {
+            "id": "A11Y/BR-02",
+            "title": "Protect personal data on shared devices",
+            "type": "business-requirement",
+            "type_label": "Business goal",
+            "owner": "business",
+            "tags": [],
+            "file": "discovery/goals/A11Y/BR-02.md"
+          },
+          {
+            "id": "A11Y/FR-01",
+            "title": "Registration form for screen readers",
+            "type": "functional-requirement",
+            "type_label": "Functional requirement",
+            "owner": "business",
+            "tags": [
+              "release-1"
+            ],
+            "file": "discovery/features/A11Y/FR-01.md"
+          },
+          {
+            "id": "A11Y/FR-02",
+            "title": "Operate the registration fully with the keyboard",
+            "type": "functional-requirement",
+            "type_label": "Functional requirement",
+            "owner": "business",
+            "tags": [
+              "release-1"
+            ],
+            "file": "discovery/features/A11Y/FR-02.md"
+          },
+          {
+            "id": "A11Y/FR-03",
+            "title": "Picture puzzle with audio alternative",
+            "type": "functional-requirement",
+            "type_label": "Functional requirement",
+            "owner": "business",
+            "tags": [],
+            "file": "discovery/features/A11Y/FR-03.md"
+          },
+          {
+            "id": "A11Y/FR-04",
+            "title": "Protection against automated sign-ups without a puzzle",
+            "type": "functional-requirement",
+            "type_label": "Functional requirement",
+            "owner": "business",
+            "tags": [],
+            "file": "discovery/features/A11Y/FR-04.md"
+          },
+          {
+            "id": "A11Y/SR-01",
+            "title": "Complete the registration with a screen reader",
+            "type": "stakeholder-requirement",
+            "type_label": "Stakeholder requirement",
+            "owner": "business",
+            "tags": [
+              "release-1"
+            ],
+            "file": "discovery/needs/A11Y/SR-01.md"
+          },
+          {
+            "id": "A11Y/SR-02",
+            "title": "Operate the registration with the keyboard only",
+            "type": "stakeholder-requirement",
+            "type_label": "Stakeholder requirement",
+            "owner": "business",
+            "tags": [],
+            "file": "discovery/needs/A11Y/SR-02.md"
+          },
+          {
+            "id": "A11Y/SR-03",
+            "title": "Understand explainer videos without sound",
+            "type": "stakeholder-requirement",
+            "type_label": "Stakeholder requirement",
+            "owner": "business",
+            "tags": [],
+            "file": "discovery/needs/A11Y/SR-03.md"
+          },
+          {
+            "id": "A11Y/SR-04",
+            "title": "A cancelled registration leaves no data behind",
+            "type": "stakeholder-requirement",
+            "type_label": "Stakeholder requirement",
+            "owner": "business",
+            "tags": [],
+            "file": "discovery/needs/A11Y/SR-04.md"
+          }
+        ]
+      },
+      {
+        "group": "engineering",
+        "documents": [
+          {
+            "id": "A11Y/ADR-01",
+            "title": "Native HTML form elements in the registration",
+            "type": "architecture-decision-record",
+            "type_label": "Architecture decision",
+            "owner": "engineering",
+            "tags": [],
+            "file": "solution/decisions/A11Y/ADR-01.md"
+          },
+          {
+            "id": "A11Y/SPEC-01",
+            "title": "Registration form",
+            "type": "specification",
+            "type_label": "Specification",
+            "owner": "engineering",
+            "tags": [
+              "release-1"
+            ],
+            "file": "solution/specifications/A11Y/SPEC-01.md"
+          },
+          {
+            "id": "A11Y/SPEC-02",
+            "title": "Error messages in the registration form",
+            "type": "specification",
+            "type_label": "Specification",
+            "owner": "engineering",
+            "tags": [],
+            "file": "solution/specifications/A11Y/SPEC-02.md"
+          },
+          {
+            "id": "A11Y/SPEC-03",
+            "title": "Time check on submit",
+            "type": "specification",
+            "type_label": "Specification",
+            "owner": "engineering",
+            "tags": [],
+            "file": "solution/specifications/A11Y/SPEC-03.md"
+          },
+          {
+            "id": "A11Y/SPEC-04",
+            "title": "Picture puzzle with a sequence of numbers read aloud",
+            "type": "specification",
+            "type_label": "Specification",
+            "owner": "engineering",
+            "tags": [],
+            "file": "solution/specifications/A11Y/SPEC-04.md"
+          }
+        ]
+      },
+      {
+        "group": "governance",
+        "documents": [
+          {
+            "id": "A11Y/NFR-01",
+            "title": "Conformance with WCAG 2.2 at level AA",
+            "type": "non-functional-requirement",
+            "type_label": "Non-functional requirement",
+            "owner": "governance",
+            "tags": [],
+            "file": "discovery/constraints/A11Y/NFR-01.md"
+          },
+          {
+            "id": "A11Y/NFR-02",
+            "title": "Cancel the registration after ten minutes without input",
+            "type": "non-functional-requirement",
+            "type_label": "Non-functional requirement",
+            "owner": "governance",
+            "tags": [],
+            "file": "discovery/constraints/A11Y/NFR-02.md"
+          }
+        ]
+      },
+      {
+        "group": null,
+        "documents": [
+          {
+            "id": "doc/wiki/concepts/raw/accessibility-concept",
+            "title": "Accessibility concept",
+            "type": "concept",
+            "type_label": "Concept",
+            "owner": null,
+            "tags": [],
+            "file": "wiki/concepts/raw/accessibility-concept.md"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "group_by": "tag"
+    },
+    "result": [
+      {
+        "group": "release-1",
+        "documents": [
+          {
+            "id": "A11Y/BR-01",
+            "title": "Make products accessible to people with disabilities",
+            "type": "business-requirement",
+            "type_label": "Business goal",
+            "owner": "business",
+            "tags": [
+              "release-1"
+            ],
+            "file": "discovery/goals/A11Y/BR-01.md"
+          },
+          {
+            "id": "A11Y/FR-01",
+            "title": "Registration form for screen readers",
+            "type": "functional-requirement",
+            "type_label": "Functional requirement",
+            "owner": "business",
+            "tags": [
+              "release-1"
+            ],
+            "file": "discovery/features/A11Y/FR-01.md"
+          },
+          {
+            "id": "A11Y/FR-02",
+            "title": "Operate the registration fully with the keyboard",
+            "type": "functional-requirement",
+            "type_label": "Functional requirement",
+            "owner": "business",
+            "tags": [
+              "release-1"
+            ],
+            "file": "discovery/features/A11Y/FR-02.md"
+          },
+          {
+            "id": "A11Y/SPEC-01",
+            "title": "Registration form",
+            "type": "specification",
+            "type_label": "Specification",
+            "owner": "engineering",
+            "tags": [
+              "release-1"
+            ],
+            "file": "solution/specifications/A11Y/SPEC-01.md"
+          },
+          {
+            "id": "A11Y/SR-01",
+            "title": "Complete the registration with a screen reader",
+            "type": "stakeholder-requirement",
+            "type_label": "Stakeholder requirement",
+            "owner": "business",
+            "tags": [
+              "release-1"
+            ],
+            "file": "discovery/needs/A11Y/SR-01.md"
+          }
+        ]
+      },
+      {
+        "group": null,
+        "documents": [
+          {
+            "id": "A11Y/ADR-01",
+            "title": "Native HTML form elements in the registration",
+            "type": "architecture-decision-record",
+            "type_label": "Architecture decision",
+            "owner": "engineering",
+            "tags": [],
+            "file": "solution/decisions/A11Y/ADR-01.md"
+          },
+          {
+            "id": "A11Y/BR-02",
+            "title": "Protect personal data on shared devices",
+            "type": "business-requirement",
+            "type_label": "Business goal",
+            "owner": "business",
+            "tags": [],
+            "file": "discovery/goals/A11Y/BR-02.md"
+          },
+          {
+            "id": "A11Y/FR-03",
+            "title": "Picture puzzle with audio alternative",
+            "type": "functional-requirement",
+            "type_label": "Functional requirement",
+            "owner": "business",
+            "tags": [],
+            "file": "discovery/features/A11Y/FR-03.md"
+          },
+          {
+            "id": "A11Y/FR-04",
+            "title": "Protection against automated sign-ups without a puzzle",
+            "type": "functional-requirement",
+            "type_label": "Functional requirement",
+            "owner": "business",
+            "tags": [],
+            "file": "discovery/features/A11Y/FR-04.md"
+          },
+          {
+            "id": "A11Y/NFR-01",
+            "title": "Conformance with WCAG 2.2 at level AA",
+            "type": "non-functional-requirement",
+            "type_label": "Non-functional requirement",
+            "owner": "governance",
+            "tags": [],
+            "file": "discovery/constraints/A11Y/NFR-01.md"
+          },
+          {
+            "id": "A11Y/NFR-02",
+            "title": "Cancel the registration after ten minutes without input",
+            "type": "non-functional-requirement",
+            "type_label": "Non-functional requirement",
+            "owner": "governance",
+            "tags": [],
+            "file": "discovery/constraints/A11Y/NFR-02.md"
+          },
+          {
+            "id": "A11Y/SPEC-02",
+            "title": "Error messages in the registration form",
+            "type": "specification",
+            "type_label": "Specification",
+            "owner": "engineering",
+            "tags": [],
+            "file": "solution/specifications/A11Y/SPEC-02.md"
+          },
+          {
+            "id": "A11Y/SPEC-03",
+            "title": "Time check on submit",
+            "type": "specification",
+            "type_label": "Specification",
+            "owner": "engineering",
+            "tags": [],
+            "file": "solution/specifications/A11Y/SPEC-03.md"
+          },
+          {
+            "id": "A11Y/SPEC-04",
+            "title": "Picture puzzle with a sequence of numbers read aloud",
+            "type": "specification",
+            "type_label": "Specification",
+            "owner": "engineering",
+            "tags": [],
+            "file": "solution/specifications/A11Y/SPEC-04.md"
+          },
+          {
+            "id": "A11Y/SR-02",
+            "title": "Operate the registration with the keyboard only",
+            "type": "stakeholder-requirement",
+            "type_label": "Stakeholder requirement",
+            "owner": "business",
+            "tags": [],
+            "file": "discovery/needs/A11Y/SR-02.md"
+          },
+          {
+            "id": "A11Y/SR-03",
+            "title": "Understand explainer videos without sound",
+            "type": "stakeholder-requirement",
+            "type_label": "Stakeholder requirement",
+            "owner": "business",
+            "tags": [],
+            "file": "discovery/needs/A11Y/SR-03.md"
+          },
+          {
+            "id": "A11Y/SR-04",
+            "title": "A cancelled registration leaves no data behind",
+            "type": "stakeholder-requirement",
+            "type_label": "Stakeholder requirement",
+            "owner": "business",
+            "tags": [],
+            "file": "discovery/needs/A11Y/SR-04.md"
+          },
+          {
+            "id": "doc/wiki/concepts/raw/accessibility-concept",
+            "title": "Accessibility concept",
+            "type": "concept",
+            "type_label": "Concept",
+            "owner": null,
+            "tags": [],
+            "file": "wiki/concepts/raw/accessibility-concept.md"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "type": [
+        "specification"
+      ],
+      "group_by": "tag"
+    },
+    "result": [
+      {
+        "group": "release-1",
+        "documents": [
+          {
+            "id": "A11Y/SPEC-01",
+            "title": "Registration form",
+            "type": "specification",
+            "type_label": "Specification",
+            "owner": "engineering",
+            "tags": [
+              "release-1"
+            ],
+            "file": "solution/specifications/A11Y/SPEC-01.md"
+          }
+        ]
+      },
+      {
+        "group": null,
+        "documents": [
+          {
+            "id": "A11Y/SPEC-02",
+            "title": "Error messages in the registration form",
+            "type": "specification",
+            "type_label": "Specification",
+            "owner": "engineering",
+            "tags": [],
+            "file": "solution/specifications/A11Y/SPEC-02.md"
+          },
+          {
+            "id": "A11Y/SPEC-03",
+            "title": "Time check on submit",
+            "type": "specification",
+            "type_label": "Specification",
+            "owner": "engineering",
+            "tags": [],
+            "file": "solution/specifications/A11Y/SPEC-03.md"
+          },
+          {
+            "id": "A11Y/SPEC-04",
+            "title": "Picture puzzle with a sequence of numbers read aloud",
+            "type": "specification",
+            "type_label": "Specification",
+            "owner": "engineering",
+            "tags": [],
+            "file": "solution/specifications/A11Y/SPEC-04.md"
+          }
+        ]
+      }
+    ]
+  }
+]

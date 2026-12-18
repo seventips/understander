@@ -1,0 +1,15 @@
+name: 'Required: ADR-01 without cause'
+changes:
+- file: solution/decisions/A11Y/ADR-01.md
+  replace: |
+    exists because of:
+      - "[[A11Y/FR-01]]"
+      - "[[A11Y/FR-02]]"
+  with: ''
+expect:
+  codes:
+  - E-REL-REQUIRED
+  findings:
+  - code: E-REL-REQUIRED
+    file: solution/decisions/A11Y/ADR-01.md
+    line: 1

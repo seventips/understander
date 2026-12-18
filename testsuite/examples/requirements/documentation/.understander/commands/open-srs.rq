@@ -1,0 +1,7 @@
+# description: Valid stakeholder requirements that no valid FR or NFR refers to with 'exists because of' yet
+SELECT ?sr WHERE {
+  ?sr a o:stakeholder-requirement .
+  MINUS { ?replaced o:supersedes ?sr }
+  MINUS { ?a o:derives-from ?sr ; u:document ?ad . MINUS { ?n o:supersedes ?ad } }
+}
+ORDER BY ?sr

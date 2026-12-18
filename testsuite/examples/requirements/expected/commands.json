@@ -1,0 +1,476 @@
+[
+  {
+    "command": "open-srs",
+    "args": [],
+    "result": {
+      "head": {
+        "vars": [
+          "sr"
+        ]
+      },
+      "results": {
+        "bindings": [
+          {
+            "sr": {
+              "type": "uri",
+              "value": "https://example.org/simulation/A11Y/SR-03"
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "command": "open-acs",
+    "args": [],
+    "result": {
+      "head": {
+        "vars": [
+          "sr",
+          "ac"
+        ]
+      },
+      "results": {
+        "bindings": [
+          {
+            "sr": {
+              "type": "uri",
+              "value": "https://example.org/simulation/A11Y/SR-03"
+            },
+            "ac": {
+              "type": "uri",
+              "value": "https://example.org/simulation/A11Y/SR-03#ac-1"
+            }
+          },
+          {
+            "sr": {
+              "type": "uri",
+              "value": "https://example.org/simulation/A11Y/SR-04"
+            },
+            "ac": {
+              "type": "uri",
+              "value": "https://example.org/simulation/A11Y/SR-04#ac-2"
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "command": "open-replaced",
+    "args": [],
+    "result": {
+      "head": {
+        "vars": [
+          "source",
+          "field",
+          "target",
+          "successor"
+        ]
+      },
+      "results": {
+        "bindings": [
+          {
+            "source": {
+              "type": "uri",
+              "value": "https://example.org/simulation/A11Y/SPEC-04"
+            },
+            "field": {
+              "type": "literal",
+              "value": "describes solution for"
+            },
+            "target": {
+              "type": "uri",
+              "value": "https://example.org/simulation/A11Y/FR-03"
+            },
+            "successor": {
+              "type": "uri",
+              "value": "https://example.org/simulation/A11Y/FR-04"
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "command": "release-gaps",
+    "args": [
+      "release-1"
+    ],
+    "result": {
+      "head": {
+        "vars": [
+          "tag",
+          "document"
+        ]
+      },
+      "results": {
+        "bindings": [
+          {
+            "tag": {
+              "type": "literal",
+              "value": "release-1"
+            },
+            "document": {
+              "type": "uri",
+              "value": "https://example.org/simulation/A11Y/FR-02"
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "command": "release-gaps",
+    "args": [
+      "release-2"
+    ],
+    "result": {
+      "head": {
+        "vars": [
+          "tag",
+          "document"
+        ]
+      },
+      "results": {
+        "bindings": []
+      }
+    }
+  },
+  {
+    "command": "in-conflict",
+    "args": [
+      "A11Y/ADR-01"
+    ],
+    "result": {
+      "head": {
+        "vars": [
+          "id",
+          "counterpart",
+          "noted_in"
+        ]
+      },
+      "results": {
+        "bindings": []
+      }
+    }
+  },
+  {
+    "command": "in-conflict",
+    "args": [
+      "A11Y/BR-01"
+    ],
+    "result": {
+      "head": {
+        "vars": [
+          "id",
+          "counterpart",
+          "noted_in"
+        ]
+      },
+      "results": {
+        "bindings": []
+      }
+    }
+  },
+  {
+    "command": "in-conflict",
+    "args": [
+      "A11Y/BR-02"
+    ],
+    "result": {
+      "head": {
+        "vars": [
+          "id",
+          "counterpart",
+          "noted_in"
+        ]
+      },
+      "results": {
+        "bindings": []
+      }
+    }
+  },
+  {
+    "command": "in-conflict",
+    "args": [
+      "A11Y/FR-01"
+    ],
+    "result": {
+      "head": {
+        "vars": [
+          "id",
+          "counterpart",
+          "noted_in"
+        ]
+      },
+      "results": {
+        "bindings": []
+      }
+    }
+  },
+  {
+    "command": "in-conflict",
+    "args": [
+      "A11Y/FR-02"
+    ],
+    "result": {
+      "head": {
+        "vars": [
+          "id",
+          "counterpart",
+          "noted_in"
+        ]
+      },
+      "results": {
+        "bindings": []
+      }
+    }
+  },
+  {
+    "command": "in-conflict",
+    "args": [
+      "A11Y/FR-03"
+    ],
+    "result": {
+      "head": {
+        "vars": [
+          "id",
+          "counterpart",
+          "noted_in"
+        ]
+      },
+      "results": {
+        "bindings": []
+      }
+    }
+  },
+  {
+    "command": "in-conflict",
+    "args": [
+      "A11Y/FR-04"
+    ],
+    "result": {
+      "head": {
+        "vars": [
+          "id",
+          "counterpart",
+          "noted_in"
+        ]
+      },
+      "results": {
+        "bindings": []
+      }
+    }
+  },
+  {
+    "command": "in-conflict",
+    "args": [
+      "A11Y/NFR-01"
+    ],
+    "result": {
+      "head": {
+        "vars": [
+          "id",
+          "counterpart",
+          "noted_in"
+        ]
+      },
+      "results": {
+        "bindings": [
+          {
+            "id": {
+              "type": "uri",
+              "value": "https://example.org/simulation/A11Y/NFR-01"
+            },
+            "counterpart": {
+              "type": "uri",
+              "value": "https://example.org/simulation/A11Y/NFR-02"
+            },
+            "noted_in": {
+              "type": "uri",
+              "value": "https://example.org/simulation/A11Y/NFR-02"
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "command": "in-conflict",
+    "args": [
+      "A11Y/NFR-02"
+    ],
+    "result": {
+      "head": {
+        "vars": [
+          "id",
+          "counterpart",
+          "noted_in"
+        ]
+      },
+      "results": {
+        "bindings": [
+          {
+            "id": {
+              "type": "uri",
+              "value": "https://example.org/simulation/A11Y/NFR-02"
+            },
+            "counterpart": {
+              "type": "uri",
+              "value": "https://example.org/simulation/A11Y/NFR-01"
+            },
+            "noted_in": {
+              "type": "uri",
+              "value": "https://example.org/simulation/A11Y/NFR-02"
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "command": "in-conflict",
+    "args": [
+      "A11Y/SPEC-01"
+    ],
+    "result": {
+      "head": {
+        "vars": [
+          "id",
+          "counterpart",
+          "noted_in"
+        ]
+      },
+      "results": {
+        "bindings": []
+      }
+    }
+  },
+  {
+    "command": "in-conflict",
+    "args": [
+      "A11Y/SPEC-02"
+    ],
+    "result": {
+      "head": {
+        "vars": [
+          "id",
+          "counterpart",
+          "noted_in"
+        ]
+      },
+      "results": {
+        "bindings": []
+      }
+    }
+  },
+  {
+    "command": "in-conflict",
+    "args": [
+      "A11Y/SPEC-03"
+    ],
+    "result": {
+      "head": {
+        "vars": [
+          "id",
+          "counterpart",
+          "noted_in"
+        ]
+      },
+      "results": {
+        "bindings": []
+      }
+    }
+  },
+  {
+    "command": "in-conflict",
+    "args": [
+      "A11Y/SPEC-04"
+    ],
+    "result": {
+      "head": {
+        "vars": [
+          "id",
+          "counterpart",
+          "noted_in"
+        ]
+      },
+      "results": {
+        "bindings": []
+      }
+    }
+  },
+  {
+    "command": "in-conflict",
+    "args": [
+      "A11Y/SR-01"
+    ],
+    "result": {
+      "head": {
+        "vars": [
+          "id",
+          "counterpart",
+          "noted_in"
+        ]
+      },
+      "results": {
+        "bindings": []
+      }
+    }
+  },
+  {
+    "command": "in-conflict",
+    "args": [
+      "A11Y/SR-02"
+    ],
+    "result": {
+      "head": {
+        "vars": [
+          "id",
+          "counterpart",
+          "noted_in"
+        ]
+      },
+      "results": {
+        "bindings": []
+      }
+    }
+  },
+  {
+    "command": "in-conflict",
+    "args": [
+      "A11Y/SR-03"
+    ],
+    "result": {
+      "head": {
+        "vars": [
+          "id",
+          "counterpart",
+          "noted_in"
+        ]
+      },
+      "results": {
+        "bindings": []
+      }
+    }
+  },
+  {
+    "command": "in-conflict",
+    "args": [
+      "A11Y/SR-04"
+    ],
+    "result": {
+      "head": {
+        "vars": [
+          "id",
+          "counterpart",
+          "noted_in"
+        ]
+      },
+      "results": {
+        "bindings": []
+      }
+    }
+  }
+]

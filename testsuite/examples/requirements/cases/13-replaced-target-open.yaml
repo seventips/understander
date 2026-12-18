@@ -1,0 +1,25 @@
+name: 'Reference to a replaced document as an open item: SPEC-02 describes the solution for FR-03 and mentions FR-03'
+changes:
+- file: solution/specifications/A11Y/SPEC-02.md
+  replace: |
+    describes solution for:
+      - "[[A11Y/FR-01]]"
+  with: |
+    describes solution for:
+      - "[[A11Y/FR-01]]"
+      - "[[A11Y/FR-03]]"
+- file: solution/specifications/A11Y/SPEC-02.md
+  replace: |
+    each entry jumps to the affected field.
+  with: |
+    each entry jumps to the affected field.
+
+    ## Notes
+
+    The validation on leaving a field comes from [[A11Y/FR-03]].
+expect:
+  codes: []
+  findings: []
+  open_replaced:
+  - A11Y/SPEC-02
+  - A11Y/SPEC-04

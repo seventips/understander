@@ -1,0 +1,12 @@
+name: 'Incompatible: AC3 of SR-01 applies if AC2 and does not apply if AC2'
+changes:
+- file: discovery/needs/A11Y/SR-01.md
+  replace: '(applies if:: [[A11Y/SR-01#^ac-2|AC2]]) ^ac-3'
+  with: '(applies if:: [[A11Y/SR-01#^ac-2|AC2]]) (does not apply if:: [[A11Y/SR-01#^ac-2|AC2]]) ^ac-3'
+expect:
+  codes:
+  - E-REL-CONFLICT
+  findings:
+  - code: E-REL-CONFLICT
+    file: discovery/needs/A11Y/SR-01.md
+    line: 20

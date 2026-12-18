@@ -1,0 +1,40 @@
+name: 'Block IDs like in Obsidian: two IDs for one paragraph, an ID after the front matter, a list with an ID at the list item and two IDs at the list and an indented ID line after an empty line'
+changes:
+- file: solution/specifications/A11Y/SPEC-01.md
+  replace: |
+    ---
+
+    # Registration form
+  with: |
+    ---
+
+    ^dec-40
+
+    # Registration form
+- file: solution/specifications/A11Y/SPEC-01.md
+  replace: |
+    The button “Register” comes next.
+  with: |
+    The button “Register” comes next. ^dec-30
+
+    ^dec-31
+
+    - The focus stays visible. ^dec-32
+
+    ^dec-33
+
+    ^dec-34
+
+    The button is only active with valid input. ^dec-35
+
+      ^dec-36
+expect:
+  codes:
+  - E-BLOCK-ID-POSITION
+  findings:
+  - code: E-BLOCK-ID-POSITION
+    file: solution/specifications/A11Y/SPEC-01.md
+    line: 30
+  - code: E-BLOCK-ID-POSITION
+    file: solution/specifications/A11Y/SPEC-01.md
+    line: 36

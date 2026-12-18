@@ -1,0 +1,12 @@
+name: 'Block ID without hyphen: ^ac1 instead of ^ac-1 in SR-03'
+changes:
+- file: discovery/needs/A11Y/SR-03.md
+  replace: ^ac-1
+  with: ^ac1
+expect:
+  codes:
+  - E-BLOCK-TYPE
+  findings:
+  - code: E-BLOCK-TYPE
+    file: discovery/needs/A11Y/SR-03.md
+    line: 16

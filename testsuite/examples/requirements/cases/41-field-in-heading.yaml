@@ -1,0 +1,30 @@
+name: 'Field in a heading: SR-01 names ''exists because of'' and an unknown field with a link in headings'
+changes:
+- file: discovery/needs/A11Y/SR-01.md
+  replace: |
+    ## Acceptance criteria
+  with: |
+    ## Acceptance criteria (exists because of:: [[A11Y/BR-02]]) (state:: draft)
+- file: discovery/needs/A11Y/SR-01.md
+  replace: |
+    without having to recognize a picture. ^ac-4
+  with: |
+    without having to recognize a picture. ^ac-4
+
+    ## Origin [source:: [[accessibility-concept]]]
+
+    The requirement comes from the user interviews.
+
+    ## Example `(exists because of:: [[A11Y/BR-02]])`
+
+    A field in a code span is not a field.
+expect:
+  codes:
+  - E-FIELD-IN-HEADING
+  findings:
+  - code: E-FIELD-IN-HEADING
+    file: discovery/needs/A11Y/SR-01.md
+    line: 16
+  - code: E-FIELD-IN-HEADING
+    file: discovery/needs/A11Y/SR-01.md
+    line: 23

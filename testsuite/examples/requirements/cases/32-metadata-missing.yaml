@@ -1,0 +1,19 @@
+name: 'Required metadata: concepts need id, owner and tags, the accessibility concept has no front matter'
+changes:
+- file: understander.yml
+  replace: '  concept: { path: wiki/concepts/raw, label: Concept, color: "#f5f5f5" }'
+  with: '  concept: { path: wiki/concepts/raw, label: Concept, color: "#f5f5f5", required_metadata: [id, owner, tags] }'
+expect:
+  codes:
+  - E-ID-MISSING
+  - E-METADATA-MISSING
+  findings:
+  - code: E-ID-MISSING
+    file: wiki/concepts/raw/accessibility-concept.md
+    line: 1
+  - code: E-METADATA-MISSING
+    file: wiki/concepts/raw/accessibility-concept.md
+    line: 1
+  - code: E-METADATA-MISSING
+    file: wiki/concepts/raw/accessibility-concept.md
+    line: 1

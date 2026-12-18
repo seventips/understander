@@ -1,0 +1,10 @@
+name: 'Mentions without target: SR-02 embeds a picture and mentions a note outside the read paths'
+changes:
+- file: discovery/needs/A11Y/SR-02.md
+  replace: |
+    exclusively with the keyboard.
+  with: |
+    exclusively with the keyboard. ![[registration-flow.png]] shows the flow, the terms are in the [[Glossary]].
+expect:
+  codes: []
+  findings: []

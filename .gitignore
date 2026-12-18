@@ -1,0 +1,34 @@
+# Local files of understander: graph, cache, pictures
+**/.understander/local/
+
+# Settings of Obsidian, created when an example is opened as a vault
+**/.obsidian/
+
+# Python
+__pycache__/
+.venv/
+.venv-oldest/
+.venv-intel-mac-*/
+.python-intel-mac/
+*.egg-info/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+
+# Copies and results of mutmut
+/mutants/
+
+# Instructions for AI agents stay on the computers of the maintainers
+/CLAUDE.md
+/AGENTS.md
+/.claude/
+/.agents/
+/.codex/
+CLAUDE.local.md
+
+.DS_Store
+
+# Working files, such as exports of the C4 views
+temp/

@@ -1,0 +1,94 @@
+[
+  {
+    "request": {},
+    "result": {
+      "documents": 18,
+      "blocks": 32,
+      "relationships": 39,
+      "by_type": {
+        "architecture-decision-record": 1,
+        "business-requirement": 2,
+        "concept": 1,
+        "functional-requirement": 4,
+        "non-functional-requirement": 2,
+        "specification": 4,
+        "stakeholder-requirement": 4
+      },
+      "by_namespace": {
+        "A11Y": 17
+      },
+      "by_owner": {
+        "business": 10,
+        "engineering": 5,
+        "governance": 2
+      },
+      "by_tag": {
+        "release-1": 5
+      },
+      "untagged": 13,
+      "by_block_type": {
+        "acceptance-criterion": 19,
+        "assumption": 1,
+        "claim": 2,
+        "decision": 2,
+        "definition": 1,
+        "metric": 2,
+        "out-of-scope": 1,
+        "question": 1,
+        "quote": 2,
+        "rationale": 1
+      },
+      "by_relation": {
+        "applies-if": 1,
+        "conflicts-with": 1,
+        "constrained-by": 3,
+        "derives-from": 17,
+        "fulfills": 8,
+        "informed-by": 1,
+        "quotes": 1,
+        "resolves": 5,
+        "supersedes": 1,
+        "supports": 1
+      }
+    }
+  },
+  {
+    "request": {
+      "tag": "release-1"
+    },
+    "result": {
+      "documents": 5,
+      "blocks": 12,
+      "relationships": 8,
+      "by_type": {
+        "business-requirement": 1,
+        "functional-requirement": 2,
+        "specification": 1,
+        "stakeholder-requirement": 1
+      },
+      "by_namespace": {
+        "A11Y": 5
+      },
+      "by_owner": {
+        "business": 4,
+        "engineering": 1
+      },
+      "by_tag": {
+        "release-1": 5
+      },
+      "untagged": 0,
+      "by_block_type": {
+        "acceptance-criterion": 9,
+        "claim": 1,
+        "metric": 1,
+        "quote": 1
+      },
+      "by_relation": {
+        "applies-if": 1,
+        "derives-from": 2,
+        "fulfills": 3,
+        "resolves": 2
+      }
+    }
+  }
+]

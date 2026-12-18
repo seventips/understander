@@ -1,0 +1,74 @@
+name: 'Block ID without block: earlier IDs of a table and a paragraph, before a line of text, also directly below a heading and between two lines of a paragraph, at the end of a line before further text of the same paragraph; the ID after the front matter names it without a finding'
+changes:
+- file: solution/specifications/A11Y/SPEC-01.md
+  replace: |
+    | Email    | yes      | Email address  |
+    | Password | yes      | Password       |
+  with: |
+    | Email    | yes ^dec-10 | Email address  |
+    | Password | yes      | Password       | ^dec-11
+- file: solution/specifications/A11Y/SPEC-01.md
+  replace: |
+    | Name     | no       | Display name   |
+  with: |
+    | Name     | no       | Display name   | ^dec-1
+- file: solution/specifications/A11Y/SPEC-01.md
+  replace: |
+    The button “Register” comes next.
+  with: |
+    The button “Register” comes next. ^dec-2
+
+    ^dec-3
+
+    ^dec-4
+    After an error, the focus jumps to the first field with an error.
+
+    ^dec-5
+    - The button “Cancel” comes after “Register”.
+
+    ## Errors
+    ^dec-6
+    A message appears below the field.
+
+    The message names the error.
+    ^dec-7
+    It also says how the person fixes it.
+
+    The field gets a red frame. ^dec-8
+    The frame stays until the error is fixed. ^dec-9
+- file: discovery/needs/A11Y/SR-02.md
+  replace: |
+    ---
+
+    # Operate the registration with the keyboard only
+  with: |
+    ---
+
+    ^clm-9
+
+    # Operate the registration with the keyboard only
+expect:
+  codes:
+  - E-BLOCK-ID-POSITION
+  findings:
+  - code: E-BLOCK-ID-POSITION
+    file: solution/specifications/A11Y/SPEC-01.md
+    line: 22
+  - code: E-BLOCK-ID-POSITION
+    file: solution/specifications/A11Y/SPEC-01.md
+    line: 23
+  - code: E-BLOCK-ID-POSITION
+    file: solution/specifications/A11Y/SPEC-01.md
+    line: 28
+  - code: E-BLOCK-ID-POSITION
+    file: solution/specifications/A11Y/SPEC-01.md
+    line: 32
+  - code: E-BLOCK-ID-POSITION
+    file: solution/specifications/A11Y/SPEC-01.md
+    line: 39
+  - code: E-BLOCK-ID-POSITION
+    file: solution/specifications/A11Y/SPEC-01.md
+    line: 43
+  - code: E-BLOCK-ID-POSITION
+    file: solution/specifications/A11Y/SPEC-01.md
+    line: 46

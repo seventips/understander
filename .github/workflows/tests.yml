@@ -1,0 +1,50 @@
+# The checks of make lint and make test on macOS with Apple silicon and with an Intel processor
+# and on Windows with an x64 and with an ARM processor. Each platform runs the oldest Python that
+# understander supports there, 3.11 or on Windows with an ARM processor 3.12, and NEWEST from the
+# Makefile. The steps call uv directly, because the Windows runners have no make.
+name: Tests
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    # bash stops at the first failing command, also under Windows
+    shell: bash
+
+jobs:
+  audit:
+    uses: ./.github/workflows/audit.yml
+
+  test:
+    name: ${{ matrix.os }}, Python ${{ matrix.python }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, windows-latest]
+        python: ["3.11", "3.15"]
+        include:
+          - { os: macos-15-intel, python: "3.11" }
+          - { os: macos-15-intel, python: "3.15" }
+          - { os: windows-11-arm, python: "3.12" }
+          - { os: windows-11-arm, python: "3.15" }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Lint
+        run: |
+          uv run --locked ruff format --check
+          uv run --locked ruff check
+          uv run --locked ty check src
+      - name: Test
+        run: uv run --locked pytest

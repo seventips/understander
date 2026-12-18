@@ -1,0 +1,22 @@
+name: 'Cycle across two types: BR-01 exists because of SR-01, SR-01 exists because of BR-01'
+changes:
+- file: discovery/goals/A11Y/BR-01.md
+  replace: |
+    exists because of:
+  with: |
+    exists because of:
+      - "[[A11Y/SR-01]]"
+expect:
+  codes:
+  - E-REL-CYCLE
+  - E-REL-TYPE
+  findings:
+  - code: E-REL-CYCLE
+    file: discovery/goals/A11Y/BR-01.md
+    line: 9
+  - code: E-REL-TYPE
+    file: discovery/goals/A11Y/BR-01.md
+    line: 9
+  - code: E-REL-CYCLE
+    file: discovery/needs/A11Y/SR-01.md
+    line: 9

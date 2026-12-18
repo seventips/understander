@@ -1,0 +1,6 @@
+# description: Observations from maintenance logs that no decision and no instruction refers to yet
+SELECT ?log ?observation ?text WHERE {
+  ?observation a o:claim ; u:document ?log ; u:text ?text .
+  MINUS { ?x o:derives-from|o:informed-by ?observation }
+}
+ORDER BY ?log ?observation ?text

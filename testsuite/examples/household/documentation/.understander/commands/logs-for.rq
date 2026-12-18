@@ -1,0 +1,7 @@
+# description: Maintenance logs for an instruction with their observations
+# param: instruction  ID of an instruction
+SELECT ?instruction ?log ?observation ?text WHERE {
+  ?log o:performed-per ?instruction .
+  OPTIONAL { ?observation a o:claim ; u:document ?log ; u:text ?text . }
+}
+ORDER BY ?log ?observation ?text

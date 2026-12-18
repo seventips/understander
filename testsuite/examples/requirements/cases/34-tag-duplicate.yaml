@@ -1,0 +1,16 @@
+name: 'Duplicate tag: SPEC-01 has release-1 and #Release-1, Obsidian ignores upper and lower case'
+changes:
+- file: solution/specifications/A11Y/SPEC-01.md
+  replace: '  - release-1'
+  with: "  - release-1\n  - \"#Release-1\""
+expect:
+  codes:
+  - E-TAG-DUPLICATE
+  - E-TAG-UNKNOWN
+  findings:
+  - code: E-TAG-DUPLICATE
+    file: solution/specifications/A11Y/SPEC-01.md
+    line: 6
+  - code: E-TAG-UNKNOWN
+    file: solution/specifications/A11Y/SPEC-01.md
+    line: 6

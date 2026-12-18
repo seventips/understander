@@ -1,0 +1,31 @@
+# Git hooks for prek. Set up once per clone in the root folder:
+#   uv tool install prek
+#   prek install
+# The hooks check the files of the package and use the versions of ruff and ty from uv.lock.
+# The specification and the reference data stay as they are.
+exclude: ^(spec|testsuite)/
+repos:
+  - repo: builtin
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+        # Babel ends the catalogs with an empty line; make extract writes them
+        exclude: \.pot?$
+  - repo: local
+    hooks:
+      - id: ruff-format
+        name: ruff format
+        entry: uv run --frozen ruff format --check
+        language: system
+        types: [python]
+      - id: ruff-check
+        name: ruff check
+        entry: uv run --frozen ruff check
+        language: system
+        types: [python]
+      - id: ty
+        name: ty
+        entry: uv run --frozen ty check src
+        language: system
+        types: [python]
+        pass_filenames: false

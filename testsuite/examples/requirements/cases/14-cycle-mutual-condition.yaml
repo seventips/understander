@@ -1,0 +1,17 @@
+name: 'Mutual condition: AC2 of SR-01 applies if AC3, AC3 applies if AC2'
+changes:
+- file: discovery/needs/A11Y/SR-01.md
+  replace: |2
+     ^ac-2
+  with: |2
+     (applies if:: [[A11Y/SR-01#^ac-3|AC3]]) ^ac-2
+expect:
+  codes:
+  - E-REL-CYCLE
+  findings:
+  - code: E-REL-CYCLE
+    file: discovery/needs/A11Y/SR-01.md
+    line: 19
+  - code: E-REL-CYCLE
+    file: discovery/needs/A11Y/SR-01.md
+    line: 20

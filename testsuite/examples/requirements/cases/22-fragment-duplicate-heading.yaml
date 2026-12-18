@@ -1,0 +1,18 @@
+name: 'Same fragment of two headings: FR-04 has the section Open questions twice'
+changes:
+- file: discovery/features/A11Y/FR-04.md
+  replace: |
+    the system rejects the registration. ^ac-2
+  with: |
+    the system rejects the registration. ^ac-2
+
+    ## Open  questions
+
+    Who measures the three seconds, the browser or the server? ^oq-2
+expect:
+  codes:
+  - E-FRAGMENT-DUPLICATE
+  findings:
+  - code: E-FRAGMENT-DUPLICATE
+    file: discovery/features/A11Y/FR-04.md
+    line: 37

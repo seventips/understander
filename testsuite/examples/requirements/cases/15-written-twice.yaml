@@ -1,0 +1,19 @@
+name: 'Relationship in both directions written twice: NFR-01 and NFR-02 are in conflict with each other'
+changes:
+- file: discovery/constraints/A11Y/NFR-01.md
+  replace: |
+    owner: governance
+  with: |
+    owner: governance
+    in conflict with:
+      - "[[A11Y/NFR-02]]"
+expect:
+  codes:
+  - E-REL-TWICE
+  findings:
+  - code: E-REL-TWICE
+    file: discovery/constraints/A11Y/NFR-01.md
+    line: 7
+  - code: E-REL-TWICE
+    file: discovery/constraints/A11Y/NFR-02.md
+    line: 11

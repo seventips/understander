@@ -1,0 +1,11 @@
+# description: Relationships of valid documents that point to a replaced document or one of its parts
+SELECT ?source ?field ?target ?successor WHERE {
+  ?s ?p ?target ; u:document ?source .
+  ?p a u:Relation ; rdfs:label ?field .
+  # Excluded are the replacement itself and a conflict with the replaced document
+  FILTER (?p NOT IN (o:supersedes, o:conflicts-with))
+  ?target u:document ?td .
+  ?successor o:supersedes ?td .
+  MINUS { ?x o:supersedes ?source }
+}
+ORDER BY ?source ?target

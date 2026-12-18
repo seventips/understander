@@ -1,0 +1,12 @@
+name: 'Required at a combination: every FR and NFR implements an acceptance criterion, NFR-01 implements none'
+changes:
+- file: understander.yml
+  replace: '      - { from: [functional-requirement, non-functional-requirement], to: [stakeholder-requirement], to_block: acceptance-criterion }'
+  with: '      - { from: [functional-requirement, non-functional-requirement], to: [stakeholder-requirement], to_block: acceptance-criterion, required: true }'
+expect:
+  codes:
+  - E-REL-REQUIRED
+  findings:
+  - code: E-REL-REQUIRED
+    file: discovery/constraints/A11Y/NFR-01.md
+    line: 1

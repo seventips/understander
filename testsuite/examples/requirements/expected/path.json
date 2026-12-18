@@ -1,0 +1,4261 @@
+[
+  {
+    "request": {
+      "from": "A11Y/ADR-01",
+      "to": "A11Y/BR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-01"
+          },
+          {
+            "source": "A11Y/FR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-02"
+          },
+          {
+            "source": "A11Y/FR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          },
+          {
+            "source": "A11Y/SR-02",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/ADR-01",
+      "to": "A11Y/BR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/ADR-01",
+      "to": "A11Y/FR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/ADR-01",
+      "to": "A11Y/FR-02"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/ADR-01",
+      "to": "A11Y/FR-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/ADR-01",
+      "to": "A11Y/FR-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/ADR-01",
+      "to": "A11Y/NFR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/ADR-01",
+      "to": "A11Y/NFR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/ADR-01",
+      "to": "A11Y/SPEC-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "constrained-by",
+            "target": "A11Y/ADR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/ADR-01",
+      "to": "A11Y/SPEC-02"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-02",
+            "relation": "constrained-by",
+            "target": "A11Y/ADR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/ADR-01",
+      "to": "A11Y/SPEC-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/ADR-01",
+      "to": "A11Y/SPEC-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/ADR-01",
+      "to": "A11Y/SR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-01"
+          },
+          {
+            "source": "A11Y/FR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/ADR-01",
+      "to": "A11Y/SR-02"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-02"
+          },
+          {
+            "source": "A11Y/FR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/ADR-01",
+      "to": "A11Y/SR-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/ADR-01",
+      "to": "A11Y/SR-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-01",
+      "to": "A11Y/ADR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-01"
+          },
+          {
+            "source": "A11Y/FR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-02"
+          },
+          {
+            "source": "A11Y/FR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          },
+          {
+            "source": "A11Y/SR-02",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-01",
+      "to": "A11Y/BR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-01",
+      "to": "A11Y/FR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/FR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-01",
+      "to": "A11Y/FR-02"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/FR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          },
+          {
+            "source": "A11Y/SR-02",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-01",
+      "to": "A11Y/FR-03"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/FR-03",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-01",
+      "to": "A11Y/FR-04"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/FR-04",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/FR-04",
+            "relation": "supersedes",
+            "target": "A11Y/FR-03"
+          },
+          {
+            "source": "A11Y/FR-03",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-01",
+      "to": "A11Y/NFR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          },
+          {
+            "source": "A11Y/SR-02",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-01",
+      "to": "A11Y/NFR-02"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/NFR-02",
+            "relation": "conflicts-with",
+            "target": "A11Y/NFR-01"
+          },
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/NFR-02",
+            "relation": "conflicts-with",
+            "target": "A11Y/NFR-01"
+          },
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          },
+          {
+            "source": "A11Y/SR-02",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-01",
+      "to": "A11Y/SPEC-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "constrained-by",
+            "target": "A11Y/NFR-01"
+          },
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "constrained-by",
+            "target": "A11Y/NFR-01"
+          },
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          },
+          {
+            "source": "A11Y/SR-02",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "resolves",
+            "target": "A11Y/FR-01"
+          },
+          {
+            "source": "A11Y/FR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "resolves",
+            "target": "A11Y/FR-02"
+          },
+          {
+            "source": "A11Y/FR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          },
+          {
+            "source": "A11Y/SR-02",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "constrained-by",
+            "target": "A11Y/ADR-01"
+          },
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-01"
+          },
+          {
+            "source": "A11Y/FR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "constrained-by",
+            "target": "A11Y/ADR-01"
+          },
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-02"
+          },
+          {
+            "source": "A11Y/FR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          },
+          {
+            "source": "A11Y/SR-02",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-01",
+      "to": "A11Y/SPEC-02"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-02",
+            "relation": "resolves",
+            "target": "A11Y/FR-01"
+          },
+          {
+            "source": "A11Y/FR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-02",
+            "relation": "constrained-by",
+            "target": "A11Y/ADR-01"
+          },
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-01"
+          },
+          {
+            "source": "A11Y/FR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-02",
+            "relation": "constrained-by",
+            "target": "A11Y/ADR-01"
+          },
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-02"
+          },
+          {
+            "source": "A11Y/FR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          },
+          {
+            "source": "A11Y/SR-02",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-01",
+      "to": "A11Y/SPEC-03"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-03",
+            "relation": "resolves",
+            "target": "A11Y/FR-04"
+          },
+          {
+            "source": "A11Y/FR-04",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-03",
+            "relation": "resolves",
+            "target": "A11Y/FR-04"
+          },
+          {
+            "source": "A11Y/FR-04",
+            "relation": "supersedes",
+            "target": "A11Y/FR-03"
+          },
+          {
+            "source": "A11Y/FR-03",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-01",
+      "to": "A11Y/SPEC-04"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-04",
+            "relation": "resolves",
+            "target": "A11Y/FR-03"
+          },
+          {
+            "source": "A11Y/FR-03",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-01",
+      "to": "A11Y/SR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-01",
+      "to": "A11Y/SR-02"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SR-02",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-01",
+      "to": "A11Y/SR-03"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SR-03",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-01",
+      "to": "A11Y/SR-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-02",
+      "to": "A11Y/ADR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-02",
+      "to": "A11Y/BR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-02",
+      "to": "A11Y/FR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-02",
+      "to": "A11Y/FR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-02",
+      "to": "A11Y/FR-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-02",
+      "to": "A11Y/FR-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-02",
+      "to": "A11Y/NFR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "conflicts-with",
+            "target": "A11Y/NFR-02"
+          },
+          {
+            "source": "A11Y/NFR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-04"
+          },
+          {
+            "source": "A11Y/SR-04",
+            "relation": "derives-from",
+            "target": "A11Y/BR-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-02",
+      "to": "A11Y/NFR-02"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/NFR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-04"
+          },
+          {
+            "source": "A11Y/SR-04",
+            "relation": "derives-from",
+            "target": "A11Y/BR-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-02",
+      "to": "A11Y/SPEC-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "constrained-by",
+            "target": "A11Y/NFR-01"
+          },
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "conflicts-with",
+            "target": "A11Y/NFR-02"
+          },
+          {
+            "source": "A11Y/NFR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-04"
+          },
+          {
+            "source": "A11Y/SR-04",
+            "relation": "derives-from",
+            "target": "A11Y/BR-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-02",
+      "to": "A11Y/SPEC-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-02",
+      "to": "A11Y/SPEC-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-02",
+      "to": "A11Y/SPEC-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-02",
+      "to": "A11Y/SR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-02",
+      "to": "A11Y/SR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-02",
+      "to": "A11Y/SR-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/BR-02",
+      "to": "A11Y/SR-04"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SR-04",
+            "relation": "derives-from",
+            "target": "A11Y/BR-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-01",
+      "to": "A11Y/ADR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-01",
+      "to": "A11Y/BR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/FR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-01",
+      "to": "A11Y/BR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-01",
+      "to": "A11Y/FR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-01",
+      "to": "A11Y/FR-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-01",
+      "to": "A11Y/FR-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-01",
+      "to": "A11Y/NFR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-01",
+      "to": "A11Y/NFR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-01",
+      "to": "A11Y/SPEC-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "resolves",
+            "target": "A11Y/FR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "constrained-by",
+            "target": "A11Y/ADR-01"
+          },
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-01",
+      "to": "A11Y/SPEC-02"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-02",
+            "relation": "resolves",
+            "target": "A11Y/FR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-02",
+            "relation": "constrained-by",
+            "target": "A11Y/ADR-01"
+          },
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-01",
+      "to": "A11Y/SPEC-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-01",
+      "to": "A11Y/SPEC-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-01",
+      "to": "A11Y/SR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/FR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-01",
+      "to": "A11Y/SR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-01",
+      "to": "A11Y/SR-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-01",
+      "to": "A11Y/SR-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-02",
+      "to": "A11Y/ADR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-02",
+      "to": "A11Y/BR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/FR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          },
+          {
+            "source": "A11Y/SR-02",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-02",
+      "to": "A11Y/BR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-02",
+      "to": "A11Y/FR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-02",
+      "to": "A11Y/FR-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-02",
+      "to": "A11Y/FR-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-02",
+      "to": "A11Y/NFR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-02",
+      "to": "A11Y/NFR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-02",
+      "to": "A11Y/SPEC-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "resolves",
+            "target": "A11Y/FR-02"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "constrained-by",
+            "target": "A11Y/ADR-01"
+          },
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-02",
+      "to": "A11Y/SPEC-02"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-02",
+            "relation": "constrained-by",
+            "target": "A11Y/ADR-01"
+          },
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-02",
+      "to": "A11Y/SPEC-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-02",
+      "to": "A11Y/SPEC-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-02",
+      "to": "A11Y/SR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-02",
+      "to": "A11Y/SR-02"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/FR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-02",
+      "to": "A11Y/SR-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-02",
+      "to": "A11Y/SR-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-03",
+      "to": "A11Y/ADR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-03",
+      "to": "A11Y/BR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/FR-03",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-03",
+      "to": "A11Y/BR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-03",
+      "to": "A11Y/FR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-03",
+      "to": "A11Y/FR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-03",
+      "to": "A11Y/FR-04"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/FR-04",
+            "relation": "supersedes",
+            "target": "A11Y/FR-03"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-03",
+      "to": "A11Y/NFR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-03",
+      "to": "A11Y/NFR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-03",
+      "to": "A11Y/SPEC-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-03",
+      "to": "A11Y/SPEC-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-03",
+      "to": "A11Y/SPEC-03"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-03",
+            "relation": "resolves",
+            "target": "A11Y/FR-04"
+          },
+          {
+            "source": "A11Y/FR-04",
+            "relation": "supersedes",
+            "target": "A11Y/FR-03"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-03",
+      "to": "A11Y/SPEC-04"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-04",
+            "relation": "resolves",
+            "target": "A11Y/FR-03"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-03",
+      "to": "A11Y/SR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/FR-03",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-03",
+      "to": "A11Y/SR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-03",
+      "to": "A11Y/SR-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-03",
+      "to": "A11Y/SR-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-04",
+      "to": "A11Y/ADR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-04",
+      "to": "A11Y/BR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/FR-04",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/FR-04",
+            "relation": "supersedes",
+            "target": "A11Y/FR-03"
+          },
+          {
+            "source": "A11Y/FR-03",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-04",
+      "to": "A11Y/BR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-04",
+      "to": "A11Y/FR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-04",
+      "to": "A11Y/FR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-04",
+      "to": "A11Y/FR-03"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/FR-04",
+            "relation": "supersedes",
+            "target": "A11Y/FR-03"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-04",
+      "to": "A11Y/NFR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-04",
+      "to": "A11Y/NFR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-04",
+      "to": "A11Y/SPEC-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-04",
+      "to": "A11Y/SPEC-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-04",
+      "to": "A11Y/SPEC-03"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-03",
+            "relation": "resolves",
+            "target": "A11Y/FR-04"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-04",
+      "to": "A11Y/SPEC-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-04",
+      "to": "A11Y/SR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/FR-04",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/FR-04",
+            "relation": "supersedes",
+            "target": "A11Y/FR-03"
+          },
+          {
+            "source": "A11Y/FR-03",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-04",
+      "to": "A11Y/SR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-04",
+      "to": "A11Y/SR-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-04",
+      "to": "A11Y/SR-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-01",
+      "to": "A11Y/ADR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-01",
+      "to": "A11Y/BR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          },
+          {
+            "source": "A11Y/SR-02",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-01",
+      "to": "A11Y/BR-02"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "conflicts-with",
+            "target": "A11Y/NFR-02"
+          },
+          {
+            "source": "A11Y/NFR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-04"
+          },
+          {
+            "source": "A11Y/SR-04",
+            "relation": "derives-from",
+            "target": "A11Y/BR-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-01",
+      "to": "A11Y/FR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-01",
+      "to": "A11Y/FR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-01",
+      "to": "A11Y/FR-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-01",
+      "to": "A11Y/FR-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-01",
+      "to": "A11Y/NFR-02"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/NFR-02",
+            "relation": "conflicts-with",
+            "target": "A11Y/NFR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-01",
+      "to": "A11Y/SPEC-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "constrained-by",
+            "target": "A11Y/NFR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-01",
+      "to": "A11Y/SPEC-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-01",
+      "to": "A11Y/SPEC-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-01",
+      "to": "A11Y/SPEC-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-01",
+      "to": "A11Y/SR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-01",
+      "to": "A11Y/SR-02"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-01",
+      "to": "A11Y/SR-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-01",
+      "to": "A11Y/SR-04"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "conflicts-with",
+            "target": "A11Y/NFR-02"
+          },
+          {
+            "source": "A11Y/NFR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-04"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-02",
+      "to": "A11Y/ADR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-02",
+      "to": "A11Y/BR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/NFR-02",
+            "relation": "conflicts-with",
+            "target": "A11Y/NFR-01"
+          },
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/NFR-02",
+            "relation": "conflicts-with",
+            "target": "A11Y/NFR-01"
+          },
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          },
+          {
+            "source": "A11Y/SR-02",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-02",
+      "to": "A11Y/BR-02"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/NFR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-04"
+          },
+          {
+            "source": "A11Y/SR-04",
+            "relation": "derives-from",
+            "target": "A11Y/BR-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-02",
+      "to": "A11Y/FR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-02",
+      "to": "A11Y/FR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-02",
+      "to": "A11Y/FR-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-02",
+      "to": "A11Y/FR-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-02",
+      "to": "A11Y/NFR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "conflicts-with",
+            "target": "A11Y/NFR-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-02",
+      "to": "A11Y/SPEC-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "constrained-by",
+            "target": "A11Y/NFR-01"
+          },
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "conflicts-with",
+            "target": "A11Y/NFR-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-02",
+      "to": "A11Y/SPEC-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-02",
+      "to": "A11Y/SPEC-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-02",
+      "to": "A11Y/SPEC-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-02",
+      "to": "A11Y/SR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/NFR-02",
+            "relation": "conflicts-with",
+            "target": "A11Y/NFR-01"
+          },
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-02",
+      "to": "A11Y/SR-02"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/NFR-02",
+            "relation": "conflicts-with",
+            "target": "A11Y/NFR-01"
+          },
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-02",
+      "to": "A11Y/SR-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/NFR-02",
+      "to": "A11Y/SR-04"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/NFR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-04"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-01",
+      "to": "A11Y/ADR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "constrained-by",
+            "target": "A11Y/ADR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-01",
+      "to": "A11Y/BR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "constrained-by",
+            "target": "A11Y/NFR-01"
+          },
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "constrained-by",
+            "target": "A11Y/NFR-01"
+          },
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          },
+          {
+            "source": "A11Y/SR-02",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "resolves",
+            "target": "A11Y/FR-01"
+          },
+          {
+            "source": "A11Y/FR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "resolves",
+            "target": "A11Y/FR-02"
+          },
+          {
+            "source": "A11Y/FR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          },
+          {
+            "source": "A11Y/SR-02",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "constrained-by",
+            "target": "A11Y/ADR-01"
+          },
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-01"
+          },
+          {
+            "source": "A11Y/FR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "constrained-by",
+            "target": "A11Y/ADR-01"
+          },
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-02"
+          },
+          {
+            "source": "A11Y/FR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          },
+          {
+            "source": "A11Y/SR-02",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-01",
+      "to": "A11Y/BR-02"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "constrained-by",
+            "target": "A11Y/NFR-01"
+          },
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "conflicts-with",
+            "target": "A11Y/NFR-02"
+          },
+          {
+            "source": "A11Y/NFR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-04"
+          },
+          {
+            "source": "A11Y/SR-04",
+            "relation": "derives-from",
+            "target": "A11Y/BR-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-01",
+      "to": "A11Y/FR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "resolves",
+            "target": "A11Y/FR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "constrained-by",
+            "target": "A11Y/ADR-01"
+          },
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-01",
+      "to": "A11Y/FR-02"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "resolves",
+            "target": "A11Y/FR-02"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "constrained-by",
+            "target": "A11Y/ADR-01"
+          },
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-01",
+      "to": "A11Y/FR-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-01",
+      "to": "A11Y/FR-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-01",
+      "to": "A11Y/NFR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "constrained-by",
+            "target": "A11Y/NFR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-01",
+      "to": "A11Y/NFR-02"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "constrained-by",
+            "target": "A11Y/NFR-01"
+          },
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "conflicts-with",
+            "target": "A11Y/NFR-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-01",
+      "to": "A11Y/SPEC-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-01",
+      "to": "A11Y/SPEC-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-01",
+      "to": "A11Y/SPEC-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-01",
+      "to": "A11Y/SR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "constrained-by",
+            "target": "A11Y/NFR-01"
+          },
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "resolves",
+            "target": "A11Y/FR-01"
+          },
+          {
+            "source": "A11Y/FR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "constrained-by",
+            "target": "A11Y/ADR-01"
+          },
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-01"
+          },
+          {
+            "source": "A11Y/FR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-01",
+      "to": "A11Y/SR-02"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "constrained-by",
+            "target": "A11Y/NFR-01"
+          },
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "resolves",
+            "target": "A11Y/FR-02"
+          },
+          {
+            "source": "A11Y/FR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "constrained-by",
+            "target": "A11Y/ADR-01"
+          },
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-02"
+          },
+          {
+            "source": "A11Y/FR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-01",
+      "to": "A11Y/SR-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-01",
+      "to": "A11Y/SR-04"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "constrained-by",
+            "target": "A11Y/NFR-01"
+          },
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "conflicts-with",
+            "target": "A11Y/NFR-02"
+          },
+          {
+            "source": "A11Y/NFR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-04"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-02",
+      "to": "A11Y/ADR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-02",
+            "relation": "constrained-by",
+            "target": "A11Y/ADR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-02",
+      "to": "A11Y/BR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-02",
+            "relation": "resolves",
+            "target": "A11Y/FR-01"
+          },
+          {
+            "source": "A11Y/FR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-02",
+            "relation": "constrained-by",
+            "target": "A11Y/ADR-01"
+          },
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-01"
+          },
+          {
+            "source": "A11Y/FR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-02",
+            "relation": "constrained-by",
+            "target": "A11Y/ADR-01"
+          },
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-02"
+          },
+          {
+            "source": "A11Y/FR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          },
+          {
+            "source": "A11Y/SR-02",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-02",
+      "to": "A11Y/BR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-02",
+      "to": "A11Y/FR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-02",
+            "relation": "resolves",
+            "target": "A11Y/FR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-02",
+            "relation": "constrained-by",
+            "target": "A11Y/ADR-01"
+          },
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-02",
+      "to": "A11Y/FR-02"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-02",
+            "relation": "constrained-by",
+            "target": "A11Y/ADR-01"
+          },
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-02",
+      "to": "A11Y/FR-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-02",
+      "to": "A11Y/FR-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-02",
+      "to": "A11Y/NFR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-02",
+      "to": "A11Y/NFR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-02",
+      "to": "A11Y/SPEC-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-02",
+      "to": "A11Y/SPEC-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-02",
+      "to": "A11Y/SPEC-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-02",
+      "to": "A11Y/SR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-02",
+            "relation": "resolves",
+            "target": "A11Y/FR-01"
+          },
+          {
+            "source": "A11Y/FR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-02",
+            "relation": "constrained-by",
+            "target": "A11Y/ADR-01"
+          },
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-01"
+          },
+          {
+            "source": "A11Y/FR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-02",
+      "to": "A11Y/SR-02"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-02",
+            "relation": "constrained-by",
+            "target": "A11Y/ADR-01"
+          },
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-02"
+          },
+          {
+            "source": "A11Y/FR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-02",
+      "to": "A11Y/SR-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-02",
+      "to": "A11Y/SR-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-03",
+      "to": "A11Y/ADR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-03",
+      "to": "A11Y/BR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-03",
+            "relation": "resolves",
+            "target": "A11Y/FR-04"
+          },
+          {
+            "source": "A11Y/FR-04",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-03",
+            "relation": "resolves",
+            "target": "A11Y/FR-04"
+          },
+          {
+            "source": "A11Y/FR-04",
+            "relation": "supersedes",
+            "target": "A11Y/FR-03"
+          },
+          {
+            "source": "A11Y/FR-03",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-03",
+      "to": "A11Y/BR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-03",
+      "to": "A11Y/FR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-03",
+      "to": "A11Y/FR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-03",
+      "to": "A11Y/FR-03"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-03",
+            "relation": "resolves",
+            "target": "A11Y/FR-04"
+          },
+          {
+            "source": "A11Y/FR-04",
+            "relation": "supersedes",
+            "target": "A11Y/FR-03"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-03",
+      "to": "A11Y/FR-04"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-03",
+            "relation": "resolves",
+            "target": "A11Y/FR-04"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-03",
+      "to": "A11Y/NFR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-03",
+      "to": "A11Y/NFR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-03",
+      "to": "A11Y/SPEC-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-03",
+      "to": "A11Y/SPEC-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-03",
+      "to": "A11Y/SPEC-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-03",
+      "to": "A11Y/SR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-03",
+            "relation": "resolves",
+            "target": "A11Y/FR-04"
+          },
+          {
+            "source": "A11Y/FR-04",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-03",
+            "relation": "resolves",
+            "target": "A11Y/FR-04"
+          },
+          {
+            "source": "A11Y/FR-04",
+            "relation": "supersedes",
+            "target": "A11Y/FR-03"
+          },
+          {
+            "source": "A11Y/FR-03",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-03",
+      "to": "A11Y/SR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-03",
+      "to": "A11Y/SR-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-03",
+      "to": "A11Y/SR-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-04",
+      "to": "A11Y/ADR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-04",
+      "to": "A11Y/BR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-04",
+            "relation": "resolves",
+            "target": "A11Y/FR-03"
+          },
+          {
+            "source": "A11Y/FR-03",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-04",
+      "to": "A11Y/BR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-04",
+      "to": "A11Y/FR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-04",
+      "to": "A11Y/FR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-04",
+      "to": "A11Y/FR-03"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-04",
+            "relation": "resolves",
+            "target": "A11Y/FR-03"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-04",
+      "to": "A11Y/FR-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-04",
+      "to": "A11Y/NFR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-04",
+      "to": "A11Y/NFR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-04",
+      "to": "A11Y/SPEC-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-04",
+      "to": "A11Y/SPEC-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-04",
+      "to": "A11Y/SPEC-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-04",
+      "to": "A11Y/SR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-04",
+            "relation": "resolves",
+            "target": "A11Y/FR-03"
+          },
+          {
+            "source": "A11Y/FR-03",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-04",
+      "to": "A11Y/SR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-04",
+      "to": "A11Y/SR-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-04",
+      "to": "A11Y/SR-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-01",
+      "to": "A11Y/ADR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-01"
+          },
+          {
+            "source": "A11Y/FR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-01",
+      "to": "A11Y/BR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-01",
+      "to": "A11Y/BR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-01",
+      "to": "A11Y/FR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/FR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-01",
+      "to": "A11Y/FR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-01",
+      "to": "A11Y/FR-03"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/FR-03",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-01",
+      "to": "A11Y/FR-04"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/FR-04",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/FR-04",
+            "relation": "supersedes",
+            "target": "A11Y/FR-03"
+          },
+          {
+            "source": "A11Y/FR-03",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-01",
+      "to": "A11Y/NFR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-01",
+      "to": "A11Y/NFR-02"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/NFR-02",
+            "relation": "conflicts-with",
+            "target": "A11Y/NFR-01"
+          },
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-01",
+      "to": "A11Y/SPEC-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "constrained-by",
+            "target": "A11Y/NFR-01"
+          },
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "resolves",
+            "target": "A11Y/FR-01"
+          },
+          {
+            "source": "A11Y/FR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "constrained-by",
+            "target": "A11Y/ADR-01"
+          },
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-01"
+          },
+          {
+            "source": "A11Y/FR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-01",
+      "to": "A11Y/SPEC-02"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-02",
+            "relation": "resolves",
+            "target": "A11Y/FR-01"
+          },
+          {
+            "source": "A11Y/FR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-02",
+            "relation": "constrained-by",
+            "target": "A11Y/ADR-01"
+          },
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-01"
+          },
+          {
+            "source": "A11Y/FR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-01",
+      "to": "A11Y/SPEC-03"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-03",
+            "relation": "resolves",
+            "target": "A11Y/FR-04"
+          },
+          {
+            "source": "A11Y/FR-04",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-03",
+            "relation": "resolves",
+            "target": "A11Y/FR-04"
+          },
+          {
+            "source": "A11Y/FR-04",
+            "relation": "supersedes",
+            "target": "A11Y/FR-03"
+          },
+          {
+            "source": "A11Y/FR-03",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-01",
+      "to": "A11Y/SPEC-04"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-04",
+            "relation": "resolves",
+            "target": "A11Y/FR-03"
+          },
+          {
+            "source": "A11Y/FR-03",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-01",
+      "to": "A11Y/SR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-01",
+      "to": "A11Y/SR-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-01",
+      "to": "A11Y/SR-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-02",
+      "to": "A11Y/ADR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-02"
+          },
+          {
+            "source": "A11Y/FR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-02",
+      "to": "A11Y/BR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SR-02",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-02",
+      "to": "A11Y/BR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-02",
+      "to": "A11Y/FR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-02",
+      "to": "A11Y/FR-02"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/FR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-02",
+      "to": "A11Y/FR-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-02",
+      "to": "A11Y/FR-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-02",
+      "to": "A11Y/NFR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-02",
+      "to": "A11Y/NFR-02"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/NFR-02",
+            "relation": "conflicts-with",
+            "target": "A11Y/NFR-01"
+          },
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-02",
+      "to": "A11Y/SPEC-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "constrained-by",
+            "target": "A11Y/NFR-01"
+          },
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "resolves",
+            "target": "A11Y/FR-02"
+          },
+          {
+            "source": "A11Y/FR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          }
+        ]
+      },
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "constrained-by",
+            "target": "A11Y/ADR-01"
+          },
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-02"
+          },
+          {
+            "source": "A11Y/FR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-02",
+      "to": "A11Y/SPEC-02"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-02",
+            "relation": "constrained-by",
+            "target": "A11Y/ADR-01"
+          },
+          {
+            "source": "A11Y/ADR-01",
+            "relation": "derives-from",
+            "target": "A11Y/FR-02"
+          },
+          {
+            "source": "A11Y/FR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-02",
+      "to": "A11Y/SPEC-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-02",
+      "to": "A11Y/SPEC-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-02",
+      "to": "A11Y/SR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-02",
+      "to": "A11Y/SR-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-02",
+      "to": "A11Y/SR-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-03",
+      "to": "A11Y/ADR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-03",
+      "to": "A11Y/BR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SR-03",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-03",
+      "to": "A11Y/BR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-03",
+      "to": "A11Y/FR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-03",
+      "to": "A11Y/FR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-03",
+      "to": "A11Y/FR-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-03",
+      "to": "A11Y/FR-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-03",
+      "to": "A11Y/NFR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-03",
+      "to": "A11Y/NFR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-03",
+      "to": "A11Y/SPEC-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-03",
+      "to": "A11Y/SPEC-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-03",
+      "to": "A11Y/SPEC-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-03",
+      "to": "A11Y/SPEC-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-03",
+      "to": "A11Y/SR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-03",
+      "to": "A11Y/SR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-03",
+      "to": "A11Y/SR-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-04",
+      "to": "A11Y/ADR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-04",
+      "to": "A11Y/BR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-04",
+      "to": "A11Y/BR-02"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SR-04",
+            "relation": "derives-from",
+            "target": "A11Y/BR-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-04",
+      "to": "A11Y/FR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-04",
+      "to": "A11Y/FR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-04",
+      "to": "A11Y/FR-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-04",
+      "to": "A11Y/FR-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-04",
+      "to": "A11Y/NFR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "conflicts-with",
+            "target": "A11Y/NFR-02"
+          },
+          {
+            "source": "A11Y/NFR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-04"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-04",
+      "to": "A11Y/NFR-02"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/NFR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-04"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-04",
+      "to": "A11Y/SPEC-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-01",
+            "relation": "constrained-by",
+            "target": "A11Y/NFR-01"
+          },
+          {
+            "source": "A11Y/NFR-01",
+            "relation": "conflicts-with",
+            "target": "A11Y/NFR-02"
+          },
+          {
+            "source": "A11Y/NFR-02",
+            "relation": "derives-from",
+            "target": "A11Y/SR-04"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-04",
+      "to": "A11Y/SPEC-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-04",
+      "to": "A11Y/SPEC-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-04",
+      "to": "A11Y/SPEC-04"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-04",
+      "to": "A11Y/SR-01"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-04",
+      "to": "A11Y/SR-02"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-04",
+      "to": "A11Y/SR-03"
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-03",
+      "to": "A11Y/BR-01",
+      "depth": 3
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/SPEC-03",
+            "relation": "resolves",
+            "target": "A11Y/FR-04"
+          },
+          {
+            "source": "A11Y/FR-04",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SPEC-03",
+      "to": "A11Y/BR-01",
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": []
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-01",
+      "to": "A11Y/SR-01#ac-1"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/FR-01",
+            "relation": "fulfills",
+            "target": "A11Y/SR-01#ac-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/SR-01#ac-1",
+      "to": "A11Y/FR-01"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/FR-01",
+            "relation": "fulfills",
+            "target": "A11Y/SR-01#ac-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "request": {
+      "from": "A11Y/FR-01",
+      "to": "doc/wiki/concepts/raw/accessibility-concept#target-group"
+    },
+    "result": [
+      {
+        "steps": [
+          {
+            "source": "A11Y/FR-01",
+            "relation": "derives-from",
+            "target": "A11Y/SR-01"
+          },
+          {
+            "source": "A11Y/SR-01",
+            "relation": "derives-from",
+            "target": "A11Y/BR-01"
+          },
+          {
+            "source": "A11Y/BR-01",
+            "relation": "derives-from",
+            "target": "doc/wiki/concepts/raw/accessibility-concept#target-group"
+          }
+        ]
+      }
+    ]
+  }
+]

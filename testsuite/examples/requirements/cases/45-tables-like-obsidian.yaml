@@ -1,0 +1,32 @@
+name: 'Tables like in Obsidian: a table without | at the edge with two IDs, a line with | without a separator line, an ID at the end of a cell and an indented ID line after a table with ID'
+changes:
+- file: solution/specifications/A11Y/SPEC-01.md
+  replace: |
+    The button “Register” comes next.
+  with: |
+    The button “Register” comes next.
+
+    ## Keys
+
+    Key | Effect
+    ---|---
+    Tab | next field ^dec-20
+    Enter | submit ^dec-21
+
+    | The keys also apply with the screen reader switched on. ^dec-22
+
+    | Key | Effect |
+    |---|---|
+    | Esc ^dec-23 | Cancel |
+
+    | Key | Effect |
+    |---|---|
+    | F1 | Help | ^dec-24
+      ^dec-25
+expect:
+  codes:
+  - E-BLOCK-ID-POSITION
+  findings:
+  - code: E-BLOCK-ID-POSITION
+    file: solution/specifications/A11Y/SPEC-01.md
+    line: 34

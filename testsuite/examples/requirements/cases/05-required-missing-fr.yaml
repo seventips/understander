@@ -1,0 +1,19 @@
+name: 'Required: FR-05 without ''exists because of'''
+changes:
+- file: discovery/features/A11Y/FR-05.md
+  create: |
+    ---
+    id: A11Y/FR-05
+    type: functional-requirement
+    title: Show password
+    owner: business
+    ---
+
+    # Show password
+expect:
+  codes:
+  - E-REL-REQUIRED
+  findings:
+  - code: E-REL-REQUIRED
+    file: discovery/features/A11Y/FR-05.md
+    line: 1

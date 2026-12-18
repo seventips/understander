@@ -1,0 +1,8 @@
+# description: Acceptance criteria of valid stakeholder requirements that no valid FR or NFR implements yet
+SELECT ?sr ?ac WHERE {
+  ?sr a o:stakeholder-requirement .
+  MINUS { ?replaced o:supersedes ?sr }
+  ?ac u:document ?sr ; a o:acceptance-criterion .
+  MINUS { ?a o:fulfills ?ac ; u:document ?ad . MINUS { ?n o:supersedes ?ad } }
+}
+ORDER BY ?sr ?ac

@@ -1,0 +1,152 @@
+[
+  {
+    "request": {},
+    "result": {
+      "summary": {
+        "conflicts": {
+          "all": 1,
+          "resolved_by_solution": 0,
+          "resolved_by_replacement": 0,
+          "open": 1
+        },
+        "replaced": 1,
+        "cycles": 0,
+        "unused": []
+      }
+    }
+  },
+  {
+    "request": {
+      "show": [
+        "replaced"
+      ]
+    },
+    "result": {
+      "summary": {
+        "conflicts": {
+          "all": 1,
+          "resolved_by_solution": 0,
+          "resolved_by_replacement": 0,
+          "open": 1
+        },
+        "replaced": 1,
+        "cycles": 0,
+        "unused": []
+      },
+      "replaced": [
+        {
+          "id": "A11Y/FR-03",
+          "type": "functional-requirement",
+          "type_label": "Functional requirement",
+          "title": "Picture puzzle with audio alternative",
+          "replaced_by": [
+            "A11Y/FR-04"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "request": {
+      "show": [
+        "conflicts",
+        "replaced",
+        "cycles"
+      ]
+    },
+    "result": {
+      "summary": {
+        "conflicts": {
+          "all": 1,
+          "resolved_by_solution": 0,
+          "resolved_by_replacement": 0,
+          "open": 1
+        },
+        "replaced": 1,
+        "cycles": 0,
+        "unused": []
+      },
+      "conflicts": [
+        {
+          "documents": [
+            "A11Y/NFR-01",
+            "A11Y/NFR-02"
+          ],
+          "state": "open",
+          "resolved_by": [],
+          "replaced": [],
+          "replaced_by": [],
+          "continued_in": []
+        }
+      ],
+      "replaced": [
+        {
+          "id": "A11Y/FR-03",
+          "type": "functional-requirement",
+          "type_label": "Functional requirement",
+          "title": "Picture puzzle with audio alternative",
+          "replaced_by": [
+            "A11Y/FR-04"
+          ]
+        }
+      ],
+      "cycles": []
+    }
+  },
+  {
+    "request": {
+      "show": [
+        "conflicts",
+        "replaced",
+        "cycles"
+      ],
+      "tag": [
+        "release-1"
+      ]
+    },
+    "result": {
+      "summary": {
+        "conflicts": {
+          "all": 0,
+          "resolved_by_solution": 0,
+          "resolved_by_replacement": 0,
+          "open": 0
+        },
+        "replaced": 0,
+        "cycles": 0,
+        "unused": []
+      },
+      "conflicts": [],
+      "replaced": [],
+      "cycles": []
+    }
+  },
+  {
+    "request": {
+      "show": [
+        "conflicts",
+        "replaced",
+        "cycles"
+      ],
+      "tag": [
+        "missing"
+      ]
+    },
+    "result": {
+      "summary": {
+        "conflicts": {
+          "all": 0,
+          "resolved_by_solution": 0,
+          "resolved_by_replacement": 0,
+          "open": 0
+        },
+        "replaced": 0,
+        "cycles": 0,
+        "unused": []
+      },
+      "conflicts": [],
+      "replaced": [],
+      "cycles": []
+    }
+  }
+]

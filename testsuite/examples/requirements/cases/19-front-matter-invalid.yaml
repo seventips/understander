@@ -1,0 +1,43 @@
+name: 'Front matter invalid: colon in the title of FR-05 without quotes, owner of FR-06 as a list, invalid date in FR-07'
+changes:
+- file: discovery/features/A11Y/FR-05.md
+  create: |
+    ---
+    id: A11Y/FR-05
+    type: functional-requirement
+    title: Password: show
+    owner: business
+    exists because of:
+      - "[[A11Y/SR-01]]"
+    ---
+
+    # Show password
+- file: discovery/features/A11Y/FR-06.md
+  create: |
+    ---
+    id: A11Y/FR-06
+    type: functional-requirement
+    title: Reset password
+    owner: [business, it]
+    ---
+
+    # Reset password
+- file: discovery/features/A11Y/FR-07.md
+  create: |
+    ---
+    title: Invalid date
+    updated: 2026-02-31
+    ---
+expect:
+  codes:
+  - E-FRONT-MATTER
+  findings:
+  - code: E-FRONT-MATTER
+    file: discovery/features/A11Y/FR-05.md
+    line: 1
+  - code: E-FRONT-MATTER
+    file: discovery/features/A11Y/FR-06.md
+    line: 1
+  - code: E-FRONT-MATTER
+    file: discovery/features/A11Y/FR-07.md
+    line: 1

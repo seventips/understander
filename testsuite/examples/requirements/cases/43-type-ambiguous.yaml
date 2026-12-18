@@ -1,0 +1,38 @@
+name: 'Shared folder: concepts and research notes lie under wiki/concepts/raw, a note without type, a research note refers to it'
+changes:
+- file: understander.yml
+  replace: '  concept: { path: wiki/concepts/raw, label: Concept, color: "#f5f5f5" }'
+  with: |2-
+      concept: { path: wiki/concepts/raw, label: Concept, color: "#f5f5f5" }
+      research-note: { path: wiki/concepts/raw, label: Research note }
+- file: wiki/concepts/raw/accessibility-concept.md
+  replace: |
+    # Accessibility concept
+  with: |
+    ---
+    type: concept
+    ---
+
+    # Accessibility concept
+- file: wiki/concepts/raw/registration-interviews.md
+  create: |
+    ---
+    type: research-note
+    exists because of: "[[screenreader-test]]"
+    ---
+
+    # Interviews on the registration
+- file: wiki/concepts/raw/screenreader-test.md
+  create: |
+    # Test with a screen reader
+expect:
+  codes:
+  - E-LINK-TARGET
+  - E-TYPE-AMBIGUOUS
+  findings:
+  - code: E-LINK-TARGET
+    file: wiki/concepts/raw/registration-interviews.md
+    line: 3
+  - code: E-TYPE-AMBIGUOUS
+    file: wiki/concepts/raw/screenreader-test.md
+    line: 1
